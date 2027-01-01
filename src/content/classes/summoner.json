@@ -75,35 +75,40 @@
               "itemId": "tungsten-enchantment",
               "note": "+25% whip range",
               "timestamp": "02:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Shark Tooth Necklace",
               "itemId": "shark-tooth-necklace",
               "note": "Increases armor penetration by 5",
               "timestamp": "02:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Boreal Wood Enchantment",
               "itemId": "boreal-wood-enchantment",
               "note": "Attacks will periodically be accompanied by 3 snowballs",
               "timestamp": "02:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Sandstorm in a Bottle",
               "itemId": "sandstorm-in-a-bottle",
               "note": "Allows the holder to do an improved double jump",
               "timestamp": "02:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Hermes Boots",
               "itemId": "hermes-boots",
               "note": "The wearer can run super fast",
               "timestamp": "02:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -151,7 +156,7 @@
           "name": "Armor",
           "items": [
             {
-              "name": "Obsidian Armor",
+              "name": "Obsidian armor",
               "itemId": "obsidian-armor",
               "note": "15 defense, +31% summoner damage, +15% summoner attack speed, +1 max minion, +30% whip range, +15% speed",
               "timestamp": "02:42",
@@ -167,35 +172,40 @@
               "itemId": "tungsten-enchantment",
               "note": "+25% whip range",
               "timestamp": "03:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Shark Tooth Necklace",
               "itemId": "shark-tooth-necklace",
               "note": "Increases armor penetration by 5",
               "timestamp": "03:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
               "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
               "timestamp": "03:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Shield of Cthulhu",
               "itemId": "shield-of-cthulhu",
               "note": "Allows the player to dash into the enemy, double tap a direction",
               "timestamp": "03:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Lightning Boots",
               "itemId": "lightning-boots",
               "note": "Allows flight, super fast running, 8% increased movement speed",
               "timestamp": "03:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -259,35 +269,40 @@
               "itemId": "pygmy-necklace",
               "note": "Increases your max number of minions by 1",
               "timestamp": "04:57",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Squire's Shield",
               "itemId": "squires-shield",
               "note": "Increase your max number of sentries by 1, increases summon damage by 10%",
               "timestamp": "04:57",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Rotting Heart",
               "itemId": "rotting-heart",
               "note": "Increased move speed and turnaround traction, tiny eaters emerge from nearby terrain while attacking",
               "timestamp": "04:57",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Shield of Cthulhu",
               "itemId": "shield-of-cthulhu",
               "note": "Allows the player to dash into the enemy, double tap a direction",
               "timestamp": "04:57",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
               "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
               "timestamp": "04:57",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -351,35 +366,40 @@
               "itemId": "pygmy-necklace",
               "note": "Increases your max number of minions by 1",
               "timestamp": "06:14",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Squire's Shield",
               "itemId": "squires-shield",
               "note": "Increase your max number of sentries by 1, increases summon damage by 10%",
               "timestamp": "06:14",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Sparkling Adoration",
               "itemId": "sparkling-adoration",
               "note": "Creates a graze ring around you, enemies and enemy projectiles",
               "timestamp": "06:14",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Supreme Deathbringer Fairy",
               "itemId": "supreme-deathbringer-fairy",
               "note": "Increases dashing and falling speed, summons Skeletron arms to punch and slime enemies",
               "timestamp": "06:14",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
               "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
               "timestamp": "06:14",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -443,42 +463,48 @@
               "itemId": "pygmy-necklace",
               "note": "Increases your max number of minions by 1",
               "timestamp": "07:44",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Summoner Emblem",
               "itemId": "summoner-emblem",
               "note": "15% increased summon damage",
               "timestamp": "07:44",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Wizard Enchantment",
               "itemId": "wizard-enchantment",
               "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
               "timestamp": "07:44",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Spider Enchantment",
               "itemId": "spider-enchantment",
               "note": "+8% crit chance, your summon damage can critically strike",
               "timestamp": "07:49",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Crystal Assassin Enchantment",
               "itemId": "crystal-assassin-enchantment",
               "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
               "timestamp": "07:49",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Fairy Wings",
               "itemId": "fairy-wings",
               "note": "2.2 s flight time, 35 mph max speed",
               "timestamp": "07:49",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -542,42 +568,48 @@
               "itemId": "summoner-emblem",
               "note": "15% increased summon damage",
               "timestamp": "09:22",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Wizard Enchantment",
               "itemId": "wizard-enchantment",
               "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
               "timestamp": "09:22",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Spider Enchantment",
               "itemId": "spider-enchantment",
               "note": "+8% crit chance, your summon damage can critically strike, non-summon crits have a 20% chance of summoning spiderlings",
               "timestamp": "09:22",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Pure Heart",
               "itemId": "pure-heart",
               "note": "+30% flight time, +10% move speed and max life, your cursor inflicts Sublimation on enemies",
               "timestamp": "09:27",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Crystal Assassin Enchantment",
               "itemId": "crystal-assassin-enchantment",
               "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
               "timestamp": "09:27",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Flame Wings",
               "itemId": "flame-wings",
               "note": "2.7 s flight time, 38 mph max speed",
               "timestamp": "09:27",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -641,42 +673,48 @@
               "itemId": "summoner-emblem",
               "note": "15% increased summon damage",
               "timestamp": "10:56",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Spider Enchantment",
               "itemId": "spider-enchantment",
               "note": "+8% crit chance, your summon damage can critically strike, non-summon crits have a 20% chance of summoning spiderlings",
               "timestamp": "10:56",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Tiki Enchantment",
               "itemId": "tiki-enchantment",
               "note": "Summoner whips scale with your strongest class instead, +20% whip range",
               "timestamp": "10:56",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Lithospheric Lantern",
               "itemId": "lithospheric-lantern",
               "note": "Immunity to knockback and several debuffs, summons a lantern, counterattacked enemies drop feathers",
               "timestamp": "11:02",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Crystal Assassin Enchantment",
               "itemId": "crystal-assassin-enchantment",
               "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
               "timestamp": "11:02",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Mothron Wings",
               "itemId": "mothron-wings",
               "note": "2.8 s flight time, 38 mph max speed",
               "timestamp": "11:02",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -740,42 +778,48 @@
               "itemId": "papyrus-scarab",
               "note": "+1 max number of minions, increases your summon damage by 15% and the knockback of your minions",
               "timestamp": "12:19",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Necromantic Scroll",
               "itemId": "necromantic-scroll",
               "note": "Increases your max number of minions by 1, increases summon damage by 10%",
               "timestamp": "12:19",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Mutant Antibodies",
               "itemId": "mutant-antibodies",
               "note": "+25% damage, decreases life regeneration",
               "timestamp": "12:19",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Tiki Enchantment",
               "itemId": "tiki-enchantment",
               "note": "Summoner whips scale with your strongest class instead, +20% whip range",
               "timestamp": "12:24",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Shinobi Infiltrator Enchantment",
               "itemId": "shinobi-infiltrator-enchantment",
               "note": "Allows ability to teleport dash, double tap a direction, dashing into any wall teleports you to the next opening",
               "timestamp": "12:24",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Fishron Wings",
               "itemId": "fishron-wings",
               "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
               "timestamp": "12:24",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -839,49 +883,56 @@
               "itemId": "papyrus-scarab",
               "note": "+1 max number of minions, increases your summon damage by 15% and the knockback of your minions",
               "timestamp": "13:45",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Necromantic Scroll",
               "itemId": "necromantic-scroll",
               "note": "Increases your max number of minions by 1, increases summon damage by 10%",
               "timestamp": "13:45",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Mutant Antibodies",
               "itemId": "mutant-antibodies",
               "note": "+25% damage, decreases life regeneration, submerging in water refreshes flight time and gives you improved speed and increases max flight time, you count as wet while riding Cute Fishron",
               "timestamp": "13:45",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Summoner Emblem",
               "itemId": "summoner-emblem",
               "note": "15% increased summon damage",
               "timestamp": "13:45",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Tiki Enchantment",
               "itemId": "tiki-enchantment",
               "note": "Summoner whips scale with your strongest class instead, +20% whip range, whip your minions or projectiles to empower them for 1.15x damage on their next hit",
               "timestamp": "13:50",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Shinobi Infiltrator Enchantment",
               "itemId": "shinobi-infiltrator-enchantment",
               "note": "Allows the ability to teleport dash, double tap a direction, teleport dashing through an enemy deals damage, dashing into any wall teleports you to the next opening",
               "timestamp": "13:50",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Fishron Wings",
               "itemId": "fishron-wings",
               "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
               "timestamp": "13:50",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -945,49 +996,56 @@
               "itemId": "conjurists-soul",
               "note": "+22% summon damage, +15% whip range, +3 max number of minions, +1 max number of sentries, increased minion knockback",
               "timestamp": "16:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Force of Terra",
               "itemId": "force-of-terra",
               "note": "Crits sometimes shock enemies with explosive chain lightning, successful parries instantly increase crit chance by 25%, you take 60% less damage over time from debuffs, +25% whip range",
               "timestamp": "16:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Force of Earth",
               "itemId": "force-of-earth",
               "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
               "timestamp": "16:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Force of Nature",
               "itemId": "force-of-nature",
               "note": "Being close to enemies releases a damaging spore cloud, you build up spores over time while far from enemies, you deal +20% damage while any enemies are affected by the spore cloud",
               "timestamp": "16:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Mark of the Master",
               "itemId": "mark-of-the-master",
               "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
               "timestamp": "16:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Supersonic Soul",
               "itemId": "supersonic-soul",
               "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
               "timestamp": "16:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Flight Mastery Soul",
               "itemId": "flight-mastery-soul",
               "note": "Infinite flight, 74 mph max speed, increases gravity",
               "timestamp": "16:32",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -1051,49 +1109,56 @@
               "itemId": "conjurists-soul",
               "note": "+22% summon damage, +15% whip range, +3 max number of minions, +1 max number of sentries, increased minion knockback",
               "timestamp": "17:42",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Force of Cosmos",
               "itemId": "force-of-cosmos",
               "note": "Attacking generates up to 4 moons, stop attacking to launch them towards your cursor, increases move speed, acceleration, and provides light",
               "timestamp": "17:42",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Force of Earth",
               "itemId": "force-of-earth",
               "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
               "timestamp": "17:42",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Cosmic Core",
               "itemId": "cosmic-core",
               "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike, summon damage can also supercrit for 1/2 of your critical strike chance",
               "timestamp": "17:42",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Mark of the Master",
               "itemId": "mark-of-the-master",
               "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
               "timestamp": "17:48",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Supersonic Soul",
               "itemId": "supersonic-soul",
               "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
               "timestamp": "17:48",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             },
             {
               "name": "Flight Mastery Soul",
               "itemId": "flight-mastery-soul",
               "note": "Infinite flight, 74 mph max speed, increases gravity",
               "timestamp": "17:48",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mobility"
             }
           ]
         }
@@ -1157,49 +1222,56 @@
               "itemId": "soul-of-the-universe",
               "note": "+50% damage, +25% crit chance, +25% attack speed, +50% projectile velocity, +100% knockback, +3 minion slots, +1 sentry slot, all effects of its components",
               "timestamp": "19:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Class-specific"
             },
             {
               "name": "Soul of Terraria",
               "itemId": "soul-of-terraria",
               "note": "Grants empowered and combined versions of all Force effects",
               "timestamp": "19:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Burning Desire",
               "itemId": "burning-desire",
               "note": "Creates a graze ring around you, enemies and enemy projectiles, grazing also grants Styx Energy when Anabasis Cell or Styx Armor is equipped, bonus decreases over time and is fully lost on hit",
               "timestamp": "19:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Anabasis Cell",
               "itemId": "anabasis-cell",
               "note": "Attack enemies to charge Styx Energy, taking damage consumes some Styx Energy, you can endure any attack and survive with 1 life, endurance recovers when you reach full life again",
               "timestamp": "19:26",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Cosmic Core",
               "itemId": "cosmic-core",
               "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike, summon damage can also supercrit for 1/2 of your critical strike chance",
               "timestamp": "19:31",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Combat"
             },
             {
               "name": "Soul of Dimensions",
               "itemId": "soul-of-dimensions",
               "note": "Infinite flight, 74 mph max speed, +100 max life, +20% damage reduction, +25% life regeneration and reduces healing cooldown, allows Supersonic mobility",
               "timestamp": "19:31",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Soul of the Master",
               "itemId": "soul-of-the-master",
               "note": "Grants immunity to almost all debuffs, grants enhanced effects of all components",
               "timestamp": "19:31",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             }
           ]
         }
@@ -1263,7 +1335,8 @@
               "itemId": "soul-of-eternity",
               "note": "Final endgame accessory combining all Souls, Forces, and Enchantments",
               "timestamp": "20:58",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             }
           ]
         }

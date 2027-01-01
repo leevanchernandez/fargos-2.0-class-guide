@@ -1,0 +1,345 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { spriteUrl, withBase } from '../utils/paths';
+
+const allEnchantments = (await getCollection('enchantments')).map((e) => e.data);
+
+interface StageGroup {
+  stageId: string;
+  stageTitle: string;
+  stageOrder: number;
+  era: 'Pre-Hardmode' | 'Hardmode';
+  entries: typeof allEnchantments;
+}
+
+const groupMap = new Map<string, StageGroup>();
+for (const entry of allEnchantments) {
+  let group = groupMap.get(entry.stageId);
+  if (!group) {
+    group = {
+      stageId: entry.stageId,
+      stageTitle: entry.stageTitle,
+      stageOrder: entry.stageOrder,
+      era: entry.era,
+      entries: [],
+    };
+    groupMap.set(entry.stageId, group);
+  }
+  group.entries.push(entry);
+}
+
+const stageGroups = Array.from(groupMap.values()).sort((a, b) => a.stageOrder - b.stageOrder);
+const totalCount = allEnchantments.length;
+const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availability';
+---
+
+<BaseLayout
+  title="Enchantment Availability — Fargo's Souls 2.0"
+  description="Earliest progression stage and unlock gates for all 67 Enchantments in Fargo's Souls Mod 2.0."
+  activeNav="enchantments"
+>
+  <header class="mb-6 border-b border-[var(--color-wiki-border-soft)] pb-4">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <h1 class="text-2xl font-bold tracking-tight text-[var(--color-wiki-text)] sm:text-3xl">
+            Enchantment Availability
+          </h1>
+          <span class="rounded-full border border-[var(--color-wiki-border)] bg-[var(--color-wiki-header)] px-2.5 py-0.5 text-xs font-semibold text-[var(--color-boss-main)]">
+            {totalCount} Enchantments
+          </span>
+        </div>
+        <p class="mt-1.5 max-w-3xl text-sm text-[var(--color-wiki-text-secondary)]">
+          Earliest canonical progression stage and minimum boss or event gate for every Enchantment in Fargo's Souls Mod.
+          Source:{' '}
+          <a
+            href={sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)] hover:underline"
+          >
+            Guide:Enchantment Availability (fargosmods.wiki.gg)
+          </a>
+        </p>
+      </div>
+      <a
+        href={withBase('/')}
+        class="inline-flex shrink-0 items-center gap-1.5 self-start rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface)] px-3 py-1.5 text-xs font-medium text-[var(--color-wiki-text)] transition hover:border-[var(--color-wiki-border)] hover:bg-[var(--color-wiki-header)]"
+      >
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to Class Setups</span>
+      </a>
+    </div>
+  </header>
+
+  <section
+    aria-label="Filter enchantments"
+    class="wiki-stage-frame mb-6 rounded-md p-3.5 sm:p-4"
+  >
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div class="relative flex-1">
+        <label for="enchantment-search" class="sr-only">
+          Search enchantments by name, unlock gate, stage, or notes
+        </label>
+        <input
+          id="enchantment-search"
+          type="search"
+          placeholder="Search enchantment, unlock gate, stage, or notes..."
+          autocomplete="off"
+          class="w-full rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-bg)] py-2 pl-3 pr-16 text-sm text-[var(--color-wiki-text)] placeholder:text-[var(--color-wiki-text-muted)] focus:border-[var(--color-wiki-border)] focus:outline-none"
+        />
+        <button
+          id="enchantment-search-clear"
+          type="button"
+          class="hidden absolute right-2 top-1/2 -translate-y-1/2 rounded border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface)] px-2 py-0.5 text-xs text-[var(--color-wiki-text-secondary)] hover:border-[var(--color-wiki-border)] hover:text-[var(--color-wiki-text)]"
+        >
+          Clear
+        </button>
+      </div>
+      <div
+        id="enchantment-match-count"
+        aria-live="polite"
+        class="shrink-0 text-xs font-medium text-[var(--color-wiki-text-secondary)]"
+      >
+        Showing <span class="text-[var(--color-wiki-text)]">{totalCount}</span> of {totalCount}
+      </div>
+    </div>
+
+    <div
+      role="group"
+      aria-label="Filter by progression stage"
+      class="mt-3 flex flex-wrap gap-1.5"
+    >
+      <button
+        type="button"
+        data-stage-filter="all"
+        aria-pressed="true"
+        class="stage-chip cursor-pointer rounded-md border border-[var(--color-boss-main)] bg-[var(--color-wiki-header)] px-2.5 py-1 text-xs font-semibold text-[var(--color-boss-main)] transition"
+      >
+        All Stages ({totalCount})
+      </button>
+      {stageGroups.map((group) => (
+        <button
+          type="button"
+          data-stage-filter={group.stageId}
+          aria-pressed="false"
+          class="stage-chip cursor-pointer rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface-alt)] px-2.5 py-1 text-xs font-medium text-[var(--color-wiki-text-secondary)] transition hover:border-[var(--color-wiki-border)] hover:text-[var(--color-wiki-text)]"
+        >
+          {group.stageTitle} ({group.entries.length})
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <div
+    id="enchantment-empty-state"
+    class="hidden rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface-alt)] px-4 py-10 text-center"
+  >
+    <p class="text-sm font-medium text-[var(--color-wiki-text)]">
+      No enchantments match your current filter.
+    </p>
+    <p class="mt-1 text-xs text-[var(--color-wiki-text-muted)]">
+      Try clearing the search query or selecting "All Stages".
+    </p>
+  </div>
+
+  <div id="enchantment-groups" class="space-y-6">
+    {stageGroups.map((group) => (
+      <section
+        data-stage-section={group.stageId}
+        class="wiki-stage-frame overflow-hidden rounded-md"
+      >
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-header)] px-4 py-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-base font-bold text-[var(--color-wiki-text)] sm:text-lg">
+              {group.stageTitle}
+            </h2>
+            <span
+              class:list={[
+                'rounded px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide',
+                group.era === 'Pre-Hardmode'
+                  ? 'border border-[#5c4328] bg-[#2a2016] text-[var(--color-boss-main)]'
+                  : 'border border-[#5e3347] bg-[#291822] text-[#e59bc0]',
+              ]}
+            >
+              {group.era}
+            </span>
+            <span
+              data-stage-visible-count
+              class="text-xs text-[var(--color-wiki-text-muted)]"
+            >
+              {group.entries.length} {group.entries.length === 1 ? 'enchantment' : 'enchantments'}
+            </span>
+          </div>
+          <a
+            href={withBase(`/#${group.stageId}`)}
+            class="text-xs font-medium text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)] hover:underline"
+          >
+            View {group.stageTitle} setups &rarr;
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 p-3.5 sm:grid-cols-2 sm:p-4 lg:grid-cols-3">
+          {group.entries.map((entry) => {
+            const searchBlob = [
+              entry.name,
+              entry.availability,
+              entry.stageTitle,
+              entry.era,
+              entry.notes ?? '',
+            ]
+              .join(' ')
+              .toLowerCase();
+
+            return (
+              <article
+                id={entry.id}
+                data-enchantment-card
+                data-stage-id={entry.stageId}
+                data-search={searchBlob}
+                class="scroll-mt-20 flex flex-col gap-2 rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface-alt)] p-3 transition hover:border-[var(--color-wiki-border)] target:border-[var(--color-boss-main)] target:ring-1 target:ring-[var(--color-boss-main)]"
+              >
+                <div class="flex items-start gap-3">
+                  <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded border border-[#3a261b] bg-[var(--color-wiki-bg)]">
+                    <img
+                      src={spriteUrl(entry.sprite)}
+                      alt={entry.name}
+                      width={entry.width ?? 30}
+                      height={entry.height ?? 30}
+                      loading="eager"
+                      decoding="async"
+                      class="pixelated max-h-8 max-w-8 object-contain"
+                    />
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <a
+                      href={entry.wikiUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="block truncate text-sm font-semibold text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)] hover:underline"
+                    >
+                      {entry.name}
+                    </a>
+                    <div class="mt-1 flex flex-wrap items-center gap-1.5">
+                      <span class="inline-flex items-center rounded border border-[#4a3222] bg-[#231a15] px-2 py-0.5 text-[11px] font-medium text-[var(--color-boss-side)]">
+                        {entry.availability}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                {entry.notes && (
+                  <p class="border-t border-[#2d2019] pt-2 text-xs leading-relaxed text-[var(--color-wiki-text-secondary)]">
+                    {entry.notes}
+                  </p>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('enchantment-search') as HTMLInputElement | null;
+    const clearBtn = document.getElementById('enchantment-search-clear') as HTMLButtonElement | null;
+    const matchCountEl = document.getElementById('enchantment-match-count');
+    const emptyStateEl = document.getElementById('enchantment-empty-state');
+    const stageButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-stage-filter]'),
+    );
+    const stageSections = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-stage-section]'),
+    );
+    const cards = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-enchantment-card]'),
+    );
+
+    const totalCount = cards.length;
+    let activeStage = 'all';
+
+    const activeChipClasses = [
+      'border-[var(--color-boss-main)]',
+      'bg-[var(--color-wiki-header)]',
+      'font-semibold',
+      'text-[var(--color-boss-main)]',
+    ];
+    const inactiveChipClasses = [
+      'border-[var(--color-wiki-border-soft)]',
+      'bg-[var(--color-wiki-surface-alt)]',
+      'font-medium',
+      'text-[var(--color-wiki-text-secondary)]',
+    ];
+
+    function applyFilters() {
+      const query = (searchInput?.value ?? '').trim().toLowerCase();
+
+      if (clearBtn) {
+        clearBtn.classList.toggle('hidden', query.length === 0);
+      }
+
+      let visibleTotal = 0;
+
+      for (const section of stageSections) {
+        const sectionStageId = section.dataset.stageSection ?? '';
+        const stageAllowed = activeStage === 'all' || activeStage === sectionStageId;
+        const sectionCards = Array.from(
+          section.querySelectorAll<HTMLElement>('[data-enchantment-card]'),
+        );
+
+        let visibleInSection = 0;
+        for (const card of sectionCards) {
+          const matchesQuery =
+            query.length === 0 || (card.dataset.search ?? '').includes(query);
+          const show = stageAllowed && matchesQuery;
+          card.classList.toggle('hidden', !show);
+          if (show) {
+            visibleInSection += 1;
+            visibleTotal += 1;
+          }
+        }
+
+        section.classList.toggle('hidden', visibleInSection === 0);
+        const countEl = section.querySelector<HTMLElement>('[data-stage-visible-count]');
+        if (countEl) {
+          countEl.textContent = `${visibleInSection} ${visibleInSection === 1 ? 'enchantment' : 'enchantments'}`;
+        }
+      }
+
+      if (matchCountEl) {
+        matchCountEl.innerHTML = `Showing <span class="text-[var(--color-wiki-text)]">${visibleTotal}</span> of ${totalCount}`;
+      }
+
+      if (emptyStateEl) {
+        emptyStateEl.classList.toggle('hidden', visibleTotal > 0);
+      }
+    }
+
+    for (const btn of stageButtons) {
+      btn.addEventListener('click', () => {
+        activeStage = btn.dataset.stageFilter ?? 'all';
+        for (const other of stageButtons) {
+          const isSelected = other === btn;
+          other.setAttribute('aria-pressed', String(isSelected));
+          for (const cls of activeChipClasses) {
+            other.classList.toggle(cls, isSelected);
+          }
+          for (const cls of inactiveChipClasses) {
+            other.classList.toggle(cls, !isSelected);
+          }
+        }
+        applyFilters();
+      });
+    }
+
+    searchInput?.addEventListener('input', applyFilters);
+    clearBtn?.addEventListener('click', () => {
+      if (searchInput) {
+        searchInput.value = '';
+        searchInput.focus();
+      }
+      applyFilters();
+    });
+  </script>
+</BaseLayout>

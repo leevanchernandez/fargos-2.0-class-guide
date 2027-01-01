@@ -59,7 +59,7 @@
             {
               "name": "Tin Enchantment",
               "itemId": "tin-enchantment",
-              "note": "",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
               "timestamp": "02:02",
               "confidence": "high",
               "subGroup": "Combat"
@@ -67,7 +67,7 @@
             {
               "name": "Copper Enchantment",
               "itemId": "copper-enchantment",
-              "note": "",
+              "note": "Crits can shock enemies with chain lightning, wet enemies can be shocked without a crit",
               "timestamp": "02:02",
               "confidence": "high",
               "subGroup": "Combat"
@@ -75,7 +75,7 @@
             {
               "name": "Boreal Wood Enchantment",
               "itemId": "boreal-wood-enchantment",
-              "note": "",
+              "note": "Attacks will periodically be accompanied by 3 snowballs",
               "timestamp": "02:02",
               "confidence": "high",
               "subGroup": "Combat"
@@ -83,7 +83,7 @@
             {
               "name": "Hermes Boots",
               "itemId": "hermes-boots",
-              "note": "",
+              "note": "wearer can run super fast",
               "timestamp": "02:02",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -91,7 +91,7 @@
             {
               "name": "Sandstorm in a Bottle",
               "itemId": "sandstorm-in-a-bottle",
-              "note": "",
+              "note": "improved double jump",
               "timestamp": "02:02",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -196,7 +196,7 @@
             {
               "name": "Tin Enchantment",
               "itemId": "tin-enchantment",
-              "note": "",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
               "timestamp": "03:36",
               "confidence": "high",
               "subGroup": "Combat"
@@ -204,7 +204,7 @@
             {
               "name": "Copper Enchantment",
               "itemId": "copper-enchantment",
-              "note": "",
+              "note": "Crits can shock enemies with chain lightning, wet enemies can be shocked without a crit",
               "timestamp": "03:36",
               "confidence": "high",
               "subGroup": "Combat"
@@ -212,7 +212,7 @@
             {
               "name": "Shadow Enchantment",
               "itemId": "shadow-enchantment",
-              "note": "",
+              "note": "Two Shadow Orbs will orbit around you",
               "timestamp": "03:36",
               "confidence": "high",
               "subGroup": "Combat"
@@ -220,7 +220,7 @@
             {
               "name": "Lightning Boots",
               "itemId": "lightning-boots",
-              "note": "",
+              "note": "flight, super fast running, 8% movement speed",
               "timestamp": "03:36",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -228,7 +228,7 @@
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
-              "note": "",
+              "note": "quadruple jump, increased jump height, negates fall damage",
               "timestamp": "03:36",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -319,7 +319,7 @@
             {
               "name": "Tin Enchantment",
               "itemId": "tin-enchantment",
-              "note": "",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
               "timestamp": "04:57",
               "confidence": "high",
               "subGroup": "Combat"
@@ -327,7 +327,7 @@
             {
               "name": "Shadow Enchantment",
               "itemId": "shadow-enchantment",
-              "note": "",
+              "note": "Two Shadow Orbs will orbit around you",
               "timestamp": "04:57",
               "confidence": "high",
               "subGroup": "Combat"
@@ -343,7 +343,7 @@
             {
               "name": "Shield of Cthulhu",
               "itemId": "shield-of-cthulhu",
-              "note": "",
+              "note": "dash into enemies",
               "timestamp": "04:57",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -351,7 +351,7 @@
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
-              "note": "",
+              "note": "quadruple jump, increased jump height, negates fall damage",
               "timestamp": "04:57",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -449,7 +449,7 @@
             {
               "name": "Tin Enchantment",
               "itemId": "tin-enchantment",
-              "note": "",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
               "timestamp": "06:14",
               "confidence": "high",
               "subGroup": "Combat"
@@ -457,7 +457,7 @@
             {
               "name": "Supreme Deathbringer Fairy",
               "itemId": "supreme-deathbringer-fairy",
-              "note": "",
+              "note": "increases dashing and falling speed, summons Skeletron arms",
               "timestamp": "06:14",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -465,7 +465,7 @@
             {
               "name": "Obsidian Enchantment",
               "itemId": "obsidian-enchantment",
-              "note": "",
+              "note": "Lava and fire debuffs deal no damage, your attacks deal explosions after touching lava",
               "timestamp": "06:14",
               "confidence": "high",
               "subGroup": "Combat"
@@ -473,7 +473,7 @@
             {
               "name": "Sparkling Adoration",
               "itemId": "sparkling-adoration",
-              "note": "",
+              "note": "creates a graze ring around you, enemies, and projectiles",
               "timestamp": "06:14",
               "confidence": "high",
               "subGroup": "Combat"
@@ -481,7 +481,7 @@
             {
               "name": "Bundle of Horseshoe Balloons",
               "itemId": "bundle-of-horseshoe-balloons",
-              "note": "",
+              "note": "quadruple jump, increased jump height, negates fall damage",
               "timestamp": "06:14",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -590,7 +590,7 @@
               "note": "upgrades the Enchantment in the accessory slot directly below this",
               "timestamp": "07:57",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Huntress Enchantment",
@@ -611,7 +611,7 @@
             {
               "name": "Fairy Wings",
               "itemId": "fairy-wings",
-              "note": "",
+              "note": "2.2 s flight time, 35 mph max speed",
               "timestamp": "08:02",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -619,7 +619,7 @@
             {
               "name": "Crystal Assassin Enchantment",
               "itemId": "crystal-assassin-enchantment",
-              "note": "",
+              "note": "allows diagonal dash that cancels vertical movement",
               "timestamp": "08:02",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -742,12 +742,12 @@
               "note": "upgrades the Enchantment in the accessory slot directly below this",
               "timestamp": "09:35",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Tin Enchantment",
               "itemId": "tin-enchantment",
-              "note": "",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
               "timestamp": "09:35",
               "confidence": "high",
               "subGroup": "Combat"
@@ -771,7 +771,7 @@
             {
               "name": "Flame Wings",
               "itemId": "flame-wings",
-              "note": "",
+              "note": "2.7 s flight time, 38 mph max speed",
               "timestamp": "09:39",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -886,7 +886,7 @@
               "note": "upgrades the Enchantment in the accessory slot directly below this",
               "timestamp": "11:09",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Shroomite Enchantment",
@@ -907,7 +907,7 @@
             {
               "name": "Pure Heart",
               "itemId": "pure-heart",
-              "note": "",
+              "note": "+30% flight time, +10% move speed and max life, cursor inflicts Sublimation",
               "timestamp": "11:14",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -923,7 +923,7 @@
             {
               "name": "Mothron Wings",
               "itemId": "mothron-wings",
-              "note": "",
+              "note": "2.8 s flight time, 38 mph max speed",
               "timestamp": "11:14",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1017,7 +1017,7 @@
               "note": "upgrades the Enchantment in the accessory slot directly below this",
               "timestamp": "12:32",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Red Riding Enchantment",
@@ -1030,7 +1030,7 @@
             {
               "name": "Mutant Antibodies",
               "itemId": "mutant-antibodies",
-              "note": "",
+              "note": "+25% damage, decreases life regeneration",
               "timestamp": "12:32",
               "confidence": "high",
               "subGroup": "Combat"
@@ -1046,7 +1046,7 @@
             {
               "name": "Shinobi Infiltrator Enchantment",
               "itemId": "shinobi-infiltrator-enchantment",
-              "note": "",
+              "note": "teleport dash through walls",
               "timestamp": "12:37",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1054,7 +1054,7 @@
             {
               "name": "Fishron Wings",
               "itemId": "fishron-wings",
-              "note": "",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration",
               "timestamp": "12:37",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1156,7 +1156,7 @@
               "note": "upgrades the Enchantment in the accessory slot directly below this",
               "timestamp": "13:58",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Red Riding Enchantment",
@@ -1169,10 +1169,10 @@
             {
               "name": "Mutant Antibodies",
               "itemId": "mutant-antibodies",
-              "note": "",
+              "note": "+25% damage, decreases life regeneration",
               "timestamp": "13:58",
               "confidence": "high",
-              "subGroup": "Mixed Use"
+              "subGroup": "Combat"
             },
             {
               "name": "Stargazer's Spectacles",
@@ -1185,7 +1185,7 @@
             {
               "name": "Fishron Wings",
               "itemId": "fishron-wings",
-              "note": "",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration",
               "timestamp": "14:03",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1193,7 +1193,7 @@
             {
               "name": "Shinobi Infiltrator Enchantment",
               "itemId": "shinobi-infiltrator-enchantment",
-              "note": "",
+              "note": "teleport dash through walls",
               "timestamp": "14:03",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1315,7 +1315,7 @@
             {
               "name": "Force of Earth",
               "itemId": "force-of-earth",
-              "note": "",
+              "note": "charge when not attacking, damaging debuffs deal 100% more damage, jump/speed boost",
               "timestamp": "16:36",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1323,7 +1323,7 @@
             {
               "name": "Mark of the Master",
               "itemId": "mark-of-the-master",
-              "note": "",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
               "timestamp": "16:41",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1331,7 +1331,7 @@
             {
               "name": "Supersonic Soul",
               "itemId": "supersonic-soul",
-              "note": "",
+              "note": "Supersonic running, dashing, hovering, ice mobility, water/lava walking",
               "timestamp": "16:41",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1339,7 +1339,7 @@
             {
               "name": "Flight Mastery Soul",
               "itemId": "flight-mastery-soul",
-              "note": "",
+              "note": "infinite flight, 74 mph max speed, increases gravity",
               "timestamp": "16:41",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1459,15 +1459,15 @@
             {
               "name": "Cosmic Core",
               "itemId": "cosmic-core",
-              "note": "",
+              "note": "immunity to Flames of the Universe, critical strikes can critically strike",
               "timestamp": "17:52",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Combat"
             },
             {
               "name": "Force of Nature",
               "itemId": "force-of-nature",
-              "note": "",
+              "note": "releases damaging spore cloud, +20% damage to affected enemies",
               "timestamp": "17:52",
               "confidence": "high",
               "subGroup": "Combat"
@@ -1475,7 +1475,7 @@
             {
               "name": "Force of Cosmos",
               "itemId": "force-of-cosmos",
-              "note": "",
+              "note": "generates up to 4 moons while attacking, launch on stop, move speed and light",
               "timestamp": "17:52",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1483,7 +1483,7 @@
             {
               "name": "Mark of the Master",
               "itemId": "mark-of-the-master",
-              "note": "",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
               "timestamp": "17:57",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1491,7 +1491,7 @@
             {
               "name": "Supersonic Soul",
               "itemId": "supersonic-soul",
-              "note": "",
+              "note": "Supersonic running, dashing, hovering, ice mobility, water/lava walking",
               "timestamp": "17:57",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1499,7 +1499,7 @@
             {
               "name": "Flight Mastery Soul",
               "itemId": "flight-mastery-soul",
-              "note": "",
+              "note": "infinite flight, 74 mph max speed, increases gravity",
               "timestamp": "17:57",
               "confidence": "high",
               "subGroup": "Mobility"
@@ -1611,34 +1611,34 @@
             {
               "name": "Soul of the Master",
               "itemId": "soul-of-the-master",
-              "note": "",
+              "note": "immunity to almost all debuffs, enhanced component effects",
               "timestamp": "19:45",
               "confidence": "high",
-              "subGroup": "Class-specific"
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Cosmic Core",
               "itemId": "cosmic-core",
-              "note": "",
+              "note": "immunity to Flames of the Universe, critical strikes can critically strike",
+              "timestamp": "19:45",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Soul of the Universe",
+              "itemId": "soul-of-the-universe",
+              "note": "+50% damage, +25% crit, +25% attack speed, +50% projectile velocity, +100% knockback",
               "timestamp": "19:45",
               "confidence": "high",
               "subGroup": "Class-specific"
             },
             {
-              "name": "Soul of the Universe",
-              "itemId": "soul-of-the-universe",
-              "note": "",
-              "timestamp": "19:45",
-              "confidence": "high",
-              "subGroup": "Mixed Use"
-            },
-            {
               "name": "Anabasis Cell",
               "itemId": "anabasis-cell",
-              "note": "",
+              "note": "charge Styx Energy to endure fatal attacks with 1 life",
               "timestamp": "19:45",
               "confidence": "high",
-              "subGroup": "Mixed Use"
+              "subGroup": "Combat"
             },
             {
               "name": "Burning Desire",
@@ -1651,7 +1651,7 @@
             {
               "name": "Soul of Dimensions",
               "itemId": "soul-of-dimensions",
-              "note": "",
+              "note": "infinite flight, 74 mph max speed, +100 max life, +20% damage reduction, +25% life regen, Supersonic mobility",
               "timestamp": "19:50",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1659,7 +1659,7 @@
             {
               "name": "Soul of Terraria",
               "itemId": "soul-of-terraria",
-              "note": "",
+              "note": "empowered and combined versions of all Force effects",
               "timestamp": "19:50",
               "confidence": "high",
               "subGroup": "Mixed Use"
@@ -1764,7 +1764,7 @@
           "name": "Armor",
           "items": [
             {
-              "name": "Eternal Armor",
+              "name": "Eternal armor",
               "itemId": "eternal-armor",
               "note": "170 defense, +170% damage, +70% critical strike chance, +10 max minions, +10 max sentries, 25% chance to not consume ammo, +20% weapon use speed, +200 max life, +30% damage reduction, +40% movement speed, Phantasmal Spheres shoot deathrays at nearby enemies",
               "timestamp": "20:24",
@@ -1780,7 +1780,8 @@
               "itemId": "soul-of-eternity",
               "note": "Final endgame accessory combining all Souls, Forces, and Enchantments",
               "timestamp": "21:16",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             }
           ]
         },

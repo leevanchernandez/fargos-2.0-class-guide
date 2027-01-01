@@ -6,8 +6,19 @@ const CLASSES_DIR = path.join(ROOT, 'src', 'content', 'classes');
 const STAGES_PATH = path.join(ROOT, 'src', 'content', 'stages.json');
 const MANIFEST_PATH = path.join(ROOT, 'src', 'content', 'items-manifest.json');
 const FLAGGED_PATH = path.join(ROOT, 'sources', 'flagged.json');
+const ENCHANTMENTS_PATH = path.join(ROOT, 'sources', 'enchantment-availability.json');
 const ITEMS_SPRITE_DIR = path.join(ROOT, 'public', 'sprites', 'items');
 const BOSSES_SPRITE_DIR = path.join(ROOT, 'public', 'sprites', 'bosses');
+
+const MANUAL_OVERRIDES = {
+  'the-destroyer': {
+    wiki: 'fargos',
+    canonicalTitle: 'The Destroyer (weapon)',
+    wikiUrl: 'https://fargosmods.wiki.gg/wiki/The_Destroyer_(weapon)',
+    spriteFile: 'File:The Destroyer (weapon).png',
+    forceDownload: true,
+  },
+};
 
 const USER_AGENT =
   'FargosClassGuideBot/1.0 (https://github.com/leevanchernandez/fargos-2.0-class-guide)';
@@ -220,7 +231,36 @@ function collectClassData(stageFilter) {
     }
   }
 
+  if (!stageFilter && fs.existsSync(ENCHANTMENTS_PATH)) {
+    const enchData = JSON.parse(fs.readFileSync(ENCHANTMENTS_PATH, 'utf8'));
+    for (const sec of enchData.sections ?? []) {
+      for (const entry of sec.entries ?? []) {
+        const id = entry.slug || itemSlug(entry.name);
+        if (!bySlug.has(id)) {
+          bySlug.set(id, {
+            id,
+            variantCounts: new Map([[entry.name, 1]]),
+            occurrences: [],
+          });
+        }
+      }
+    }
+  }
+
   return { allClassData, bySlug };
+}
+
+function hasRawItemName(allClassData, targetName) {
+  for (const cls of allClassData) {
+    for (const st of cls.stages) {
+      for (const cat of st.categories) {
+        for (const it of cat.items) {
+          if (it.name === targetName) return true;
+        }
+      }
+    }
+  }
+  return false;
 }
 
 function buildDataAnomalies(allClassData, manifestById) {
@@ -242,19 +282,21 @@ function buildDataAnomalies(allClassData, manifestById) {
     details: preMutantArmors,
   });
 
-  // 2. Monk's armor naming
-  anomalies.push({
-    id: 'monks-armor-title',
-    severity: 'medium',
-    category: 'naming',
-    items: ["Monk's armor"],
-    summary:
-      "Melee Pre-Plantera and Pre-Golem list \"Monk's armor\" (with possessive 's), which has no exact wiki page or sprite file; Terraria's canonical page is \"Monk armor\".",
-  });
+  // 2. Monk's armor naming (only if still present)
+  if (hasRawItemName(allClassData, "Monk's armor")) {
+    anomalies.push({
+      id: 'monks-armor-title',
+      severity: 'medium',
+      category: 'naming',
+      items: ["Monk's armor"],
+      summary:
+        "Melee Pre-Plantera and Pre-Golem list \"Monk's armor\" (with possessive 's), which has no exact wiki page or sprite file; Terraria's canonical page is \"Monk armor\".",
+    });
+  }
 
-  // 3. Eternal armor casing + non-standard gif sprite
+  // 3. Eternal armor casing mismatch (only if still present)
   const eternalEntry = manifestById.get('eternal-armor');
-  if (eternalEntry) {
+  if (eternalEntry && eternalEntry.aliases.length > 1) {
     anomalies.push({
       id: 'eternal-armor-casing-and-sprite',
       severity: 'medium',
@@ -265,28 +307,30 @@ function buildDataAnomalies(allClassData, manifestById) {
     });
   }
 
-  // 4. Obsidian Armor casing
+  // 4. Obsidian Armor casing (only if still present)
   const obsidianEntry = manifestById.get('obsidian-armor');
-  if (obsidianEntry) {
+  if (hasRawItemName(allClassData, 'Obsidian Armor') || (obsidianEntry && obsidianEntry.aliases.length > 1)) {
     anomalies.push({
       id: 'obsidian-armor-casing',
       severity: 'low',
       category: 'naming',
-      items: obsidianEntry.aliases,
+      items: obsidianEntry?.aliases ?? ['Obsidian Armor'],
       summary:
         'Summoner Pre-Evil Boss uses "Obsidian Armor" (capital A), while Terraria wiki\'s canonical page title is "Obsidian armor".',
     });
   }
 
-  // 5. Gilded Sceptre spelling
-  anomalies.push({
-    id: 'gilded-sceptre-spelling',
-    severity: 'medium',
-    category: 'spelling',
-    items: ['Gilded Sceptre'],
-    summary:
-      'Magic Pre-Evil Boss uses British spelling "Gilded Sceptre"; Fargo\'s wiki uses American spelling "Gilded Scepter".',
-  });
+  // 5. Gilded Sceptre spelling (only if still present)
+  if (hasRawItemName(allClassData, 'Gilded Sceptre')) {
+    anomalies.push({
+      id: 'gilded-sceptre-spelling',
+      severity: 'medium',
+      category: 'spelling',
+      items: ['Gilded Sceptre'],
+      summary:
+        'Magic Pre-Evil Boss uses British spelling "Gilded Sceptre"; Fargo\'s wiki uses American spelling "Gilded Scepter".',
+    });
+  }
 
   // 6. Miss Drakovi's Fishing Pole crafting note
   anomalies.push({
@@ -299,18 +343,25 @@ function buildDataAnomalies(allClassData, manifestById) {
       "Melee lists \"Miss Drakovi's Fishing Pole\" with note \"Crafted at Luminite Omniforge\"; its Fargo's wiki page is a stub Patreon item whose recipe template should be verified in-game against 2.0.",
   });
 
-  // 7. Katana crafting note
-  anomalies.push({
-    id: 'katana-crafting-note',
-    severity: 'high',
-    category: 'note_accuracy',
-    items: ['Katana'],
-    stageIds: ['pre-evil-boss'],
-    summary:
-      'Melee Pre-Evil Boss notes Katana as "Crafted at Tinkerer\'s Workshop (Traveling Merchant)". Katana is normally purchased from the Traveling Merchant (not crafted).',
-  });
+  // 7. Katana crafting note (only if still wrong)
+  const melee = allClassData.find((c) => c.class === 'melee');
+  const preEvil = melee?.stages.find((s) => s.stageId === 'pre-evil-boss');
+  const katana = preEvil?.categories
+    .find((c) => c.name === 'Weapons')
+    ?.items.find((it) => it.name === 'Katana');
+  if (katana && /Crafted at Tinkerer/i.test(katana.note ?? '')) {
+    anomalies.push({
+      id: 'katana-crafting-note',
+      severity: 'high',
+      category: 'note_accuracy',
+      items: ['Katana'],
+      stageIds: ['pre-evil-boss'],
+      summary:
+        'Melee Pre-Evil Boss notes Katana as "Crafted at Tinkerer\'s Workshop (Traveling Merchant)". Katana is normally purchased from the Traveling Merchant (not crafted).',
+    });
+  }
 
-  // 8. Accessory sub-group prefix coverage
+  // 8. Accessory sub-group prefix coverage (only if any class is missing subGroups)
   const prefixStats = allClassData.map((cls) => {
     let total = 0;
     let withSubGroup = 0;
@@ -325,14 +376,15 @@ function buildDataAnomalies(allClassData, manifestById) {
     }
     return { class: cls.class, total, withSubGroup, emptyNotesAfterSplit };
   });
-  anomalies.push({
-    id: 'accessory-subgroup-coverage',
-    severity: 'medium',
-    category: 'schema_completeness',
-    summary:
-      'Melee and Ranged label accessory sub-groups (72/73 each; only Endgame Soul of Eternity has no prefix), whereas Magic and Summoner have 0/73 sub-group prefixes. Ranged also omits descriptive text after the sub-group label on most accessories.',
-    details: prefixStats,
-  });
+  if (prefixStats.some((st) => st.withSubGroup < st.total)) {
+    anomalies.push({
+      id: 'accessory-subgroup-coverage',
+      severity: 'medium',
+      category: 'schema_completeness',
+      summary: 'Some accessories are missing canonical sub-group labels.',
+      details: prefixStats,
+    });
+  }
 
   // 9. Empty weapon notes in Magic & Ranged-only Ammo category
   let emptyMagicWeapons = 0;
@@ -360,10 +412,9 @@ function buildDataAnomalies(allClassData, manifestById) {
       'Only Melee raw stageNotes included explicit "Side bosses:" / "Main boss:" suffixes across all 12 combat stages (Summoner matched on Pre-Deviantt and Pre-Mechanical; Ranged and Magic omitted them). Canonical boss lists were extracted into src/content/stages.json.',
   });
 
-  // 11. Melee vs Ranged sub-group classification differences for shared accessories
+  // 11. Cross-class sub-group classification differences for shared accessories
   const grpByItem = new Map();
   for (const cls of allClassData) {
-    if (!['melee', 'ranged'].includes(cls.class)) continue;
     for (const s of cls.stages) {
       for (const it of s.categories.find((c) => c.name === 'Accessories')?.items ?? []) {
         if (!it.subGroup) continue;
@@ -384,7 +435,7 @@ function buildDataAnomalies(allClassData, manifestById) {
       id: 'shared-accessory-subgroup-diff',
       severity: 'low',
       category: 'cross_class_consistency',
-      summary: `${diffs.length} shared accessories receive different sub-group labels between Melee and Ranged (including Mutant Antibodies differing across stages within Ranged).`,
+      summary: `${diffs.length} shared accessories receive different sub-group labels across classes.`,
       details: diffs,
     });
   }
@@ -489,6 +540,25 @@ async function main() {
     iiprop: 'url|size',
   });
 
+  // 2b. Manual override sprite file lookups
+  const overrideFileHits = new Map();
+  const overrideFilesByWiki = { fargos: [], terraria: [] };
+  for (const ov of Object.values(MANUAL_OVERRIDES)) {
+    if (ov.spriteFile && overrideFilesByWiki[ov.wiki]) {
+      overrideFilesByWiki[ov.wiki].push(ov.spriteFile);
+    }
+  }
+  for (const wikiKey of ['fargos', 'terraria']) {
+    if (overrideFilesByWiki[wikiKey].length === 0) continue;
+    const hits = await batchQuery(wikiKey, overrideFilesByWiki[wikiKey], {
+      prop: 'imageinfo',
+      iiprop: 'url|size',
+    });
+    for (const [k, v] of hits) {
+      overrideFileHits.set(`${wikiKey}:${k}`, v);
+    }
+  }
+
   const unresolvedItems = [];
   const manifest = [];
   const fallbackPageLookups = { fargos: [], terraria: [] };
@@ -496,6 +566,26 @@ async function main() {
   // Preliminary pass to collect pages needing infobox fallback image lookup
   const interim = new Map();
   for (const it of items) {
+    const override = MANUAL_OVERRIDES[it.id];
+    if (override) {
+      const fileHit = overrideFileHits.get(`${override.wiki}:${override.spriteFile}`) ?? null;
+      interim.set(it.id, {
+        wiki: override.wiki,
+        pageHit: {
+          finalTitle: override.canonicalTitle,
+          page: { fullurl: override.wikiUrl },
+          redirected: false,
+        },
+        ambiguousRedirectTo: null,
+        fileWiki: override.wiki,
+        fileHit,
+        fileTitle: override.spriteFile,
+        nonStandardSprite: null,
+        forceDownload: Boolean(override.forceDownload),
+      });
+      continue;
+    }
+
     const fPage = fargoPages.get(it.name);
     const tPage = terrariaPages.get(it.name);
 
@@ -550,6 +640,7 @@ async function main() {
       fileHit,
       fileTitle: fileHit ? fileKey : null,
       nonStandardSprite: null,
+      forceDownload: false,
     });
   }
 
@@ -647,7 +738,7 @@ async function main() {
       height = imgInfo.height ?? null;
       const destPath = path.join(ROOT, 'public', sprite);
       try {
-        const res = await downloadFile(imgInfo.url, destPath, force);
+        const res = await downloadFile(imgInfo.url, destPath, force || Boolean(state.forceDownload));
         if (res.skipped) cachedSprites++;
         else downloadedSprites++;
       } catch (err) {

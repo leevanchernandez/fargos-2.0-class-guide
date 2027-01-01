@@ -210,6 +210,46 @@ const SUBGROUP_CANONICAL = {
   mobility: 'Mobility',
 };
 
+const ITEM_NAME_REWRITES = {
+  'Gilded Sceptre': 'Gilded Scepter',
+  "Monk's armor": 'Monk armor',
+  'Obsidian Armor': 'Obsidian armor',
+  'Eternal Armor': 'Eternal armor',
+};
+
+const ACCESSORY_SUBGROUP_OVERRIDES = {
+  // Unified 9 conflicts
+  'supreme-deathbringer-fairy': 'Mixed Use',
+  'wizard-enchantment': 'Combat',
+  'force-of-earth': 'Mixed Use',
+  'cosmic-core': 'Combat',
+  'force-of-cosmos': 'Mixed Use',
+  'soul-of-the-universe': 'Class-specific',
+  'anabasis-cell': 'Combat',
+  'soul-of-the-master': 'Mixed Use',
+  'mutant-antibodies': 'Combat',
+  // Assigned 19 Magic/Summoner/Endgame accessories
+  'arch-wizards-soul': 'Class-specific',
+  'band-of-starpower': 'Class-specific',
+  'celestial-emblem': 'Class-specific',
+  'conjurists-soul': 'Class-specific',
+  'master-ninja-gear': 'Mobility',
+  'meteor-enchantment': 'Combat',
+  'nebula-enchantment': 'Class-specific',
+  'necromantic-scroll': 'Class-specific',
+  'papyrus-scarab': 'Class-specific',
+  'pearlwood-enchantment': 'Class-specific',
+  'pygmy-necklace': 'Class-specific',
+  'rotting-heart': 'Mixed Use',
+  'shark-tooth-necklace': 'Combat',
+  'sorcerer-emblem': 'Class-specific',
+  'soul-of-eternity': 'Mixed Use',
+  'spider-enchantment': 'Class-specific',
+  'squires-shield': 'Class-specific',
+  'summoner-emblem': 'Class-specific',
+  'tiki-enchantment': 'Class-specific',
+};
+
 function parseBossSentences(notes) {
   let cleaned = notes ?? '';
   let sideBossNames = [];
@@ -270,7 +310,15 @@ function main() {
 
   let totalItems = 0;
   let splitCount = 0;
+  let backfilledNotes = 0;
 
+  // Canonical accessory subGroup map seeded with explicit overrides
+  const canonicalSubGroup = new Map(Object.entries(ACCESSORY_SUBGROUP_OVERRIDES));
+  // Non-empty accessory notes by class for backfilling shared accessories
+  const accessoryNotesByClass = new Map(CLASS_MAP.map((c) => [c.className, new Map()]));
+
+  // Pass 1: Read and normalize all 4 classes
+  const classOutputs = [];
   for (const cfg of CLASS_MAP) {
     const rawPath = path.join(RAW_DIR, cfg.rawFile);
     const raw = JSON.parse(fs.readFileSync(rawPath, 'utf8'));
@@ -278,6 +326,8 @@ function main() {
     if (!Array.isArray(raw.stages) || raw.stages.length !== CANONICAL_STAGES.length) {
       throw new Error(`${cfg.rawFile} has ${raw.stages?.length} stages, expected ${CANONICAL_STAGES.length}`);
     }
+
+    const classNoteMap = accessoryNotesByClass.get(cfg.className);
 
     const stages = raw.stages.map((rawStage, index) => {
       const canonical = CANONICAL_STAGES[index];
@@ -302,19 +352,34 @@ function main() {
           name: cat.name,
           items: cat.items.map((item) => {
             totalItems++;
+            const canonicalName = ITEM_NAME_REWRITES[item.name] ?? item.name;
+            const id = itemSlug(canonicalName);
+            let note = (item.note ?? '').trim();
+
+            if (cfg.className === 'melee' && canonical.id === 'pre-evil-boss' && canonicalName === 'Katana') {
+              note = 'Sold by Traveling Merchant';
+            }
+
             const normalizedItem = {
-              name: item.name,
-              itemId: itemSlug(item.name),
-              note: (item.note ?? '').trim(),
+              name: canonicalName,
+              itemId: id,
+              note,
               timestamp: item.timestamp ?? '',
               confidence: item.confidence ?? 'high',
             };
+
             if (cat.name === 'Accessories') {
-              const split = splitAccessoryNote(item.note);
+              const split = splitAccessoryNote(note);
               if (split.subGroup) {
                 normalizedItem.subGroup = split.subGroup;
                 normalizedItem.note = split.note;
                 splitCount++;
+                if (!canonicalSubGroup.has(id)) {
+                  canonicalSubGroup.set(id, split.subGroup);
+                }
+              }
+              if (normalizedItem.note && !classNoteMap.has(id)) {
+                classNoteMap.set(id, normalizedItem.note);
               }
             }
             return normalizedItem;
@@ -329,16 +394,53 @@ function main() {
       };
     });
 
-    const outObj = {
+    classOutputs.push({
       id: cfg.id,
       class: cfg.className,
       label: cfg.label,
       stages,
-    };
+    });
+  }
 
-    const outPath = path.join(OUT_CLASSES_DIR, `${cfg.id}.json`);
+  // Pass 2: Standardize accessory subGroup across all 4 classes & backfill empty accessory notes
+  const backfillOrder = ['melee', 'magic', 'summoner', 'ranged'];
+  const missingSubGroups = new Set();
+
+  for (const outObj of classOutputs) {
+    for (const stage of outObj.stages) {
+      for (const cat of stage.categories) {
+        if (cat.name !== 'Accessories') continue;
+        for (const item of cat.items) {
+          const subGroup = canonicalSubGroup.get(item.itemId);
+          if (!subGroup) {
+            missingSubGroups.add(`${item.itemId} (${item.name})`);
+          } else {
+            item.subGroup = subGroup;
+          }
+
+          if (!item.note) {
+            for (const srcClass of backfillOrder) {
+              const candidate = accessoryNotesByClass.get(srcClass)?.get(item.itemId);
+              if (candidate) {
+                item.note = candidate;
+                backfilledNotes++;
+                break;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  if (missingSubGroups.size > 0) {
+    throw new Error(`Missing canonical subGroup for accessories: ${[...missingSubGroups].join(', ')}`);
+  }
+
+  for (const outObj of classOutputs) {
+    const outPath = path.join(OUT_CLASSES_DIR, `${outObj.id}.json`);
     fs.writeFileSync(outPath, JSON.stringify(outObj, null, 2) + '\n', 'utf8');
-    console.log(`Wrote ${path.relative(ROOT, outPath)} (${stages.length} stages)`);
+    console.log(`Wrote ${path.relative(ROOT, outPath)} (${outObj.stages.length} stages)`);
   }
 
   const stagesOutput = CANONICAL_STAGES.map((st, order) => {
@@ -355,7 +457,7 @@ function main() {
 
   fs.writeFileSync(OUT_STAGES, JSON.stringify(stagesOutput, null, 2) + '\n', 'utf8');
   console.log(
-    `Wrote ${path.relative(ROOT, OUT_STAGES)} (${stagesOutput.length} stages, ${totalItems} total item rows, ${splitCount} accessory sub-groups parsed)`,
+    `Wrote ${path.relative(ROOT, OUT_STAGES)} (${stagesOutput.length} stages, ${totalItems} total item rows, ${splitCount} accessory sub-groups parsed, ${backfilledNotes} accessory notes backfilled)`,
   );
 }
 

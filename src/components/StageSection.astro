@@ -1,5 +1,6 @@
 ---
 import ItemRow, { type ManifestItem } from './ItemRow.astro';
+import type { EnchantmentTierBadge } from '../utils/enchantments';
 import { spriteUrl } from '../utils/paths';
 
 export interface BossBadge {
@@ -42,10 +43,11 @@ export interface ClassStageData {
 interface Props {
   stage: StageMeta;
   classStages: ClassStageData[];
-  manifestMap: Map<string, ManifestItem>;
+  manifestMap: ReadonlyMap<string, ManifestItem>;
+  enchantmentBadgeMap?: ReadonlyMap<string, EnchantmentTierBadge>;
 }
 
-const { stage, classStages, manifestMap } = Astro.props;
+const { stage, classStages, manifestMap, enchantmentBadgeMap } = Astro.props;
 
 const CLASS_ORDER: Array<'melee' | 'ranged' | 'magic' | 'summoner'> = [
   'melee',
@@ -259,6 +261,7 @@ function groupAccessories(items: ClassItem[]) {
                     name={item.name}
                     note={item.note}
                     manifest={manifestMap.get(item.itemId)}
+                    enchantmentBadge={enchantmentBadgeMap?.get(item.itemId)}
                   />
                 ))}
               </ul>
@@ -275,6 +278,7 @@ function groupAccessories(items: ClassItem[]) {
                     name={item.name}
                     note={item.note}
                     manifest={manifestMap.get(item.itemId)}
+                    enchantmentBadge={enchantmentBadgeMap?.get(item.itemId)}
                   />
                 ))}
               </ul>
@@ -298,6 +302,7 @@ function groupAccessories(items: ClassItem[]) {
                             name={item.name}
                             note={item.note}
                             manifest={manifestMap.get(item.itemId)}
+                            enchantmentBadge={enchantmentBadgeMap?.get(item.itemId)}
                           />
                         ))}
                       </ul>
@@ -311,6 +316,7 @@ function groupAccessories(items: ClassItem[]) {
                       name={item.name}
                       note={item.note}
                       manifest={manifestMap.get(item.itemId)}
+                      enchantmentBadge={enchantmentBadgeMap?.get(item.itemId)}
                     />
                   ))}
                 </ul>
@@ -329,6 +335,7 @@ function groupAccessories(items: ClassItem[]) {
                       name={item.name}
                       note={item.note}
                       manifest={manifestMap.get(item.itemId)}
+                      enchantmentBadge={enchantmentBadgeMap?.get(item.itemId)}
                     />
                   ))}
                 </ul>
@@ -354,6 +361,9 @@ function groupAccessories(items: ClassItem[]) {
 </section>
 
 <script>
+  const STORAGE_KEY = 'fargos-active-class';
+  const VALID_CLASSES = new Set(['melee', 'ranged', 'magic', 'summoner']);
+
   const ACTIVE_CLASSES = [
     'is-active',
     'border-x',
@@ -374,7 +384,9 @@ function groupAccessories(items: ClassItem[]) {
     'hover:text-[var(--color-wiki-text)]',
   ];
 
-  function activateTab(section: HTMLElement, targetClass: string) {
+  const allSections = Array.from(document.querySelectorAll<HTMLElement>('[data-stage-section]'));
+
+  function activateTabInSection(section: HTMLElement, targetClass: string) {
     const tabs = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-tab-target]'));
     const panels = Array.from(section.querySelectorAll<HTMLElement>('[data-tab-panel]'));
 
@@ -396,12 +408,45 @@ function groupAccessories(items: ClassItem[]) {
     }
   }
 
-  for (const section of document.querySelectorAll<HTMLElement>('[data-stage-section]')) {
+  function applyClassToAll(targetClass: string) {
+    if (!VALID_CLASSES.has(targetClass)) return;
+    for (const section of allSections) {
+      activateTabInSection(section, targetClass);
+    }
+  }
+
+  function selectClassGlobally(targetClass: string, originSection: HTMLElement) {
+    if (!VALID_CLASSES.has(targetClass)) return;
+    const beforeTop = originSection.getBoundingClientRect().top;
+    applyClassToAll(targetClass);
+    const afterTop = originSection.getBoundingClientRect().top;
+    const delta = afterTop - beforeTop;
+    if (Math.abs(delta) > 0.5) {
+      window.scrollBy({ top: delta, left: 0, behavior: 'instant' as ScrollBehavior });
+    }
+    try {
+      window.localStorage.setItem(STORAGE_KEY, targetClass);
+    } catch {
+      // Ignore storage write errors in restricted contexts.
+    }
+  }
+
+  try {
+    const savedClass = window.localStorage.getItem(STORAGE_KEY);
+    if (savedClass && VALID_CLASSES.has(savedClass)) {
+      applyClassToAll(savedClass);
+    }
+  } catch {
+    // Ignore storage read errors in restricted contexts.
+  }
+
+  for (const section of allSections) {
     const tabs = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-tab-target]'));
     tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => {
-        if (tab.dataset.tabTarget) {
-          activateTab(section, tab.dataset.tabTarget);
+        const targetClass = tab.dataset.tabTarget;
+        if (targetClass) {
+          selectClassGlobally(targetClass, section);
         }
       });
       tab.addEventListener('keydown', (event) => {
@@ -413,10 +458,11 @@ function groupAccessories(items: ClassItem[]) {
         if (nextIndex >= 0) {
           event.preventDefault();
           const nextTab = tabs[nextIndex];
-          nextTab.focus();
-          if (nextTab.dataset.tabTarget) {
-            activateTab(section, nextTab.dataset.tabTarget);
+          const targetClass = nextTab.dataset.tabTarget;
+          if (targetClass) {
+            selectClassGlobally(targetClass, section);
           }
+          nextTab.focus({ preventScroll: true });
         }
       });
     });

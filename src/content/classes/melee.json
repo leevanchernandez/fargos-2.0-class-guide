@@ -125,7 +125,7 @@
             {
               "name": "Katana",
               "itemId": "katana",
-              "note": "Crafted at Tinkerer's Workshop (Traveling Merchant)",
+              "note": "Sold by Traveling Merchant",
               "timestamp": "03:23",
               "confidence": "high"
             },
@@ -361,7 +361,7 @@
               "note": "increases dashing and falling speed, summons Skeletron arms",
               "timestamp": "06:22",
               "confidence": "high",
-              "subGroup": "Combat"
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Molten Enchantment",
@@ -538,8 +538,8 @@
           "name": "Armor",
           "items": [
             {
-              "name": "Monk's armor",
-              "itemId": "monks-armor",
+              "name": "Monk armor",
+              "itemId": "monk-armor",
               "note": "46 defense; +20% melee damage, +15% melee crit, +20% melee speed, +2 max sentries, +20% movement speed",
               "timestamp": "08:48",
               "confidence": "high"
@@ -643,8 +643,8 @@
           "name": "Armor",
           "items": [
             {
-              "name": "Monk's armor",
-              "itemId": "monks-armor",
+              "name": "Monk armor",
+              "itemId": "monk-armor",
               "note": "46 defense",
               "timestamp": "10:42",
               "confidence": "high"
@@ -1007,7 +1007,7 @@
               "note": "charge when not attacking, damaging debuffs deal 100% more damage, jump/speed boost",
               "timestamp": "17:20",
               "confidence": "high",
-              "subGroup": "Combat"
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Force of Terra",
@@ -1120,7 +1120,7 @@
               "note": "generates up to 4 moons while attacking, launch on stop, move speed and light",
               "timestamp": "18:36",
               "confidence": "high",
-              "subGroup": "Combat"
+              "subGroup": "Mixed Use"
             },
             {
               "name": "Force of Terra",
@@ -1321,7 +1321,8 @@
               "itemId": "soul-of-eternity",
               "note": "Combines all Souls with massive offense, defense, mobility, and utility bonuses",
               "timestamp": "22:00",
-              "confidence": "high"
+              "confidence": "high",
+              "subGroup": "Mixed Use"
             }
           ]
         }

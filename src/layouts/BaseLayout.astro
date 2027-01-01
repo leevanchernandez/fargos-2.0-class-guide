@@ -1,16 +1,22 @@
 ---
+import { getCollection } from 'astro:content';
 import '../styles/global.css';
-import { withBase } from '../utils/paths';
+import { spriteUrl, withBase } from '../utils/paths';
 
 interface Props {
   title: string;
   description?: string;
+  activeNav?: 'setups' | 'enchantments';
 }
 
 const {
   title,
   description = "Fargo's Souls Mod 2.0 Eternity Mode class progression guide covering Melee, Ranged, Magic, and Summoner setups.",
+  activeNav,
 } = Astro.props;
+
+const allStages = (await getCollection('stages')).sort((a, b) => a.data.order - b.data.order);
+const brandSprite = spriteUrl('sprites/items/soul-of-eternity.png');
 ---
 
 <!doctype html>
@@ -20,11 +26,7 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a1f1a' stroke='%236e442e' stroke-width='2'/%3E%3Ctext x='16' y='21' font-family='system-ui,sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%23e0a458'%3EFS%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" type="image/png" href={brandSprite} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -34,37 +36,113 @@ const {
   </head>
   <body class="text-[var(--color-wiki-text)] antialiased">
     <header class="sticky top-0 z-30 border-b border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-topbar)]/95 backdrop-blur-sm">
-      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 sm:gap-3 sm:px-6 sm:py-2.5">
         <a
           href={withBase('/')}
-          class="flex min-w-0 items-center gap-2.5 text-[var(--color-wiki-text)] no-underline hover:text-white"
+          class="flex min-w-0 items-center gap-2 text-[var(--color-wiki-text)] no-underline hover:text-white sm:gap-2.5"
         >
-          <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded border border-[var(--color-wiki-border)] bg-[#2a1f1a] text-xs font-bold tracking-tight text-[var(--color-boss-main)]">
-            FS
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border border-[var(--color-wiki-border)] bg-[#2a1f1a]">
+            <img
+              src={brandSprite}
+              alt="Fargo's Souls"
+              width="28"
+              height="28"
+              class="pixelated h-7 w-7 object-contain"
+            />
           </span>
-          <span class="truncate text-sm font-semibold sm:text-[15px]">
-            Fargo's Souls 2.0
-            <span class="hidden font-normal text-[var(--color-wiki-text-muted)] sm:inline"> · Class Setups</span>
+          <span class="truncate text-[13px] font-semibold sm:text-[15px]">
+            Fargo's <span class="hidden sm:inline">Souls </span>2.0
+            <span class="hidden font-normal text-[var(--color-wiki-text-muted)] md:inline"> · Class Setups</span>
           </span>
         </a>
-        <nav aria-label="Primary navigation" class="flex shrink-0 items-center gap-3 text-xs sm:text-sm">
+
+        <nav
+          aria-label="Primary navigation"
+          class="flex shrink-0 items-center gap-2 text-xs sm:gap-4 sm:text-sm"
+        >
           <a
-            href={withBase('#pre-boss')}
-            class="text-[var(--color-wiki-link)] no-underline transition-colors hover:text-[var(--color-wiki-link-hover)] hover:underline"
+            href={withBase('/')}
+            aria-current={activeNav === 'setups' ? 'page' : undefined}
+            class:list={[
+              'whitespace-nowrap no-underline transition-colors hover:underline',
+              activeNav === 'setups'
+                ? 'font-semibold text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)]'
+                : 'text-[var(--color-wiki-text-secondary)] hover:text-[var(--color-wiki-text)]',
+            ]}
           >
-            Pre-Boss
+            Class Setups
           </a>
           <a
-            href={withBase('#roadmap')}
-            class="text-[var(--color-wiki-text-secondary)] no-underline transition-colors hover:text-[var(--color-wiki-text)] hover:underline"
+            href={withBase('/enchantments/')}
+            aria-current={activeNav === 'enchantments' ? 'page' : undefined}
+            class:list={[
+              'whitespace-nowrap no-underline transition-colors hover:underline',
+              activeNav === 'enchantments'
+                ? 'font-semibold text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)]'
+                : 'text-[var(--color-wiki-text-secondary)] hover:text-[var(--color-wiki-text)]',
+            ]}
           >
-            Roadmap
+            Enchantments
           </a>
+
+          <div class="relative" data-stage-jump>
+            <button
+              type="button"
+              data-stage-jump-trigger
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="stage-jump-menu"
+              class="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded border border-[var(--color-wiki-border-soft)] bg-[#231b18] px-2 py-1 text-xs font-medium text-[var(--color-wiki-text)] transition-colors hover:border-[var(--color-wiki-border)] hover:bg-[#2c211d] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-wiki-link)] sm:px-2.5 sm:text-[13px]"
+            >
+              <span>Stage Jump</span>
+              <svg
+                data-stage-jump-chevron
+                class="h-3.5 w-3.5 text-[var(--color-wiki-text-muted)] transition-transform duration-150"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </button>
+
+            <div
+              id="stage-jump-menu"
+              data-stage-jump-menu
+              hidden
+              class="stage-jump-panel absolute right-0 top-full z-40 mt-2 w-64 max-w-[calc(100vw-1.5rem)] rounded-md p-1.5"
+            >
+              <div class="border-b border-[var(--color-wiki-border-soft)] px-2 pb-1.5 pt-1 text-[10.5px] font-semibold uppercase tracking-wider text-[var(--color-wiki-text-muted)]">
+                Jump to Stage ({allStages.length})
+              </div>
+              <ol class="mt-1 max-h-[70vh] space-y-0.5 overflow-y-auto">
+                {allStages.map((s) => (
+                  <li>
+                    <a
+                      href={withBase(`/#${s.data.id}`)}
+                      data-stage-jump-link
+                      class="flex items-center gap-2 rounded px-2 py-1.5 text-xs text-[var(--color-wiki-text)] no-underline transition-colors hover:bg-white/[0.06] hover:text-[var(--color-wiki-link)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-wiki-link)]"
+                    >
+                      <span class="w-5 shrink-0 font-mono text-[11px] text-[var(--color-wiki-text-muted)]">
+                        {String(s.data.order + 1).padStart(2, '0')}
+                      </span>
+                      <span class="truncate">{s.data.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+
           <a
             href="https://fargosmods.wiki.gg/"
             target="_blank"
             rel="noopener noreferrer"
-            class="hidden text-[var(--color-wiki-text-muted)] no-underline transition-colors hover:text-[var(--color-wiki-link)] hover:underline sm:inline"
+            class="hidden whitespace-nowrap text-[var(--color-wiki-text-muted)] no-underline transition-colors hover:text-[var(--color-wiki-link)] hover:underline sm:inline"
           >
             wiki.gg ↗
           </a>
@@ -79,7 +157,7 @@ const {
     <footer class="mt-10 border-t border-[var(--color-wiki-border-soft)] bg-[#110e0d]">
       <div class="mx-auto flex max-w-6xl flex-col gap-1.5 px-4 py-5 text-xs text-[var(--color-wiki-text-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <p>
-          Progression prototype based on Brome's Fargo's Souls 2.0 extracts · Assets sourced from
+          Progression guide based on Brome's Fargo's Souls 2.0 extracts · Assets sourced from
           <a
             href="https://fargosmods.wiki.gg/"
             target="_blank"
@@ -98,8 +176,55 @@ const {
             terraria.wiki.gg
           </a>.
         </p>
-        <p class="shrink-0">Phase 1 · Pre-Boss Golden Prototype</p>
+        <p class="shrink-0">Fargo's Souls 2.0 · Eternity Mode</p>
       </div>
     </footer>
+
+    <script>
+      const jumpRoot = document.querySelector<HTMLElement>('[data-stage-jump]');
+      if (jumpRoot) {
+        const trigger = jumpRoot.querySelector<HTMLButtonElement>('[data-stage-jump-trigger]');
+        const menu = jumpRoot.querySelector<HTMLElement>('[data-stage-jump-menu]');
+        const chevron = jumpRoot.querySelector<SVGElement>('[data-stage-jump-chevron]');
+        const links = jumpRoot.querySelectorAll<HTMLAnchorElement>('[data-stage-jump-link]');
+
+        const setOpen = (open: boolean) => {
+          if (!trigger || !menu) return;
+          menu.hidden = !open;
+          trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (chevron) {
+            chevron.classList.toggle('rotate-180', open);
+          }
+        };
+
+        const isOpen = () => Boolean(menu && !menu.hidden);
+
+        trigger?.addEventListener('click', (event) => {
+          event.stopPropagation();
+          setOpen(!isOpen());
+        });
+
+        for (const link of links) {
+          link.addEventListener('click', () => {
+            setOpen(false);
+          });
+        }
+
+        document.addEventListener('click', (event) => {
+          if (!isOpen()) return;
+          const target = event.target;
+          if (target instanceof Node && !jumpRoot.contains(target)) {
+            setOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && isOpen()) {
+            setOpen(false);
+            trigger?.focus();
+          }
+        });
+      }
+    </script>
   </body>
 </html>

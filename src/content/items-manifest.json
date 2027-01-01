@@ -14,6 +14,20 @@
     "status": "verified"
   },
   {
+    "id": "adamantite-enchantment",
+    "name": "Adamantite Enchantment",
+    "aliases": [
+      "Adamantite Enchantment"
+    ],
+    "sprite": "sprites/items/adamantite-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Adamantite_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Adamantite Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "adamantite-glaive",
     "name": "Adamantite Glaive",
     "aliases": [
@@ -56,6 +70,76 @@
     "status": "verified"
   },
   {
+    "id": "ancient-cobalt-enchantment",
+    "name": "Ancient Cobalt Enchantment",
+    "aliases": [
+      "Ancient Cobalt Enchantment"
+    ],
+    "sprite": "sprites/items/ancient-cobalt-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Cobalt_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ancient Cobalt Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "ancient-hallowed-enchantment",
+    "name": "Ancient Hallowed Enchantment",
+    "aliases": [
+      "Ancient Hallowed Enchantment"
+    ],
+    "sprite": "sprites/items/ancient-hallowed-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Hallowed_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ancient Hallowed Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "ancient-shadow-enchantment",
+    "name": "Ancient Shadow Enchantment",
+    "aliases": [
+      "Ancient Shadow Enchantment"
+    ],
+    "sprite": "sprites/items/ancient-shadow-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Shadow_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ancient Shadow Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "angler-enchantment",
+    "name": "Angler Enchantment",
+    "aliases": [
+      "Angler Enchantment"
+    ],
+    "sprite": "sprites/items/angler-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Angler_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Angler Enchantment",
+    "width": 34,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "apprentice-enchantment",
+    "name": "Apprentice Enchantment",
+    "aliases": [
+      "Apprentice Enchantment"
+    ],
+    "sprite": "sprites/items/apprentice-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Apprentice_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Apprentice Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "aqua-scepter",
     "name": "Aqua Scepter",
     "aliases": [
@@ -81,6 +165,20 @@
     "canonicalTitle": "Arch Wizard's Soul",
     "width": 46,
     "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "ash-wood-enchantment",
+    "name": "Ash Wood Enchantment",
+    "aliases": [
+      "Ash Wood Enchantment"
+    ],
+    "sprite": "sprites/items/ash-wood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ash_Wood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ash Wood Enchantment",
+    "width": 40,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -165,6 +263,20 @@
     "canonicalTitle": "Bee armor",
     "width": 26,
     "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "bee-enchantment",
+    "name": "Bee Enchantment",
+    "aliases": [
+      "Bee Enchantment"
+    ],
+    "sprite": "sprites/items/bee-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Bee_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Bee Enchantment",
+    "width": 38,
+    "height": 46,
     "status": "verified"
   },
   {
@@ -392,6 +504,20 @@
     "status": "sprite_only"
   },
   {
+    "id": "cactus-enchantment",
+    "name": "Cactus Enchantment",
+    "aliases": [
+      "Cactus Enchantment"
+    ],
+    "sprite": "sprites/items/cactus-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cactus_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Cactus Enchantment",
+    "width": 42,
+    "height": 46,
+    "status": "verified"
+  },
+  {
     "id": "celestial-emblem",
     "name": "Celestial Emblem",
     "aliases": [
@@ -462,6 +588,20 @@
     "status": "verified"
   },
   {
+    "id": "chlorophyte-enchantment",
+    "name": "Chlorophyte Enchantment",
+    "aliases": [
+      "Chlorophyte Enchantment"
+    ],
+    "sprite": "sprites/items/chlorophyte-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Chlorophyte_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Chlorophyte Enchantment",
+    "width": 40,
+    "height": 42,
+    "status": "verified"
+  },
+  {
     "id": "chlorophyte-saber",
     "name": "Chlorophyte Saber",
     "aliases": [
@@ -501,6 +641,20 @@
     "canonicalTitle": "Clockwork Assault Rifle",
     "width": 56,
     "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "cobalt-enchantment",
+    "name": "Cobalt Enchantment",
+    "aliases": [
+      "Cobalt Enchantment"
+    ],
+    "sprite": "sprites/items/cobalt-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cobalt_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Cobalt Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -588,6 +742,20 @@
     "status": "verified"
   },
   {
+    "id": "crimson-enchantment",
+    "name": "Crimson Enchantment",
+    "aliases": [
+      "Crimson Enchantment"
+    ],
+    "sprite": "sprites/items/crimson-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Crimson_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Crimson Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "crystal-assassin-enchantment",
     "name": "Crystal Assassin Enchantment",
     "aliases": [
@@ -655,6 +823,20 @@
     "canonicalTitle": "Cutlass",
     "width": 40,
     "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "dark-artist-enchantment",
+    "name": "Dark Artist Enchantment",
+    "aliases": [
+      "Dark Artist Enchantment"
+    ],
+    "sprite": "sprites/items/dark-artist-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Dark_Artist_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Dark Artist Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -798,6 +980,20 @@
     "status": "verified"
   },
   {
+    "id": "ebonwood-enchantment",
+    "name": "Ebonwood Enchantment",
+    "aliases": [
+      "Ebonwood Enchantment"
+    ],
+    "sprite": "sprites/items/ebonwood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ebonwood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ebonwood Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "elf-melter",
     "name": "Elf Melter",
     "aliases": [
@@ -843,8 +1039,7 @@
     "id": "eternal-armor",
     "name": "Eternal armor",
     "aliases": [
-      "Eternal armor",
-      "Eternal Armor"
+      "Eternal armor"
     ],
     "sprite": "sprites/items/eternal-armor.gif",
     "wikiUrl": "https://fargosmods.wiki.gg/wiki/Eternal_armor",
@@ -1107,6 +1302,20 @@
     "status": "verified"
   },
   {
+    "id": "forbidden-enchantment",
+    "name": "Forbidden Enchantment",
+    "aliases": [
+      "Forbidden Enchantment"
+    ],
+    "sprite": "sprites/items/forbidden-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Forbidden_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Forbidden Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "force-of-cosmos",
     "name": "Force of Cosmos",
     "aliases": [
@@ -1177,6 +1386,20 @@
     "status": "verified"
   },
   {
+    "id": "fossil-enchantment",
+    "name": "Fossil Enchantment",
+    "aliases": [
+      "Fossil Enchantment"
+    ],
+    "sprite": "sprites/items/fossil-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Fossil_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Fossil Enchantment",
+    "width": 38,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "frost-armor",
     "name": "Frost armor",
     "aliases": [
@@ -1188,6 +1411,20 @@
     "canonicalTitle": "Frost armor",
     "width": 28,
     "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "frost-enchantment",
+    "name": "Frost Enchantment",
+    "aliases": [
+      "Frost Enchantment"
+    ],
+    "sprite": "sprites/items/frost-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Frost_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Frost Enchantment",
+    "width": 36,
+    "height": 44,
     "status": "verified"
   },
   {
@@ -1247,18 +1484,46 @@
     "status": "verified"
   },
   {
-    "id": "gilded-sceptre",
-    "name": "Gilded Sceptre",
+    "id": "gilded-scepter",
+    "name": "Gilded Scepter",
     "aliases": [
-      "Gilded Sceptre"
+      "Gilded Scepter"
     ],
-    "sprite": null,
-    "wikiUrl": null,
-    "wiki": null,
-    "canonicalTitle": null,
-    "width": null,
-    "height": null,
-    "status": "flagged"
+    "sprite": "sprites/items/gilded-scepter.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gilded_Scepter",
+    "wiki": "fargos",
+    "canonicalTitle": "Gilded Scepter",
+    "width": 48,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "gladiator-enchantment",
+    "name": "Gladiator Enchantment",
+    "aliases": [
+      "Gladiator Enchantment"
+    ],
+    "sprite": "sprites/items/gladiator-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gladiator_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Gladiator Enchantment",
+    "width": 36,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "gold-enchantment",
+    "name": "Gold Enchantment",
+    "aliases": [
+      "Gold Enchantment"
+    ],
+    "sprite": "sprites/items/gold-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gold_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Gold Enchantment",
+    "width": 36,
+    "height": 42,
+    "status": "verified"
   },
   {
     "id": "golden-shower",
@@ -1272,6 +1537,20 @@
     "canonicalTitle": "Golden Shower",
     "width": 28,
     "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "hallowed-enchantment",
+    "name": "Hallowed Enchantment",
+    "aliases": [
+      "Hallowed Enchantment"
+    ],
+    "sprite": "sprites/items/hallowed-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Hallowed_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Hallowed Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -1429,6 +1708,20 @@
     "status": "verified"
   },
   {
+    "id": "iron-enchantment",
+    "name": "Iron Enchantment",
+    "aliases": [
+      "Iron Enchantment"
+    ],
+    "sprite": "sprites/items/iron-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Iron_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Iron Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "jungle-armor",
     "name": "Jungle armor",
     "aliases": [
@@ -1440,6 +1733,20 @@
     "canonicalTitle": "Jungle armor",
     "width": 28,
     "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "jungle-enchantment",
+    "name": "Jungle Enchantment",
+    "aliases": [
+      "Jungle Enchantment"
+    ],
+    "sprite": "sprites/items/jungle-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Jungle_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Jungle Enchantment",
+    "width": 38,
+    "height": 42,
     "status": "verified"
   },
   {
@@ -1496,6 +1803,20 @@
     "canonicalTitle": "Last Prism",
     "width": 26,
     "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "lead-enchantment",
+    "name": "Lead Enchantment",
+    "aliases": [
+      "Lead Enchantment"
+    ],
+    "sprite": "sprites/items/lead-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Lead_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Lead Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -1695,6 +2016,20 @@
     "status": "verified"
   },
   {
+    "id": "miner-enchantment",
+    "name": "Miner Enchantment",
+    "aliases": [
+      "Miner Enchantment"
+    ],
+    "sprite": "sprites/items/miner-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Miner_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Miner Enchantment",
+    "width": 52,
+    "height": 46,
+    "status": "verified"
+  },
+  {
     "id": "mini-nuke-i",
     "name": "Mini Nuke I",
     "aliases": [
@@ -1765,18 +2100,32 @@
     "status": "verified"
   },
   {
-    "id": "monks-armor",
-    "name": "Monk's armor",
+    "id": "monk-armor",
+    "name": "Monk armor",
     "aliases": [
-      "Monk's armor"
+      "Monk armor"
     ],
-    "sprite": null,
-    "wikiUrl": null,
-    "wiki": null,
-    "canonicalTitle": null,
-    "width": null,
-    "height": null,
-    "status": "flagged"
+    "sprite": "sprites/items/monk-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Monk_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Monk armor",
+    "width": 24,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "monk-enchantment",
+    "name": "Monk Enchantment",
+    "aliases": [
+      "Monk Enchantment"
+    ],
+    "sprite": "sprites/items/monk-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Monk_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Monk Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
   },
   {
     "id": "moon-stone",
@@ -2073,6 +2422,20 @@
     "status": "verified"
   },
   {
+    "id": "ninja-enchantment",
+    "name": "Ninja Enchantment",
+    "aliases": [
+      "Ninja Enchantment"
+    ],
+    "sprite": "sprites/items/ninja-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ninja_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Ninja Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "nuke-fishron",
     "name": "Nuke Fishron",
     "aliases": [
@@ -2088,17 +2451,17 @@
   },
   {
     "id": "obsidian-armor",
-    "name": "Obsidian Armor",
+    "name": "Obsidian armor",
     "aliases": [
-      "Obsidian Armor"
+      "Obsidian armor"
     ],
-    "sprite": null,
-    "wikiUrl": null,
-    "wiki": null,
-    "canonicalTitle": null,
-    "width": null,
-    "height": null,
-    "status": "flagged"
+    "sprite": "sprites/items/obsidian-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Obsidian_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Obsidian armor",
+    "width": 34,
+    "height": 48,
+    "status": "verified"
   },
   {
     "id": "obsidian-enchantment",
@@ -2157,6 +2520,20 @@
     "status": "sprite_only"
   },
   {
+    "id": "orichalcum-enchantment",
+    "name": "Orichalcum Enchantment",
+    "aliases": [
+      "Orichalcum Enchantment"
+    ],
+    "sprite": "sprites/items/orichalcum-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Orichalcum_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Orichalcum Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "overgrown-key",
     "name": "Overgrown Key",
     "aliases": [
@@ -2182,6 +2559,34 @@
     "canonicalTitle": "Paladin's Hammer",
     "width": 38,
     "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "palladium-enchantment",
+    "name": "Palladium Enchantment",
+    "aliases": [
+      "Palladium Enchantment"
+    ],
+    "sprite": "sprites/items/palladium-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Palladium_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Palladium Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "palm-wood-enchantment",
+    "name": "Palm Wood Enchantment",
+    "aliases": [
+      "Palm Wood Enchantment"
+    ],
+    "sprite": "sprites/items/palm-wood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Palm_Wood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Palm Wood Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -2269,6 +2674,20 @@
     "status": "verified"
   },
   {
+    "id": "platinum-enchantment",
+    "name": "Platinum Enchantment",
+    "aliases": [
+      "Platinum Enchantment"
+    ],
+    "sprite": "sprites/items/platinum-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Platinum_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Platinum Enchantment",
+    "width": 36,
+    "height": 42,
+    "status": "verified"
+  },
+  {
     "id": "platinum-greaves",
     "name": "Platinum Greaves",
     "aliases": [
@@ -2335,6 +2754,20 @@
     "wiki": "terraria",
     "canonicalTitle": "Pulse Bow",
     "width": 28,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "pumpkin-enchantment",
+    "name": "Pumpkin Enchantment",
+    "aliases": [
+      "Pumpkin Enchantment"
+    ],
+    "sprite": "sprites/items/pumpkin-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Pumpkin_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Pumpkin Enchantment",
+    "width": 38,
     "height": 46,
     "status": "verified"
   },
@@ -2420,6 +2853,20 @@
     "canonicalTitle": "Queen Spider Staff",
     "width": 40,
     "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "rain-enchantment",
+    "name": "Rain Enchantment",
+    "aliases": [
+      "Rain Enchantment"
+    ],
+    "sprite": "sprites/items/rain-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Rain_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Rain Enchantment",
+    "width": 36,
+    "height": 46,
     "status": "verified"
   },
   {
@@ -2563,6 +3010,20 @@
     "status": "verified"
   },
   {
+    "id": "rich-mahogany-enchantment",
+    "name": "Rich Mahogany Enchantment",
+    "aliases": [
+      "Rich Mahogany Enchantment"
+    ],
+    "sprite": "sprites/items/rich-mahogany-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Rich_Mahogany_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Rich Mahogany Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "rocket-i",
     "name": "Rocket I",
     "aliases": [
@@ -2689,6 +3150,20 @@
     "status": "verified"
   },
   {
+    "id": "shadewood-enchantment",
+    "name": "Shadewood Enchantment",
+    "aliases": [
+      "Shadewood Enchantment"
+    ],
+    "sprite": "sprites/items/shadewood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shadewood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Shadewood Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "shadow-enchantment",
     "name": "Shadow Enchantment",
     "aliases": [
@@ -2770,6 +3245,20 @@
     "canonicalTitle": "Shroomite Enchantment",
     "width": 36,
     "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "silver-enchantment",
+    "name": "Silver Enchantment",
+    "aliases": [
+      "Silver Enchantment"
+    ],
+    "sprite": "sprites/items/silver-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Silver_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Silver Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -3067,6 +3556,20 @@
     "status": "verified"
   },
   {
+    "id": "spectre-enchantment",
+    "name": "Spectre Enchantment",
+    "aliases": [
+      "Spectre Enchantment"
+    ],
+    "sprite": "sprites/items/spectre-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spectre_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Spectre Enchantment",
+    "width": 36,
+    "height": 44,
+    "status": "verified"
+  },
+  {
     "id": "spider-armor",
     "name": "Spider armor",
     "aliases": [
@@ -3134,6 +3637,34 @@
     "canonicalTitle": "Spooky armor",
     "width": 30,
     "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "spooky-enchantment",
+    "name": "Spooky Enchantment",
+    "aliases": [
+      "Spooky Enchantment"
+    ],
+    "sprite": "sprites/items/spooky-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spooky_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Spooky Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "squire-enchantment",
+    "name": "Squire Enchantment",
+    "aliases": [
+      "Squire Enchantment"
+    ],
+    "sprite": "sprites/items/squire-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Squire_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Squire Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -3218,6 +3749,20 @@
     "canonicalTitle": "Stardust Dragon Staff",
     "width": 42,
     "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "stardust-enchantment",
+    "name": "Stardust Enchantment",
+    "aliases": [
+      "Stardust Enchantment"
+    ],
+    "sprite": "sprites/items/stardust-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Stardust_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Stardust Enchantment",
+    "width": 40,
+    "height": 40,
     "status": "verified"
   },
   {
@@ -3507,12 +4052,12 @@
       "The Destroyer"
     ],
     "sprite": "sprites/items/the-destroyer.png",
-    "wikiUrl": null,
-    "wiki": "terraria",
-    "canonicalTitle": null,
-    "width": 414,
-    "height": 50,
-    "status": "sprite_only"
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Destroyer_(weapon)",
+    "wiki": "fargos",
+    "canonicalTitle": "The Destroyer (weapon)",
+    "width": 52,
+    "height": 60,
+    "status": "verified"
   },
   {
     "id": "the-guardian",
@@ -3599,6 +4144,20 @@
     "status": "verified"
   },
   {
+    "id": "titanium-enchantment",
+    "name": "Titanium Enchantment",
+    "aliases": [
+      "Titanium Enchantment"
+    ],
+    "sprite": "sprites/items/titanium-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Titanium_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Titanium Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
     "id": "tome-of-infinite-wisdom",
     "name": "Tome of Infinite Wisdom",
     "aliases": [
@@ -3655,6 +4214,20 @@
     "status": "verified"
   },
   {
+    "id": "turtle-enchantment",
+    "name": "Turtle Enchantment",
+    "aliases": [
+      "Turtle Enchantment"
+    ],
+    "sprite": "sprites/items/turtle-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Turtle_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Turtle Enchantment",
+    "width": 42,
+    "height": 46,
+    "status": "verified"
+  },
+  {
     "id": "twinrangs",
     "name": "Twinrangs",
     "aliases": [
@@ -3708,6 +4281,20 @@
     "canonicalTitle": "Unholy Trident",
     "width": 36,
     "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "valhalla-knight-enchantment",
+    "name": "Valhalla Knight Enchantment",
+    "aliases": [
+      "Valhalla Knight Enchantment"
+    ],
+    "sprite": "sprites/items/valhalla-knight-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Valhalla_Knight_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Valhalla Knight Enchantment",
+    "width": 36,
+    "height": 42,
     "status": "verified"
   },
   {
@@ -3904,6 +4491,20 @@
     "canonicalTitle": "Wizard Enchantment",
     "width": 46,
     "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "wood-enchantment",
+    "name": "Wood Enchantment",
+    "aliases": [
+      "Wood Enchantment"
+    ],
+    "sprite": "sprites/items/wood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Wood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Wood Enchantment",
+    "width": 36,
+    "height": 40,
     "status": "verified"
   },
   {

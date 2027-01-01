@@ -68,4 +68,36 @@ const items = defineCollection({
   }),
 });
 
-export const collections = { classes, stages, items };
+const enchantments = defineCollection({
+  loader: file('src/content/enchantments.json'),
+  schema: z.object({
+    id: z.string(),
+    name: z.string(),
+    era: z.enum(['Pre-Hardmode', 'Hardmode']),
+    availability: z.string(),
+    stageId: z.enum([
+      'pre-boss',
+      'pre-evil-boss',
+      'pre-deviantt',
+      'pre-wall-of-flesh',
+      'pre-mechanical',
+      'pre-plantera',
+      'pre-golem',
+      'pre-lunatic-cultist',
+      'pre-moon-lord',
+      'pre-champion-of-cosmos',
+      'pre-abominationn',
+      'pre-mutant',
+      'endgame',
+    ]),
+    stageTitle: z.string(),
+    stageOrder: z.number().int().min(0).max(12),
+    notes: z.string().nullable(),
+    wikiUrl: z.url(),
+    sprite: z.string(),
+    width: z.number().int().positive().nullable(),
+    height: z.number().int().positive().nullable(),
+  }),
+});
+
+export const collections = { classes, stages, items, enchantments };
