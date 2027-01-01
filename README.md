@@ -1,1 +1,1 @@
-# fargos-2.0-clasa-guide
+# fargos-2.0-class-guide

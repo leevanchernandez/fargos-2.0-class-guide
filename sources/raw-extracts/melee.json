@@ -1,0 +1,1106 @@
+{
+  "class": "melee",
+  "stages": [
+    {
+      "stageTitle": "Pre-Boss",
+      "stageNotes": "Collect basic resources and use InstaHouse for NPCs. Find Squirrel Coat of Arms at the bottom of the living tree structure to summon Trojan Squirrel and free the Squirrel NPC to buy Enchanted Tree. Explore underground for Life Crystals. Tungsten Enchantment increases weapon size by 50%. After defeating King Slime, use Suspicious Looking Eye to summon Eye of Cthulhu. Side bosses: Trojan Squirrel, King Slime. Main boss: Eye of Cthulhu.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Bramblemage armor",
+              "note": "15 defense; +8% melee damage, attacks accompanied by magic slash once per second, melee swings steal mana",
+              "timestamp": "01:20",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Slime King's Slasher",
+              "note": "Dropped by King Slime",
+              "timestamp": "01:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Blade of Grass",
+              "note": "Crafted at Iron Anvil",
+              "timestamp": "01:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Terragrim",
+              "note": "Crafted at Iron Anvil",
+              "timestamp": "01:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Purple Clubberfish",
+              "note": "Fishing in the Corruption",
+              "timestamp": "01:58",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Feral Claws",
+              "note": "Class specific; 12% increased melee speed, enables auto swing",
+              "timestamp": "02:09",
+              "confidence": "high"
+            },
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "02:09",
+              "confidence": "high"
+            },
+            {
+              "name": "Razor Container",
+              "note": "Combat; spawns a razor blade, swing at it to send it flying",
+              "timestamp": "02:09",
+              "confidence": "high"
+            },
+            {
+              "name": "Hermes Boots",
+              "note": "Mobility; wearer can run super fast",
+              "timestamp": "02:09",
+              "confidence": "high"
+            },
+            {
+              "name": "Sandstorm in a Bottle",
+              "note": "Mobility; improved double jump",
+              "timestamp": "02:09",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Evil Boss",
+      "stageNotes": "Explore every part of the world including the Underworld. Get Tim's Concoction to make enemies drop potions. Cursed Coffin can be fought in the desert pyramid after defeating 2 Vagrant Souls found in Cursed Urn. Summon evil boss by breaking 3 orbs or using Bloody Spine / Worm Food. Side bosses: Cursed Coffin, Eater of Worlds. Main boss: Brain of Cthulhu.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Bramblemage armor",
+              "note": "15 defense",
+              "timestamp": "02:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Lightning Glaive",
+              "note": "Crafted at Iron Anvil",
+              "timestamp": "03:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Eyeleash",
+              "note": "Dropped by Eye of Cthulhu",
+              "timestamp": "03:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Katana",
+              "note": "Crafted at Tinkerer's Workshop (Traveling Merchant)",
+              "timestamp": "03:23",
+              "confidence": "high"
+            },
+            {
+              "name": "Blade of Grass",
+              "note": "Crafted at Iron Anvil",
+              "timestamp": "03:34",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Feral Claws",
+              "note": "Class specific; 12% increased melee speed, enables auto swing",
+              "timestamp": "03:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "03:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Snow Enchantment",
+              "note": "Combat; releases mist when close to enemies, builds up while far",
+              "timestamp": "03:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Lightning Boots",
+              "note": "Mobility; flight, super fast running, 8% movement speed",
+              "timestamp": "03:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "note": "Mobility; dash into enemies",
+              "timestamp": "03:45",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Deviantt",
+      "stageNotes": "Craft a pickaxe strong enough to mine Hellstone. Defeat Skeletron for Dungeon access and Shadow Key for Underworld chests. Summon Deviantt using Deviantt's Curse. Side bosses: Queen Bee, Deerclops, Skeletron. Main boss: Deviantt.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Molten armor",
+              "note": "25 defense; +17% melee damage, +7% melee crit, +7% melee speed, 10% extra melee damage, cannot be set on fire",
+              "timestamp": "04:17",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Dark Lance",
+              "note": "Shadow Chest / Crafted at Work Bench",
+              "timestamp": "04:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Muramasa",
+              "note": "Dungeon Chest / Crafted at Work Bench",
+              "timestamp": "04:33",
+              "confidence": "high"
+            },
+            {
+              "name": "Night's Edge",
+              "note": "Crafted at Demon Altar",
+              "timestamp": "04:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Bee Keeper",
+              "note": "Dropped by Queen Bee / Solidifier",
+              "timestamp": "04:55",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Feral Claws",
+              "note": "Class specific; 12% increased melee speed, enables auto swing",
+              "timestamp": "05:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "05:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Molten Enchantment",
+              "note": "Combat; radiate heat while in combat, nearby enemies are burnt",
+              "timestamp": "05:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "note": "Mobility; quadruple jump, increased jump height, negates fall damage",
+              "timestamp": "05:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "note": "Mobility; dash into enemies",
+              "timestamp": "05:06",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Wall of Flesh",
+      "stageNotes": "Defeating Deviantt unlocks Deviating Energy for mixed use accessories and equipment. Throw a Guide Voodoo Doll in lava in the Underworld to summon the Wall of Flesh. Main boss: Wall of Flesh.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Nekomi armor",
+              "note": "17 defense; +7% damage, +7% crit, +2 max minions, +4% damage reduction, +10% movement speed, graze attacks to charge Nekomi Energy",
+              "timestamp": "05:33",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Dark Lance",
+              "note": "Shadow Chest / Crafted at Work Bench",
+              "timestamp": "05:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Muramasa",
+              "note": "Dungeon Chest / Crafted at Work Bench",
+              "timestamp": "05:49",
+              "confidence": "high"
+            },
+            {
+              "name": "Night's Edge",
+              "note": "Crafted at Demon Altar",
+              "timestamp": "06:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Bee Keeper",
+              "note": "Dropped by Queen Bee / Solidifier",
+              "timestamp": "06:11",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "06:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Supreme Deathbringer Fairy",
+              "note": "Combat; increases dashing and falling speed, summons Skeletron arms",
+              "timestamp": "06:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Molten Enchantment",
+              "note": "Combat; radiate heat while in combat",
+              "timestamp": "06:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Sparkling Adoration",
+              "note": "Combat; creates a graze ring around you, enemies, and projectiles",
+              "timestamp": "06:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "note": "Mobility; quadruple jump, negates fall damage",
+              "timestamp": "06:22",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Mechanical",
+      "stageNotes": "Entering Hardmode unlocks new ores, Hallowed biome, and souls. Smash altars to spawn all Hardmode ores. Mythril Enchantment + Wizard Enchantment gives high attack speed in short bursts (let it recharge). Place Omnistation in arena for buffs. Banished Baron is summoned underwater in the Ocean using Mechanical Lure. Side bosses: Queen Slime, Banished Baron. Main boss: The Mechs.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Frost armor",
+              "note": "43 defense; +26% melee damage, +11% melee crit, +10% melee speed, +8% movement speed, causes frostburn",
+              "timestamp": "07:10",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Fetid Baghnakhs",
+              "note": "Dropped by Crimson Mimic",
+              "timestamp": "07:15",
+              "confidence": "high"
+            },
+            {
+              "name": "Cutlass",
+              "note": "Dropped by Pirates / Flying Dutchman",
+              "timestamp": "07:26",
+              "confidence": "high"
+            },
+            {
+              "name": "The Baron's Tusk",
+              "note": "Dropped by Banished Baron / Solidifier",
+              "timestamp": "07:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Adamantite Glaive",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "07:48",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Warrior Emblem",
+              "note": "Class specific; 15% increased melee damage",
+              "timestamp": "08:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "08:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "note": "Combat; upgrades the Enchantment in the slot directly below it (synergy with Mythril Enchantment)",
+              "timestamp": "08:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "note": "Mixed Use; increases attack speed after not attacking for a while",
+              "timestamp": "08:05",
+              "confidence": "high"
+            },
+            {
+              "name": "Fairy Wings",
+              "note": "Mobility; 2.2 s flight time, 35 mph max speed",
+              "timestamp": "08:05",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "note": "Mobility; allows diagonal dash that cancels vertical movement",
+              "timestamp": "08:05",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Plantera",
+      "stageNotes": "Mech Souls and Chlorophyte Ore (minable with Pickaxe Axe) are unlocked. Consume Life Fruit and shimmered Aegis Fruit for 500 HP and +4 defense. Summon Lifelight with Crystalline Effigy in the Hallow for Enchanted Lifeblade. Summon Plantera by breaking a bulb in Underground Jungle or using Plantera's Fruit. Side boss: Lifelight. Main boss: Plantera.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Monk's armor",
+              "note": "46 defense; +20% melee damage, +15% melee crit, +20% melee speed, +2 max sentries, +20% movement speed",
+              "timestamp": "08:48",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Enchanted Lifeblade",
+              "note": "Dropped by Lifelight / Solidifier",
+              "timestamp": "08:53",
+              "confidence": "high"
+            },
+            {
+              "name": "Chlorophyte Saber",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "09:04",
+              "confidence": "high"
+            },
+            {
+              "name": "Twinrangs",
+              "note": "Dropped by The Twins",
+              "timestamp": "09:15",
+              "confidence": "high"
+            },
+            {
+              "name": "Ghastly Glaive",
+              "note": "Dropped by Ogre",
+              "timestamp": "09:26",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Fire Gauntlet",
+              "note": "Class specific; increases melee knockback, fire damage, +12% melee damage and speed",
+              "timestamp": "09:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Warrior Emblem",
+              "note": "Class specific; 15% increased melee damage",
+              "timestamp": "09:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Tungsten Enchantment",
+              "note": "Class specific; +50% melee weapon size",
+              "timestamp": "09:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Pure Heart",
+              "note": "Mixed Use; +30% flight time, +10% move speed and max life, cursor inflicts Sublimation",
+              "timestamp": "09:43",
+              "confidence": "high"
+            },
+            {
+              "name": "Bat Wings",
+              "note": "Mobility; 2.7 s flight time, 38 mph max speed",
+              "timestamp": "09:43",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "note": "Mobility; allows diagonal dash",
+              "timestamp": "09:43",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Golem",
+      "stageNotes": "Use Temple Key to open Jungle Temple. New Dungeon enemies drop Ectoplasm and Biome Chests can be opened. Fight seasonal events for loot. Uses Mythril Enchantment + Wizard Enchantment combo (attack in short bursts; great with Terra Blade). Moon Stone gives stat boosts at night (use Portable Sundial). Summon Golem with Lihzahrd Power Cell on Lihzahrd Altar. Main boss: Golem.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Monk's armor",
+              "note": "46 defense",
+              "timestamp": "10:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Terra Blade",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "10:48",
+              "confidence": "high"
+            },
+            {
+              "name": "Scourge of the Corruptor",
+              "note": "Corruption Chest / Crafted at Work Bench",
+              "timestamp": "10:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Keybrand",
+              "note": "Dropped by Armored Bones in Dungeon",
+              "timestamp": "11:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Paladin's Hammer",
+              "note": "Dropped by Paladin",
+              "timestamp": "11:20",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Fire Gauntlet",
+              "note": "Class specific; +12% melee damage and speed, fire damage",
+              "timestamp": "11:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Moon Stone",
+              "note": "Combat; nighttime boosts to damage, melee speed, crit chance, life regen",
+              "timestamp": "11:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "note": "Combat; upgrades Enchantment directly below it",
+              "timestamp": "11:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "note": "Mixed Use; attack speed bursts after not attacking",
+              "timestamp": "11:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Lithospheric Lantern",
+              "note": "Mixed Use; immunity to knockback and several debuffs, summons lantern",
+              "timestamp": "11:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Mothron Wings",
+              "note": "Mobility; 2.8 s flight time, 38 mph max speed",
+              "timestamp": "11:37",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Lunatic Cultist",
+      "stageNotes": "Fight Duke Fishron then Empress of Light for gear. Celestial Shell gives stat boosts at night (use Portable Sundial); Rusted Oxygen Tank counts air as water for merfolk boost but reduces movement speed. Summon Lunatic Cultist by killing Cultists at Dungeon entrance or using Zealot's Possession. Side bosses: Duke Fishron, Empress of Light, Betsy. Main boss: Lunatic Cultist.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Turtle armor",
+              "note": "65 defense; +14% melee damage, +12% melee crit, -15% damage taken, +15% damage reduction, attackers take double damage",
+              "timestamp": "12:18",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Starlight",
+              "note": "Dropped by Empress of Light / Solidifier",
+              "timestamp": "12:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Terra Blade",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "12:35",
+              "confidence": "high"
+            },
+            {
+              "name": "Possessed Hatchet",
+              "note": "Dropped by Golem / Solidifier",
+              "timestamp": "12:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Flying Dragon",
+              "note": "Dropped by Betsy / Solidifier",
+              "timestamp": "12:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Fire Gauntlet",
+              "note": "Class specific; +12% melee damage and speed",
+              "timestamp": "13:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Celestial Shell",
+              "note": "Class specific; werewolf at night, merfolk in water, stat boosts",
+              "timestamp": "13:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Beetle Enchantment",
+              "note": "Combat; generates up to 6 beetles granting 2.5% damage reduction each",
+              "timestamp": "13:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "note": "Mobility; teleport dash through walls",
+              "timestamp": "13:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Soaring Insignia",
+              "note": "Mobility; infinite wing and rocket boot flight",
+              "timestamp": "13:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "note": "Mobility; 3 s flight time, 41 mph max speed, 2x acceleration",
+              "timestamp": "13:13",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Moon Lord",
+      "stageNotes": "Defeating Lunatic Cultist starts Lunar Invasion and drops Mutant's Pact (extra accessory slot reserved for enchants, souls, or forces). Fight Solar Pillar for Solar Fragments. Moon Lord appears after defeating 4 Lunar Pillars or using Celestial Sigil. Main boss: Moon Lord.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Gaia armor",
+              "note": "50 defense; +18% crit, +15% melee speed, +2 max minions, +30% damage, +20 armor penetration, -10% max life, +4% damage reduction, +15% movement speed, 15% increased crit chance",
+              "timestamp": "13:49",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Solar Eruption",
+              "note": "Crafted at Ancient Manipulator (18 Solar Fragment)",
+              "timestamp": "13:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Flying Dragon",
+              "note": "Dropped by Betsy / Solidifier",
+              "timestamp": "14:05",
+              "confidence": "high"
+            },
+            {
+              "name": "Daybreak",
+              "note": "Crafted at Ancient Manipulator (18 Solar Fragment)",
+              "timestamp": "14:16",
+              "confidence": "high"
+            },
+            {
+              "name": "Influx Waver",
+              "note": "Dropped by Martian Saucer",
+              "timestamp": "14:27",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Fire Gauntlet",
+              "note": "Class specific; +12% melee damage and speed, auto swing, melee weapon size",
+              "timestamp": "14:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Celestial Shell",
+              "note": "Class specific; werewolf at night, merfolk in water, stat boosts",
+              "timestamp": "14:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Destroyer Emblem",
+              "note": "Combat; 10% increased damage, 8% increased crit chance",
+              "timestamp": "14:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Verdant Doomsayer Mask",
+              "note": "Mixed Use; immunity to knockback and debuffs, Pillar Resonances, fires additional projectiles",
+              "timestamp": "14:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Soaring Insignia",
+              "note": "Mobility; infinite flight and increased mobility",
+              "timestamp": "14:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "note": "Mobility; 3 s flight time, 41 mph max speed, 2x acceleration",
+              "timestamp": "14:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "note": "Mobility; teleport dash through enemies and walls",
+              "timestamp": "14:44",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Champion of Cosmos",
+      "stageNotes": "Use Luminite to craft Luminite Omniforge, then Crucible of the Cosmos to craft Souls and Forces. Craft Sigil of Champions and fight Champions across biomes (Nature, Earth, Life, Death, Spirit, Terra, Timber, Will) to craft Forces. Summon Eridanus, Champion of Cosmos using Sigil of Champions in Space. Main boss: Eridanus, Champion of Cosmos.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Gaia armor",
+              "note": "50 defense",
+              "timestamp": "16:30",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Slime Slinging Slasher",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "16:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Miss Drakovi's Fishing Pole",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "16:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Terrarian",
+              "note": "Dropped by Moon Lord / Solidifier",
+              "timestamp": "16:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Zenith",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "17:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Berserker's Soul",
+              "note": "Class specific; +22% melee damage, +10% melee crit, +20% melee speed, auto swing, increases size and knockback",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Solar Enchantment",
+              "note": "Class specific; builds solar charge for damage reduction and solar burst",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Colossus Soul",
+              "note": "Combat; +50 max life, -20% damage taken, life regen, debuff immunities, -25% potion cooldown",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Earth",
+              "note": "Combat; charge when not attacking, damaging debuffs deal 100% more damage, jump/speed boost",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Terra",
+              "note": "Combat; chain lightning crits, parry crit boost, +50% melee weapon size",
+              "timestamp": "17:25",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "note": "Mobility; Supersonic running, dashing, hovering, ice mobility, water/lava walking",
+              "timestamp": "17:25",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "note": "Mobility; infinite flight, 74 mph max speed, increases gravity",
+              "timestamp": "17:25",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Abominationn",
+      "stageNotes": "Champion of Cosmos drops Starstep Crystal to craft Cosmic armor and Force of Cosmos. Summon Abominationn using Abominationn's Curse. Main boss: Abominationn.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Cosmic armor",
+              "note": "70 defense; +20% damage, +20% crit, +4 max minions, +1 max sentry, +4% damage reduction, +10% movement speed, 10% increased crit chance",
+              "timestamp": "17:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Miss Drakovi's Fishing Pole",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "17:52",
+              "confidence": "high"
+            },
+            {
+              "name": "Slime Slinging Slasher",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "18:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Zenith",
+              "note": "Crafted at Mythril Anvil",
+              "timestamp": "18:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Terrarian",
+              "note": "Dropped by Moon Lord / Solidifier",
+              "timestamp": "18:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Berserker's Soul",
+              "note": "Class specific; +22% melee damage, +10% melee crit, +20% melee speed",
+              "timestamp": "18:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Nature",
+              "note": "Combat; releases damaging spore cloud, +20% damage to affected enemies",
+              "timestamp": "18:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "note": "Combat; immunity to Flames of the Universe, critical strikes can critically strike",
+              "timestamp": "18:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Cosmos",
+              "note": "Combat; generates up to 4 moons while attacking, launch on stop, move speed and light",
+              "timestamp": "18:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Terra",
+              "note": "Combat; chain lightning crits, +50% melee weapon size",
+              "timestamp": "18:41",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "note": "Mobility; Supersonic running, dashing, hovering",
+              "timestamp": "18:41",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "note": "Mobility; infinite flight, 74 mph max speed",
+              "timestamp": "18:41",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Pre-Mutant",
+      "stageNotes": "Abominationn drops Abominable Energy for new Souls and easier recipes. Craft Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria. Only Eternal Energy from Mutant is left for Soul of Eternity. Summon Mutant using Mutant's Curse. Main boss: Mutant.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Cosmic armor",
+              "note": "70 defense",
+              "timestamp": "19:40",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Gemini Glaives",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "19:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Nano Core",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "19:56",
+              "confidence": "high"
+            },
+            {
+              "name": "The Blender",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "20:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Umbra Regalia",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "20:18",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of the Universe",
+              "note": "Class specific; +50% damage, +25% crit, +25% attack speed, +50% projectile velocity, +100% knockback",
+              "timestamp": "20:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Anabasis Cell",
+              "note": "Combat; charge Styx Energy to endure fatal attacks with 1 life",
+              "timestamp": "20:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "note": "Combat; immunity to Flames of the Universe, critical strikes can critically strike",
+              "timestamp": "20:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Burning Desire",
+              "note": "Combat; graze ring that grants Styx Energy with Anabasis Cell or Styx Armor",
+              "timestamp": "20:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Dimensions",
+              "note": "Mixed Use; infinite flight, 74 mph max speed, +100 max life, +20% damage reduction, +25% life regen, Supersonic mobility",
+              "timestamp": "20:35",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of the Master",
+              "note": "Mixed Use; immunity to almost all debuffs, enhanced component effects",
+              "timestamp": "20:35",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Terraria",
+              "note": "Mixed Use; empowered and combined versions of all Force effects",
+              "timestamp": "20:35",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageTitle": "Endgame",
+      "stageNotes": "Combine Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria with 30 Eternal Energy to craft the Soul of Eternity.",
+      "categories": [
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Eternal armor",
+              "note": "170 defense; +110% damage, +70% crit, +40% melee speed, +10 max minions, +10 max sentries, +200 max life, +30% damage reduction, +40% movement speed, Phantasmal Spheres shoot deathrays",
+              "timestamp": "21:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Styx Gazer",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "21:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Sparkling Love",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "21:24",
+              "confidence": "high"
+            },
+            {
+              "name": "The Penetrator",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "21:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Slime Rain",
+              "note": "Crafted at Crucible of the Cosmos",
+              "timestamp": "21:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of Eternity",
+              "note": "Combines all Souls with massive offense, defense, mobility, and utility bonuses",
+              "timestamp": "22:00",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
