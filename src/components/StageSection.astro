@@ -1,0 +1,424 @@
+---
+import ItemRow, { type ManifestItem } from './ItemRow.astro';
+import { spriteUrl } from '../utils/paths';
+
+export interface BossBadge {
+  name: string;
+  slug: string;
+  icons: string[];
+  wikiUrl: string;
+}
+
+export interface StageMeta {
+  id: string;
+  order: number;
+  title: string;
+  blurb: string;
+  sideBosses: BossBadge[];
+  mainBoss: BossBadge | null;
+}
+
+export interface ClassItem {
+  name: string;
+  itemId: string;
+  note: string;
+  subGroup?: 'Class-specific' | 'Combat' | 'Mixed Use' | 'Mobility';
+  timestamp: string;
+  confidence: string;
+}
+
+export interface ClassCategory {
+  name: 'Weapons' | 'Armor' | 'Accessories' | 'Ammo';
+  items: ClassItem[];
+}
+
+export interface ClassStageData {
+  classId: 'melee' | 'ranged' | 'magic' | 'summoner';
+  label: 'Melee' | 'Ranged' | 'Magic' | 'Summoner';
+  stageNotes: string;
+  categories: ClassCategory[];
+}
+
+interface Props {
+  stage: StageMeta;
+  classStages: ClassStageData[];
+  manifestMap: Map<string, ManifestItem>;
+}
+
+const { stage, classStages, manifestMap } = Astro.props;
+
+const CLASS_ORDER: Array<'melee' | 'ranged' | 'magic' | 'summoner'> = [
+  'melee',
+  'ranged',
+  'magic',
+  'summoner',
+];
+
+const SUBGROUP_ORDER: Array<'Class-specific' | 'Combat' | 'Mixed Use' | 'Mobility'> = [
+  'Class-specific',
+  'Combat',
+  'Mixed Use',
+  'Mobility',
+];
+
+const orderedClasses = CLASS_ORDER.map((id) => classStages.find((c) => c.classId === id)).filter(
+  (c): c is ClassStageData => Boolean(c),
+);
+
+function groupAccessories(items: ClassItem[]) {
+  const hasAnySubGroup = items.some((it) => Boolean(it.subGroup));
+  if (!hasAnySubGroup) return null;
+  const groups = new Map<string, ClassItem[]>();
+  for (const sg of SUBGROUP_ORDER) groups.set(sg, []);
+  const ungrouped: ClassItem[] = [];
+  for (const it of items) {
+    if (it.subGroup && groups.has(it.subGroup)) {
+      groups.get(it.subGroup)!.push(it);
+    } else {
+      ungrouped.push(it);
+    }
+  }
+  const result = SUBGROUP_ORDER.map((sg) => ({
+    label: sg,
+    items: groups.get(sg)!,
+  })).filter((g) => g.items.length > 0);
+  if (ungrouped.length > 0) {
+    result.push({ label: 'Other' as typeof SUBGROUP_ORDER[number], items: ungrouped });
+  }
+  return result;
+}
+---
+
+<section
+  id={stage.id}
+  class="scroll-mt-16"
+  data-stage-section={stage.id}
+>
+  <!-- Stage Header + Boss Badges -->
+  <div class="border-b border-[var(--color-wiki-border)] pb-2.5">
+    <div class="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <h2 class="text-xl font-semibold tracking-tight text-[var(--color-wiki-text)] sm:text-2xl">
+          {stage.title}
+        </h2>
+        {stage.mainBoss && (
+          <a
+            href={stage.mainBoss.wikiUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded border border-[var(--color-boss-main)]/55 bg-[#2d2015] px-2 py-0.5 text-xs font-medium text-[#f4d09b] no-underline transition-colors hover:border-[var(--color-boss-main)] hover:bg-[#3a2819]"
+            title={`Main boss: ${stage.mainBoss.name}`}
+          >
+            {stage.mainBoss.icons.map((icon) => (
+              <img
+                src={spriteUrl(icon)}
+                alt=""
+                width="22"
+                height="22"
+                loading="eager"
+                class="pixelated h-5 w-5 object-contain"
+              />
+            ))}
+            <span class="text-[10px] font-semibold uppercase tracking-wide text-[var(--color-boss-main)]">
+              Main
+            </span>
+            <span>{stage.mainBoss.name}</span>
+          </a>
+        )}
+      </div>
+
+      {stage.sideBosses.length > 0 && (
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-[10.5px] font-semibold uppercase tracking-wider text-[var(--color-wiki-text-muted)]">
+            Side bosses:
+          </span>
+          {stage.sideBosses.map((boss) => (
+            <a
+              href={boss.wikiUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded border border-[var(--color-wiki-border)]/75 bg-[#221916] px-2 py-0.5 text-xs text-[var(--color-wiki-text)] no-underline transition-colors hover:border-[var(--color-boss-side)] hover:bg-[#2c201c]"
+              title={`Side boss: ${boss.name}`}
+            >
+              {boss.icons.map((icon) => (
+                <img
+                  src={spriteUrl(icon)}
+                  alt=""
+                  width="20"
+                  height="20"
+                  loading="eager"
+                  class="pixelated h-4.5 w-4.5 object-contain"
+                />
+              ))}
+              <span>{boss.name}</span>
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </div>
+
+  <!-- Stage Progression Blurb -->
+  <p class="mt-2.5 text-[13.5px] leading-relaxed text-[var(--color-wiki-text-secondary)] sm:text-sm">
+    {stage.blurb}
+  </p>
+
+  <!-- 4 Class Tabs (matching Calamity wiki.gg layout) -->
+  <div class="mt-4">
+    <div
+      role="tablist"
+      aria-label={`${stage.title} class setups`}
+      class="flex flex-wrap items-end gap-0.5 border-b border-[var(--color-wiki-border-soft)] sm:gap-1"
+    >
+      {orderedClasses.map((cls, idx) => {
+        const isFirst = idx === 0;
+        return (
+          <button
+            type="button"
+            role="tab"
+            id={`tab-${stage.id}-${cls.classId}`}
+            aria-controls={`panel-${stage.id}-${cls.classId}`}
+            aria-selected={isFirst ? 'true' : 'false'}
+            tabindex={isFirst ? 0 : -1}
+            data-tab-target={cls.classId}
+            class:list={[
+              'class-tab cursor-pointer rounded-t px-3 py-2 text-[13px] font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-wiki-link)] sm:px-4 sm:text-sm',
+              isFirst
+                ? 'is-active border-x border-t border-b-2 border-x-[var(--color-wiki-border)] border-t-[var(--color-wiki-border)] border-b-[var(--color-wiki-link)] bg-[var(--color-wiki-surface)] text-[var(--color-wiki-link)]'
+                : 'border-b-2 border-transparent bg-transparent text-[var(--color-wiki-text-secondary)] hover:bg-white/[0.04] hover:text-[var(--color-wiki-text)]',
+            ]}
+          >
+            {cls.label}
+          </button>
+        );
+      })}
+    </div>
+
+    <!-- Class Panels -->
+    {orderedClasses.map((cls, idx) => {
+      const isFirst = idx === 0;
+      const weapons = cls.categories.find((c) => c.name === 'Weapons')?.items ?? [];
+      const armor = cls.categories.find((c) => c.name === 'Armor')?.items ?? [];
+      const accessories = cls.categories.find((c) => c.name === 'Accessories')?.items ?? [];
+      const ammo = cls.categories.find((c) => c.name === 'Ammo')?.items ?? [];
+      const hasAmmo = ammo.length > 0;
+      const accessoryGroups = groupAccessories(accessories);
+
+      return (
+        <div
+          id={`panel-${stage.id}-${cls.classId}`}
+          role="tabpanel"
+          aria-labelledby={`tab-${stage.id}-${cls.classId}`}
+          data-tab-panel={cls.classId}
+          hidden={!isFirst}
+          class="wiki-stage-frame rounded-b-md rounded-tr-md border-t-0"
+        >
+          {/* Desktop / Tablet Column Headers */}
+          <div
+            class:list={[
+              'hidden border-b border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-header)] md:grid',
+              hasAmmo ? 'md:grid-cols-4' : 'md:grid-cols-3',
+            ]}
+          >
+            <div class="border-r border-[var(--color-wiki-border-soft)] px-3.5 py-2 text-center text-[13px] font-semibold text-[var(--color-wiki-link)]">
+              Weapons
+            </div>
+            <div class="border-r border-[var(--color-wiki-border-soft)] px-3.5 py-2 text-center text-[13px] font-semibold text-[var(--color-wiki-link)]">
+              Armor
+            </div>
+            <div
+              class:list={[
+                'px-3.5 py-2 text-center text-[13px] font-semibold text-[var(--color-wiki-link)]',
+                hasAmmo && 'border-r border-[var(--color-wiki-border-soft)]',
+              ]}
+            >
+              Accessories
+            </div>
+            {hasAmmo && (
+              <div class="px-3.5 py-2 text-center text-[13px] font-semibold text-[var(--color-wiki-link)]">
+                Ammo
+              </div>
+            )}
+          </div>
+
+          {/* Column Body (stacks cleanly on mobile, side-by-side grid on md+) */}
+          <div
+            class:list={[
+              'grid grid-cols-1 divide-y divide-[var(--color-wiki-border-soft)] md:divide-x md:divide-y-0',
+              hasAmmo ? 'md:grid-cols-4' : 'md:grid-cols-3',
+            ]}
+          >
+            {/* Weapons */}
+            <div class="min-w-0 p-3 sm:p-3.5">
+              <h3 class="mb-2 border-b border-[var(--color-wiki-border-soft)] pb-1.5 text-[13px] font-semibold text-[var(--color-wiki-link)] md:hidden">
+                Weapons
+              </h3>
+              <ul class="space-y-1.5">
+                {weapons.map((item) => (
+                  <ItemRow
+                    name={item.name}
+                    note={item.note}
+                    manifest={manifestMap.get(item.itemId)}
+                  />
+                ))}
+              </ul>
+            </div>
+
+            {/* Armor */}
+            <div class="min-w-0 p-3 sm:p-3.5">
+              <h3 class="mb-2 border-b border-[var(--color-wiki-border-soft)] pb-1.5 text-[13px] font-semibold text-[var(--color-wiki-link)] md:hidden">
+                Armor
+              </h3>
+              <ul class="space-y-1.5">
+                {armor.map((item) => (
+                  <ItemRow
+                    name={item.name}
+                    note={item.note}
+                    manifest={manifestMap.get(item.itemId)}
+                  />
+                ))}
+              </ul>
+            </div>
+
+            {/* Accessories */}
+            <div class="min-w-0 p-3 sm:p-3.5">
+              <h3 class="mb-2 border-b border-[var(--color-wiki-border-soft)] pb-1.5 text-[13px] font-semibold text-[var(--color-wiki-link)] md:hidden">
+                Accessories
+              </h3>
+              {accessoryGroups ? (
+                <div class="space-y-3">
+                  {accessoryGroups.map((group) => (
+                    <div>
+                      <div class="mb-1 px-1 text-[12px] font-semibold text-[var(--color-wiki-text)]">
+                        {group.label}:
+                      </div>
+                      <ul class="space-y-1.5">
+                        {group.items.map((item) => (
+                          <ItemRow
+                            name={item.name}
+                            note={item.note}
+                            manifest={manifestMap.get(item.itemId)}
+                          />
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <ul class="space-y-1.5">
+                  {accessories.map((item) => (
+                    <ItemRow
+                      name={item.name}
+                      note={item.note}
+                      manifest={manifestMap.get(item.itemId)}
+                    />
+                  ))}
+                </ul>
+              )}
+            </div>
+
+            {/* Ammo (Ranged only) */}
+            {hasAmmo && (
+              <div class="min-w-0 p-3 sm:p-3.5">
+                <h3 class="mb-2 border-b border-[var(--color-wiki-border-soft)] pb-1.5 text-[13px] font-semibold text-[var(--color-wiki-link)] md:hidden">
+                  Ammo
+                </h3>
+                <ul class="space-y-1.5">
+                  {ammo.map((item) => (
+                    <ItemRow
+                      name={item.name}
+                      note={item.note}
+                      manifest={manifestMap.get(item.itemId)}
+                    />
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+
+          {/* Collapsible Class-Specific Note */}
+          {cls.stageNotes && (
+            <details class="border-t border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface-alt)] px-3.5 py-2 text-xs text-[var(--color-wiki-text-muted)]">
+              <summary class="cursor-pointer select-none font-medium text-[var(--color-wiki-text-secondary)] hover:text-[var(--color-wiki-text)]">
+                {cls.label} stage note
+              </summary>
+              <p class="mt-1.5 leading-relaxed text-[var(--color-wiki-text-secondary)]">
+                {cls.stageNotes}
+              </p>
+            </details>
+          )}
+        </div>
+      );
+    })}
+  </div>
+</section>
+
+<script>
+  const ACTIVE_CLASSES = [
+    'is-active',
+    'border-x',
+    'border-t',
+    'border-b-2',
+    'border-x-[var(--color-wiki-border)]',
+    'border-t-[var(--color-wiki-border)]',
+    'border-b-[var(--color-wiki-link)]',
+    'bg-[var(--color-wiki-surface)]',
+    'text-[var(--color-wiki-link)]',
+  ];
+  const INACTIVE_CLASSES = [
+    'border-b-2',
+    'border-transparent',
+    'bg-transparent',
+    'text-[var(--color-wiki-text-secondary)]',
+    'hover:bg-white/[0.04]',
+    'hover:text-[var(--color-wiki-text)]',
+  ];
+
+  function activateTab(section: HTMLElement, targetClass: string) {
+    const tabs = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-tab-target]'));
+    const panels = Array.from(section.querySelectorAll<HTMLElement>('[data-tab-panel]'));
+
+    for (const tab of tabs) {
+      const active = tab.dataset.tabTarget === targetClass;
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      tab.tabIndex = active ? 0 : -1;
+      if (active) {
+        tab.classList.remove(...INACTIVE_CLASSES);
+        tab.classList.add(...ACTIVE_CLASSES);
+      } else {
+        tab.classList.remove(...ACTIVE_CLASSES);
+        tab.classList.add(...INACTIVE_CLASSES);
+      }
+    }
+
+    for (const panel of panels) {
+      panel.hidden = panel.dataset.tabPanel !== targetClass;
+    }
+  }
+
+  for (const section of document.querySelectorAll<HTMLElement>('[data-stage-section]')) {
+    const tabs = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-tab-target]'));
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        if (tab.dataset.tabTarget) {
+          activateTab(section, tab.dataset.tabTarget);
+        }
+      });
+      tab.addEventListener('keydown', (event) => {
+        let nextIndex = -1;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = tabs.length - 1;
+        if (nextIndex >= 0) {
+          event.preventDefault();
+          const nextTab = tabs[nextIndex];
+          nextTab.focus();
+          if (nextTab.dataset.tabTarget) {
+            activateTab(section, nextTab.dataset.tabTarget);
+          }
+        }
+      });
+    });
+  }
+</script>

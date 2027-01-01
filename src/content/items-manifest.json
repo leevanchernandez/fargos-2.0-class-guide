@@ -1,0 +1,3937 @@
+[
+  {
+    "id": "adamantite-armor",
+    "name": "Adamantite armor",
+    "aliases": [
+      "Adamantite armor"
+    ],
+    "sprite": "sprites/items/adamantite-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Adamantite_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Adamantite armor",
+    "width": 94,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "adamantite-glaive",
+    "name": "Adamantite Glaive",
+    "aliases": [
+      "Adamantite Glaive"
+    ],
+    "sprite": "sprites/items/adamantite-glaive.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Adamantite_Glaive",
+    "wiki": "terraria",
+    "canonicalTitle": "Adamantite Glaive",
+    "width": 44,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "aeolus-boots",
+    "name": "Aeolus Boots",
+    "aliases": [
+      "Aeolus Boots"
+    ],
+    "sprite": "sprites/items/aeolus-boots.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Aeolus_Boots",
+    "wiki": "fargos",
+    "canonicalTitle": "Aeolus Boots",
+    "width": 56,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "anabasis-cell",
+    "name": "Anabasis Cell",
+    "aliases": [
+      "Anabasis Cell"
+    ],
+    "sprite": "sprites/items/anabasis-cell.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Anabasis_Cell",
+    "wiki": "fargos",
+    "canonicalTitle": "Anabasis Cell",
+    "width": 34,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "aqua-scepter",
+    "name": "Aqua Scepter",
+    "aliases": [
+      "Aqua Scepter"
+    ],
+    "sprite": "sprites/items/aqua-scepter.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Aqua_Scepter",
+    "wiki": "terraria",
+    "canonicalTitle": "Aqua Scepter",
+    "width": 48,
+    "height": 18,
+    "status": "verified"
+  },
+  {
+    "id": "arch-wizards-soul",
+    "name": "Arch Wizard's Soul",
+    "aliases": [
+      "Arch Wizard's Soul"
+    ],
+    "sprite": "sprites/items/arch-wizards-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Arch_Wizard%27s_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Arch Wizard's Soul",
+    "width": 46,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "ballista-cane",
+    "name": "Ballista Cane",
+    "aliases": [
+      "Ballista Cane"
+    ],
+    "sprite": "sprites/items/ballista-cane.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ballista_sentry_summons",
+    "wiki": "terraria",
+    "canonicalTitle": "Ballista sentry summons",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "ballista-rod",
+    "name": "Ballista Rod",
+    "aliases": [
+      "Ballista Rod"
+    ],
+    "sprite": "sprites/items/ballista-rod.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ballista_sentry_summons",
+    "wiki": "terraria",
+    "canonicalTitle": "Ballista sentry summons",
+    "width": 30,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "ballista-staff",
+    "name": "Ballista Staff",
+    "aliases": [
+      "Ballista Staff"
+    ],
+    "sprite": "sprites/items/ballista-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ballista_sentry_summons",
+    "wiki": "terraria",
+    "canonicalTitle": "Ballista sentry summons",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "band-of-starpower",
+    "name": "Band of Starpower",
+    "aliases": [
+      "Band of Starpower"
+    ],
+    "sprite": "sprites/items/band-of-starpower.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Band_of_Starpower",
+    "wiki": "terraria",
+    "canonicalTitle": "Band of Starpower",
+    "width": 28,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "bat-wings",
+    "name": "Bat Wings",
+    "aliases": [
+      "Bat Wings"
+    ],
+    "sprite": "sprites/items/bat-wings.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wings",
+    "wiki": "terraria",
+    "canonicalTitle": "Wings",
+    "width": 32,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "bee-armor",
+    "name": "Bee armor",
+    "aliases": [
+      "Bee armor"
+    ],
+    "sprite": "sprites/items/bee-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Bee_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Bee armor",
+    "width": 26,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "bee-gun",
+    "name": "Bee Gun",
+    "aliases": [
+      "Bee Gun"
+    ],
+    "sprite": "sprites/items/bee-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Bee_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Bee Gun",
+    "width": 48,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "bee-keeper",
+    "name": "Bee Keeper",
+    "aliases": [
+      "Bee Keeper"
+    ],
+    "sprite": "sprites/items/bee-keeper.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Bee_Keeper",
+    "wiki": "terraria",
+    "canonicalTitle": "Bee Keeper",
+    "width": 50,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "beetle-enchantment",
+    "name": "Beetle Enchantment",
+    "aliases": [
+      "Beetle Enchantment"
+    ],
+    "sprite": "sprites/items/beetle-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Beetle_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Beetle Enchantment",
+    "width": 46,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "berserkers-soul",
+    "name": "Berserker's Soul",
+    "aliases": [
+      "Berserker's Soul"
+    ],
+    "sprite": "sprites/items/berserkers-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Berserker%27s_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Berserker's Soul",
+    "width": 42,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "betsys-wrath",
+    "name": "Betsy's Wrath",
+    "aliases": [
+      "Betsy's Wrath"
+    ],
+    "sprite": "sprites/items/betsys-wrath.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Betsy%27s_Wrath",
+    "wiki": "terraria",
+    "canonicalTitle": "Betsy's Wrath",
+    "width": 62,
+    "height": 64,
+    "status": "verified"
+  },
+  {
+    "id": "big-brain-buster",
+    "name": "Big Brain Buster",
+    "aliases": [
+      "Big Brain Buster"
+    ],
+    "sprite": "sprites/items/big-brain-buster.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Big_Brain_Buster",
+    "wiki": "fargos",
+    "canonicalTitle": "Big Brain Buster",
+    "width": 60,
+    "height": 60,
+    "status": "verified"
+  },
+  {
+    "id": "blade-of-grass",
+    "name": "Blade of Grass",
+    "aliases": [
+      "Blade of Grass"
+    ],
+    "sprite": "sprites/items/blade-of-grass.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Blade_of_Grass",
+    "wiki": "terraria",
+    "canonicalTitle": "Blade of Grass",
+    "width": 68,
+    "height": 68,
+    "status": "verified"
+  },
+  {
+    "id": "blizzard-staff",
+    "name": "Blizzard Staff",
+    "aliases": [
+      "Blizzard Staff"
+    ],
+    "sprite": "sprites/items/blizzard-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Blizzard_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Blizzard Staff",
+    "width": 58,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "blood-rain-bow",
+    "name": "Blood Rain Bow",
+    "aliases": [
+      "Blood Rain Bow"
+    ],
+    "sprite": "sprites/items/blood-rain-bow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Blood_Rain_Bow",
+    "wiki": "terraria",
+    "canonicalTitle": "Blood Rain Bow",
+    "width": 20,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "boomstick",
+    "name": "Boomstick",
+    "aliases": [
+      "Boomstick"
+    ],
+    "sprite": "sprites/items/boomstick.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Boomstick",
+    "wiki": "terraria",
+    "canonicalTitle": "Boomstick",
+    "width": 40,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "boreal-staff",
+    "name": "Boreal Staff",
+    "aliases": [
+      "Boreal Staff"
+    ],
+    "sprite": "sprites/items/boreal-staff.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Boreal_Staff",
+    "wiki": "fargos",
+    "canonicalTitle": "Boreal Staff",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "boreal-wood-enchantment",
+    "name": "Boreal Wood Enchantment",
+    "aliases": [
+      "Boreal Wood Enchantment"
+    ],
+    "sprite": "sprites/items/boreal-wood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Boreal_Wood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Boreal Wood Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "bramblemage-armor",
+    "name": "Bramblemage armor",
+    "aliases": [
+      "Bramblemage armor"
+    ],
+    "sprite": "sprites/items/bramblemage-armor.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Bramblemage_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Bramblemage armor",
+    "width": 38,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "bundle-of-horseshoe-balloons",
+    "name": "Bundle of Horseshoe Balloons",
+    "aliases": [
+      "Bundle of Horseshoe Balloons"
+    ],
+    "sprite": "sprites/items/bundle-of-horseshoe-balloons.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Bundle_of_Horseshoe_Balloons",
+    "wiki": "terraria",
+    "canonicalTitle": "Bundle of Horseshoe Balloons",
+    "width": 30,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "burning-desire",
+    "name": "Burning Desire",
+    "aliases": [
+      "Burning Desire"
+    ],
+    "sprite": "sprites/items/burning-desire.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Burning_Desire",
+    "wiki": "fargos",
+    "canonicalTitle": "Burning Desire",
+    "width": 50,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "bursting-bulb",
+    "name": "Bursting Bulb",
+    "aliases": [
+      "Bursting Bulb"
+    ],
+    "sprite": "sprites/items/bursting-bulb.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 42,
+    "height": 42,
+    "status": "sprite_only"
+  },
+  {
+    "id": "celestial-emblem",
+    "name": "Celestial Emblem",
+    "aliases": [
+      "Celestial Emblem"
+    ],
+    "sprite": "sprites/items/celestial-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Celestial_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Celestial Emblem",
+    "width": 30,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "celestial-shell",
+    "name": "Celestial Shell",
+    "aliases": [
+      "Celestial Shell"
+    ],
+    "sprite": "sprites/items/celestial-shell.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Celestial_Shell",
+    "wiki": "terraria",
+    "canonicalTitle": "Celestial Shell",
+    "width": 40,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "chain-gun",
+    "name": "Chain Gun",
+    "aliases": [
+      "Chain Gun"
+    ],
+    "sprite": "sprites/items/chain-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Chain_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Chain Gun",
+    "width": 52,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "children-of-natures-eulogy",
+    "name": "Children of Nature's Eulogy",
+    "aliases": [
+      "Children of Nature's Eulogy"
+    ],
+    "sprite": "sprites/items/children-of-natures-eulogy.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Children_of_Nature%27s_Eulogy",
+    "wiki": "fargos",
+    "canonicalTitle": "Children of Nature's Eulogy",
+    "width": 52,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "chlorophyte-arrow",
+    "name": "Chlorophyte Arrow",
+    "aliases": [
+      "Chlorophyte Arrow"
+    ],
+    "sprite": "sprites/items/chlorophyte-arrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Chlorophyte_Arrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Chlorophyte Arrow",
+    "width": 18,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "chlorophyte-saber",
+    "name": "Chlorophyte Saber",
+    "aliases": [
+      "Chlorophyte Saber"
+    ],
+    "sprite": "sprites/items/chlorophyte-saber.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Chlorophyte_Saber",
+    "wiki": "terraria",
+    "canonicalTitle": "Chlorophyte Saber",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "chlorophyte-shotbow",
+    "name": "Chlorophyte Shotbow",
+    "aliases": [
+      "Chlorophyte Shotbow"
+    ],
+    "sprite": "sprites/items/chlorophyte-shotbow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Chlorophyte_Shotbow",
+    "wiki": "terraria",
+    "canonicalTitle": "Chlorophyte Shotbow",
+    "width": 54,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "clockwork-assault-rifle",
+    "name": "Clockwork Assault Rifle",
+    "aliases": [
+      "Clockwork Assault Rifle"
+    ],
+    "sprite": "sprites/items/clockwork-assault-rifle.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Clockwork_Assault_Rifle",
+    "wiki": "terraria",
+    "canonicalTitle": "Clockwork Assault Rifle",
+    "width": 56,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "colossus-soul",
+    "name": "Colossus Soul",
+    "aliases": [
+      "Colossus Soul"
+    ],
+    "sprite": "sprites/items/colossus-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Colossus_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Colossus Soul",
+    "width": 60,
+    "height": 62,
+    "status": "verified"
+  },
+  {
+    "id": "conjurists-soul",
+    "name": "Conjurist's Soul",
+    "aliases": [
+      "Conjurist's Soul"
+    ],
+    "sprite": "sprites/items/conjurists-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Conjurist%27s_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Conjurist's Soul",
+    "width": 46,
+    "height": 70,
+    "status": "verified"
+  },
+  {
+    "id": "copper-coin",
+    "name": "Copper Coin",
+    "aliases": [
+      "Copper Coin"
+    ],
+    "sprite": "sprites/items/copper-coin.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Coins",
+    "wiki": "terraria",
+    "canonicalTitle": "Coins",
+    "width": 12,
+    "height": 12,
+    "status": "verified"
+  },
+  {
+    "id": "copper-enchantment",
+    "name": "Copper Enchantment",
+    "aliases": [
+      "Copper Enchantment"
+    ],
+    "sprite": "sprites/items/copper-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Copper_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Copper Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "cosmic-armor",
+    "name": "Cosmic armor",
+    "aliases": [
+      "Cosmic armor"
+    ],
+    "sprite": "sprites/items/cosmic-armor.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cosmic_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Cosmic armor",
+    "width": 40,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "cosmic-core",
+    "name": "Cosmic Core",
+    "aliases": [
+      "Cosmic Core"
+    ],
+    "sprite": "sprites/items/cosmic-core.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cosmic_Core",
+    "wiki": "fargos",
+    "canonicalTitle": "Cosmic Core",
+    "width": 40,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "crystal-assassin-enchantment",
+    "name": "Crystal Assassin Enchantment",
+    "aliases": [
+      "Crystal Assassin Enchantment"
+    ],
+    "sprite": "sprites/items/crystal-assassin-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Crystal_Assassin_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Crystal Assassin Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "crystal-bullet",
+    "name": "Crystal Bullet",
+    "aliases": [
+      "Crystal Bullet"
+    ],
+    "sprite": "sprites/items/crystal-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Crystal_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Crystal Bullet",
+    "width": 16,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "crystal-dart",
+    "name": "Crystal Dart",
+    "aliases": [
+      "Crystal Dart"
+    ],
+    "sprite": "sprites/items/crystal-dart.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Crystal_Dart",
+    "wiki": "terraria",
+    "canonicalTitle": "Crystal Dart",
+    "width": 14,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "crystalline-congregation",
+    "name": "Crystalline Congregation",
+    "aliases": [
+      "Crystalline Congregation"
+    ],
+    "sprite": "sprites/items/crystalline-congregation.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Crystalline_Congregation",
+    "wiki": "fargos",
+    "canonicalTitle": "Crystalline Congregation",
+    "width": 56,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "cutlass",
+    "name": "Cutlass",
+    "aliases": [
+      "Cutlass"
+    ],
+    "sprite": "sprites/items/cutlass.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Cutlass",
+    "wiki": "terraria",
+    "canonicalTitle": "Cutlass",
+    "width": 40,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "dark-lance",
+    "name": "Dark Lance",
+    "aliases": [
+      "Dark Lance"
+    ],
+    "sprite": "sprites/items/dark-lance.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Dark_Lance",
+    "wiki": "terraria",
+    "canonicalTitle": "Dark Lance",
+    "width": 52,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "daybreak",
+    "name": "Daybreak",
+    "aliases": [
+      "Daybreak"
+    ],
+    "sprite": "sprites/items/daybreak.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Daybreak",
+    "wiki": "terraria",
+    "canonicalTitle": "Daybreak",
+    "width": 48,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "death-bloom",
+    "name": "Death Bloom",
+    "aliases": [
+      "Death Bloom"
+    ],
+    "sprite": "sprites/items/death-bloom.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 30,
+    "height": 46,
+    "status": "sprite_only"
+  },
+  {
+    "id": "demon-scythe",
+    "name": "Demon Scythe",
+    "aliases": [
+      "Demon Scythe"
+    ],
+    "sprite": "sprites/items/demon-scythe.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Demon_Scythe",
+    "wiki": "terraria",
+    "canonicalTitle": "Demon Scythe",
+    "width": 28,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "desert-tiger-staff",
+    "name": "Desert Tiger Staff",
+    "aliases": [
+      "Desert Tiger Staff"
+    ],
+    "sprite": "sprites/items/desert-tiger-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Desert_Tiger_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Desert Tiger Staff",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "destroyer-emblem",
+    "name": "Destroyer Emblem",
+    "aliases": [
+      "Destroyer Emblem"
+    ],
+    "sprite": "sprites/items/destroyer-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Destroyer_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Destroyer Emblem",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "devious-aestheticus",
+    "name": "Devious Aestheticus",
+    "aliases": [
+      "Devious Aestheticus"
+    ],
+    "sprite": "sprites/items/devious-aestheticus.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Devious_Aestheticus",
+    "wiki": "fargos",
+    "canonicalTitle": "Devious Aestheticus",
+    "width": 72,
+    "height": 72,
+    "status": "verified"
+  },
+  {
+    "id": "diamond-staff",
+    "name": "Diamond Staff",
+    "aliases": [
+      "Diamond Staff"
+    ],
+    "sprite": "sprites/items/diamond-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Diamond_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Diamond Staff",
+    "width": 42,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "diffractor-blaster",
+    "name": "Diffractor Blaster",
+    "aliases": [
+      "Diffractor Blaster"
+    ],
+    "sprite": "sprites/items/diffractor-blaster.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Diffractor_Blaster",
+    "wiki": "fargos",
+    "canonicalTitle": "Diffractor Blaster",
+    "width": 94,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "dragons-demise",
+    "name": "Dragon's Demise",
+    "aliases": [
+      "Dragon's Demise"
+    ],
+    "sprite": "sprites/items/dragons-demise.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Dragon%27s_Demise",
+    "wiki": "fargos",
+    "canonicalTitle": "Dragon's Demise",
+    "width": 116,
+    "height": 66,
+    "status": "verified"
+  },
+  {
+    "id": "elf-melter",
+    "name": "Elf Melter",
+    "aliases": [
+      "Elf Melter"
+    ],
+    "sprite": "sprites/items/elf-melter.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Elf_Melter",
+    "wiki": "terraria",
+    "canonicalTitle": "Elf Melter",
+    "width": 58,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "enchanted-lifeblade",
+    "name": "Enchanted Lifeblade",
+    "aliases": [
+      "Enchanted Lifeblade"
+    ],
+    "sprite": "sprites/items/enchanted-lifeblade.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Enchanted_Lifeblade",
+    "wiki": "fargos",
+    "canonicalTitle": "Enchanted Lifeblade",
+    "width": 80,
+    "height": 80,
+    "status": "verified"
+  },
+  {
+    "id": "endless-platinum-coin-safe",
+    "name": "Endless Platinum Coin Safe",
+    "aliases": [
+      "Endless Platinum Coin Safe"
+    ],
+    "sprite": "sprites/items/endless-platinum-coin-safe.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Endless_Platinum_Coin_Safe",
+    "wiki": "fargos",
+    "canonicalTitle": "Endless Platinum Coin Safe",
+    "width": 48,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "eternal-armor",
+    "name": "Eternal armor",
+    "aliases": [
+      "Eternal armor",
+      "Eternal Armor"
+    ],
+    "sprite": "sprites/items/eternal-armor.gif",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Eternal_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Eternal armor",
+    "width": 38,
+    "height": 45,
+    "status": "verified"
+  },
+  {
+    "id": "eventide",
+    "name": "Eventide",
+    "aliases": [
+      "Eventide"
+    ],
+    "sprite": "sprites/items/eventide.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Eventide",
+    "wiki": "terraria",
+    "canonicalTitle": "Eventide",
+    "width": 28,
+    "height": 70,
+    "status": "verified"
+  },
+  {
+    "id": "expixive-staff",
+    "name": "Expixive Staff",
+    "aliases": [
+      "Expixive Staff"
+    ],
+    "sprite": "sprites/items/expixive-staff.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Expixive_Staff",
+    "wiki": "fargos",
+    "canonicalTitle": "Expixive Staff",
+    "width": 54,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "exploding-bullet",
+    "name": "Exploding Bullet",
+    "aliases": [
+      "Exploding Bullet"
+    ],
+    "sprite": "sprites/items/exploding-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Exploding_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Exploding Bullet",
+    "width": 12,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "eyeleash",
+    "name": "Eyeleash",
+    "aliases": [
+      "Eyeleash"
+    ],
+    "sprite": "sprites/items/eyeleash.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Eyeleash",
+    "wiki": "fargos",
+    "canonicalTitle": "Eyeleash",
+    "width": 28,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "fairy-wings",
+    "name": "Fairy Wings",
+    "aliases": [
+      "Fairy Wings"
+    ],
+    "sprite": "sprites/items/fairy-wings.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wings",
+    "wiki": "terraria",
+    "canonicalTitle": "Wings",
+    "width": 36,
+    "height": 22,
+    "status": "verified"
+  },
+  {
+    "id": "fallen-star",
+    "name": "Fallen Star",
+    "aliases": [
+      "Fallen Star"
+    ],
+    "sprite": "sprites/items/fallen-star.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Fallen_Star",
+    "wiki": "terraria",
+    "canonicalTitle": "Fallen Star",
+    "width": 22,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "feral-claws",
+    "name": "Feral Claws",
+    "aliases": [
+      "Feral Claws"
+    ],
+    "sprite": "sprites/items/feral-claws.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Feral_Claws",
+    "wiki": "terraria",
+    "canonicalTitle": "Feral Claws",
+    "width": 20,
+    "height": 22,
+    "status": "verified"
+  },
+  {
+    "id": "fetid-baghnakhs",
+    "name": "Fetid Baghnakhs",
+    "aliases": [
+      "Fetid Baghnakhs"
+    ],
+    "sprite": "sprites/items/fetid-baghnakhs.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Fetid_Baghnakhs",
+    "wiki": "terraria",
+    "canonicalTitle": "Fetid Baghnakhs",
+    "width": 32,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "fire-gauntlet",
+    "name": "Fire Gauntlet",
+    "aliases": [
+      "Fire Gauntlet"
+    ],
+    "sprite": "sprites/items/fire-gauntlet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Fire_Gauntlet",
+    "wiki": "terraria",
+    "canonicalTitle": "Fire Gauntlet",
+    "width": 26,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "firecracker",
+    "name": "Firecracker",
+    "aliases": [
+      "Firecracker"
+    ],
+    "sprite": "sprites/items/firecracker.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Firecracker",
+    "wiki": "terraria",
+    "canonicalTitle": "Firecracker",
+    "width": 38,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "fish-stick",
+    "name": "Fish Stick",
+    "aliases": [
+      "Fish Stick"
+    ],
+    "sprite": "sprites/items/fish-stick.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Fish_Stick",
+    "wiki": "fargos",
+    "canonicalTitle": "Fish Stick",
+    "width": 60,
+    "height": 60,
+    "status": "verified"
+  },
+  {
+    "id": "fishron-wings",
+    "name": "Fishron Wings",
+    "aliases": [
+      "Fishron Wings"
+    ],
+    "sprite": "sprites/items/fishron-wings.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wings",
+    "wiki": "terraria",
+    "canonicalTitle": "Wings",
+    "width": 38,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "flame-wings",
+    "name": "Flame Wings",
+    "aliases": [
+      "Flame Wings"
+    ],
+    "sprite": "sprites/items/flame-wings.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wings",
+    "wiki": "terraria",
+    "canonicalTitle": "Wings",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "flesh-hand",
+    "name": "Flesh Hand",
+    "aliases": [
+      "Flesh Hand"
+    ],
+    "sprite": "sprites/items/flesh-hand.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Flesh_Hand",
+    "wiki": "fargos",
+    "canonicalTitle": "Flesh Hand",
+    "width": 48,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "flight-mastery-soul",
+    "name": "Flight Mastery Soul",
+    "aliases": [
+      "Flight Mastery Soul"
+    ],
+    "sprite": "sprites/items/flight-mastery-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Flight_Mastery_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Flight Mastery Soul",
+    "width": 86,
+    "height": 68,
+    "status": "verified"
+  },
+  {
+    "id": "flinx-fur-coat",
+    "name": "Flinx Fur Coat",
+    "aliases": [
+      "Flinx Fur Coat"
+    ],
+    "sprite": "sprites/items/flinx-fur-coat.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Flinx_Fur_Coat",
+    "wiki": "terraria",
+    "canonicalTitle": "Flinx Fur Coat",
+    "width": 30,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "flinx-staff",
+    "name": "Flinx Staff",
+    "aliases": [
+      "Flinx Staff"
+    ],
+    "sprite": "sprites/items/flinx-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Flinx_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Flinx Staff",
+    "width": 38,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "flying-dragon",
+    "name": "Flying Dragon",
+    "aliases": [
+      "Flying Dragon"
+    ],
+    "sprite": "sprites/items/flying-dragon.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Flying_Dragon",
+    "wiki": "terraria",
+    "canonicalTitle": "Flying Dragon",
+    "width": 76,
+    "height": 74,
+    "status": "verified"
+  },
+  {
+    "id": "force-of-cosmos",
+    "name": "Force of Cosmos",
+    "aliases": [
+      "Force of Cosmos"
+    ],
+    "sprite": "sprites/items/force-of-cosmos.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Force_of_Cosmos",
+    "wiki": "fargos",
+    "canonicalTitle": "Force of Cosmos",
+    "width": 104,
+    "height": 70,
+    "status": "verified"
+  },
+  {
+    "id": "force-of-earth",
+    "name": "Force of Earth",
+    "aliases": [
+      "Force of Earth"
+    ],
+    "sprite": "sprites/items/force-of-earth.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Force_of_Earth",
+    "wiki": "fargos",
+    "canonicalTitle": "Force of Earth",
+    "width": 46,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "force-of-nature",
+    "name": "Force of Nature",
+    "aliases": [
+      "Force of Nature"
+    ],
+    "sprite": "sprites/items/force-of-nature.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Force_of_Nature",
+    "wiki": "fargos",
+    "canonicalTitle": "Force of Nature",
+    "width": 52,
+    "height": 70,
+    "status": "verified"
+  },
+  {
+    "id": "force-of-terra",
+    "name": "Force of Terra",
+    "aliases": [
+      "Force of Terra"
+    ],
+    "sprite": "sprites/items/force-of-terra.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Force_of_Terra",
+    "wiki": "fargos",
+    "canonicalTitle": "Force of Terra",
+    "width": 48,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "fossil-armor",
+    "name": "Fossil armor",
+    "aliases": [
+      "Fossil armor"
+    ],
+    "sprite": "sprites/items/fossil-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Fossil_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Fossil armor",
+    "width": 28,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "frost-armor",
+    "name": "Frost armor",
+    "aliases": [
+      "Frost armor"
+    ],
+    "sprite": "sprites/items/frost-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Frost_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Frost armor",
+    "width": 28,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "gaia-armor",
+    "name": "Gaia armor",
+    "aliases": [
+      "Gaia armor"
+    ],
+    "sprite": "sprites/items/gaia-armor.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gaia_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Gaia armor",
+    "width": 32,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "gel",
+    "name": "Gel",
+    "aliases": [
+      "Gel"
+    ],
+    "sprite": "sprites/items/gel.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Gel",
+    "wiki": "terraria",
+    "canonicalTitle": "Gel",
+    "width": 16,
+    "height": 14,
+    "status": "verified"
+  },
+  {
+    "id": "gemini-glaives",
+    "name": "Gemini Glaives",
+    "aliases": [
+      "Gemini Glaives"
+    ],
+    "sprite": "sprites/items/gemini-glaives.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gemini_Glaives",
+    "wiki": "fargos",
+    "canonicalTitle": "Gemini Glaives",
+    "width": 36,
+    "height": 66,
+    "status": "verified"
+  },
+  {
+    "id": "ghastly-glaive",
+    "name": "Ghastly Glaive",
+    "aliases": [
+      "Ghastly Glaive"
+    ],
+    "sprite": "sprites/items/ghastly-glaive.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ghastly_Glaive",
+    "wiki": "terraria",
+    "canonicalTitle": "Ghastly Glaive",
+    "width": 50,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "gilded-sceptre",
+    "name": "Gilded Sceptre",
+    "aliases": [
+      "Gilded Sceptre"
+    ],
+    "sprite": null,
+    "wikiUrl": null,
+    "wiki": null,
+    "canonicalTitle": null,
+    "width": null,
+    "height": null,
+    "status": "flagged"
+  },
+  {
+    "id": "golden-shower",
+    "name": "Golden Shower",
+    "aliases": [
+      "Golden Shower"
+    ],
+    "sprite": "sprites/items/golden-shower.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Golden_Shower",
+    "wiki": "terraria",
+    "canonicalTitle": "Golden Shower",
+    "width": 28,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "hell-zone",
+    "name": "Hell Zone",
+    "aliases": [
+      "Hell Zone"
+    ],
+    "sprite": "sprites/items/hell-zone.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Hell_Zone",
+    "wiki": "fargos",
+    "canonicalTitle": "Hell Zone",
+    "width": 110,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "hermes-boots",
+    "name": "Hermes Boots",
+    "aliases": [
+      "Hermes Boots"
+    ],
+    "sprite": "sprites/items/hermes-boots.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Hermes_Boots",
+    "wiki": "terraria",
+    "canonicalTitle": "Hermes Boots",
+    "width": 34,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "high-velocity-bullet",
+    "name": "High Velocity Bullet",
+    "aliases": [
+      "High Velocity Bullet"
+    ],
+    "sprite": "sprites/items/high-velocity-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/High_Velocity_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "High Velocity Bullet",
+    "width": 8,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "hornet-staff",
+    "name": "Hornet Staff",
+    "aliases": [
+      "Hornet Staff"
+    ],
+    "sprite": "sprites/items/hornet-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Hornet_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Hornet Staff",
+    "width": 34,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "houndius-shootius",
+    "name": "Houndius Shootius",
+    "aliases": [
+      "Houndius Shootius"
+    ],
+    "sprite": "sprites/items/houndius-shootius.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Houndius_Shootius",
+    "wiki": "terraria",
+    "canonicalTitle": "Houndius Shootius",
+    "width": 34,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "huntress-enchantment",
+    "name": "Huntress Enchantment",
+    "aliases": [
+      "Huntress Enchantment"
+    ],
+    "sprite": "sprites/items/huntress-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Huntress_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Huntress Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "ichor-arrow",
+    "name": "Ichor Arrow",
+    "aliases": [
+      "Ichor Arrow"
+    ],
+    "sprite": "sprites/items/ichor-arrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ichor_Arrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Ichor Arrow",
+    "width": 14,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "ichor-bullet",
+    "name": "Ichor Bullet",
+    "aliases": [
+      "Ichor Bullet"
+    ],
+    "sprite": "sprites/items/ichor-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ichor_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Ichor Bullet",
+    "width": 10,
+    "height": 14,
+    "status": "verified"
+  },
+  {
+    "id": "imp-staff",
+    "name": "Imp Staff",
+    "aliases": [
+      "Imp Staff"
+    ],
+    "sprite": "sprites/items/imp-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Imp_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Imp Staff",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "inferno-fork",
+    "name": "Inferno Fork",
+    "aliases": [
+      "Inferno Fork"
+    ],
+    "sprite": "sprites/items/inferno-fork.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Inferno_Fork",
+    "wiki": "terraria",
+    "canonicalTitle": "Inferno Fork",
+    "width": 46,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "influx-waver",
+    "name": "Influx Waver",
+    "aliases": [
+      "Influx Waver"
+    ],
+    "sprite": "sprites/items/influx-waver.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Influx_Waver",
+    "wiki": "terraria",
+    "canonicalTitle": "Influx Waver",
+    "width": 50,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "jungle-armor",
+    "name": "Jungle armor",
+    "aliases": [
+      "Jungle armor"
+    ],
+    "sprite": "sprites/items/jungle-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Jungle_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Jungle armor",
+    "width": 28,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "kaleidoscope",
+    "name": "Kaleidoscope",
+    "aliases": [
+      "Kaleidoscope"
+    ],
+    "sprite": "sprites/items/kaleidoscope.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Kaleidoscope",
+    "wiki": "terraria",
+    "canonicalTitle": "Kaleidoscope",
+    "width": 42,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "katana",
+    "name": "Katana",
+    "aliases": [
+      "Katana"
+    ],
+    "sprite": "sprites/items/katana.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Katana",
+    "wiki": "terraria",
+    "canonicalTitle": "Katana",
+    "width": 48,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "keybrand",
+    "name": "Keybrand",
+    "aliases": [
+      "Keybrand"
+    ],
+    "sprite": "sprites/items/keybrand.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Keybrand",
+    "wiki": "terraria",
+    "canonicalTitle": "Keybrand",
+    "width": 58,
+    "height": 62,
+    "status": "verified"
+  },
+  {
+    "id": "last-prism",
+    "name": "Last Prism",
+    "aliases": [
+      "Last Prism"
+    ],
+    "sprite": "sprites/items/last-prism.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Last_Prism",
+    "wiki": "terraria",
+    "canonicalTitle": "Last Prism",
+    "width": 26,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "leaf-blower",
+    "name": "Leaf Blower",
+    "aliases": [
+      "Leaf Blower"
+    ],
+    "sprite": "sprites/items/leaf-blower.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Leaf_Blower",
+    "wiki": "terraria",
+    "canonicalTitle": "Leaf Blower",
+    "width": 26,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "lightning-boots",
+    "name": "Lightning Boots",
+    "aliases": [
+      "Lightning Boots"
+    ],
+    "sprite": "sprites/items/lightning-boots.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Lightning_Boots",
+    "wiki": "terraria",
+    "canonicalTitle": "Lightning Boots",
+    "width": 32,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "lightning-glaive",
+    "name": "Lightning Glaive",
+    "aliases": [
+      "Lightning Glaive"
+    ],
+    "sprite": "sprites/items/lightning-glaive.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Lightning_Glaive",
+    "wiki": "fargos",
+    "canonicalTitle": "Lightning Glaive",
+    "width": 34,
+    "height": 68,
+    "status": "verified"
+  },
+  {
+    "id": "lightslinger",
+    "name": "Lightslinger",
+    "aliases": [
+      "Lightslinger"
+    ],
+    "sprite": "sprites/items/lightslinger.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Lightslinger",
+    "wiki": "fargos",
+    "canonicalTitle": "Lightslinger",
+    "width": 72,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "lithospheric-lantern",
+    "name": "Lithospheric Lantern",
+    "aliases": [
+      "Lithospheric Lantern"
+    ],
+    "sprite": "sprites/items/lithospheric-lantern.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Lithospheric_Lantern",
+    "wiki": "fargos",
+    "canonicalTitle": "Lithospheric Lantern",
+    "width": 34,
+    "height": 56,
+    "status": "verified"
+  },
+  {
+    "id": "luminite-bullet",
+    "name": "Luminite Bullet",
+    "aliases": [
+      "Luminite Bullet"
+    ],
+    "sprite": "sprites/items/luminite-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Luminite_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Luminite Bullet",
+    "width": 8,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "lunar-flare",
+    "name": "Lunar Flare",
+    "aliases": [
+      "Lunar Flare"
+    ],
+    "sprite": "sprites/items/lunar-flare.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Lunar_Flare",
+    "wiki": "terraria",
+    "canonicalTitle": "Lunar Flare",
+    "width": 28,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "mark-of-the-master",
+    "name": "Mark of the Master",
+    "aliases": [
+      "Mark of the Master"
+    ],
+    "sprite": "sprites/items/mark-of-the-master.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Mark_of_the_Master",
+    "wiki": "fargos",
+    "canonicalTitle": "Mark of the Master",
+    "width": 34,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "marrow",
+    "name": "Marrow",
+    "aliases": [
+      "Marrow"
+    ],
+    "sprite": "sprites/items/marrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Marrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Marrow",
+    "width": 22,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "master-ninja-gear",
+    "name": "Master Ninja Gear",
+    "aliases": [
+      "Master Ninja Gear"
+    ],
+    "sprite": "sprites/items/master-ninja-gear.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Master_Ninja_Gear",
+    "wiki": "terraria",
+    "canonicalTitle": "Master Ninja Gear",
+    "width": 30,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "megashark",
+    "name": "Megashark",
+    "aliases": [
+      "Megashark"
+    ],
+    "sprite": "sprites/items/megashark.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Megashark",
+    "wiki": "terraria",
+    "canonicalTitle": "Megashark",
+    "width": 70,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "meteor-armor",
+    "name": "Meteor armor",
+    "aliases": [
+      "Meteor armor"
+    ],
+    "sprite": "sprites/items/meteor-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Meteor_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Meteor armor",
+    "width": 26,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "meteor-enchantment",
+    "name": "Meteor Enchantment",
+    "aliases": [
+      "Meteor Enchantment"
+    ],
+    "sprite": "sprites/items/meteor-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Meteor_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Meteor Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "mind-break",
+    "name": "Mind Break",
+    "aliases": [
+      "Mind Break"
+    ],
+    "sprite": "sprites/items/mind-break.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Mind_Break",
+    "wiki": "fargos",
+    "canonicalTitle": "Mind Break",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "mini-nuke-i",
+    "name": "Mini Nuke I",
+    "aliases": [
+      "Mini Nuke I"
+    ],
+    "sprite": "sprites/items/mini-nuke-i.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Mini_Nuke_I",
+    "wiki": "terraria",
+    "canonicalTitle": "Mini Nuke I",
+    "width": 24,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "minishark",
+    "name": "Minishark",
+    "aliases": [
+      "Minishark"
+    ],
+    "sprite": "sprites/items/minishark.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Minishark",
+    "wiki": "terraria",
+    "canonicalTitle": "Minishark",
+    "width": 54,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "miss-drakovis-fishing-pole",
+    "name": "Miss Drakovi's Fishing Pole",
+    "aliases": [
+      "Miss Drakovi's Fishing Pole"
+    ],
+    "sprite": "sprites/items/miss-drakovis-fishing-pole.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Miss_Drakovi%27s_Fishing_Pole",
+    "wiki": "fargos",
+    "canonicalTitle": "Miss Drakovi's Fishing Pole",
+    "width": 52,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "molten-armor",
+    "name": "Molten armor",
+    "aliases": [
+      "Molten armor"
+    ],
+    "sprite": "sprites/items/molten-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Molten_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Molten armor",
+    "width": 26,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "molten-enchantment",
+    "name": "Molten Enchantment",
+    "aliases": [
+      "Molten Enchantment"
+    ],
+    "sprite": "sprites/items/molten-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Molten_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Molten Enchantment",
+    "width": 36,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "monks-armor",
+    "name": "Monk's armor",
+    "aliases": [
+      "Monk's armor"
+    ],
+    "sprite": null,
+    "wikiUrl": null,
+    "wiki": null,
+    "canonicalTitle": null,
+    "width": null,
+    "height": null,
+    "status": "flagged"
+  },
+  {
+    "id": "moon-stone",
+    "name": "Moon Stone",
+    "aliases": [
+      "Moon Stone"
+    ],
+    "sprite": "sprites/items/moon-stone.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Moon_Stone",
+    "wiki": "terraria",
+    "canonicalTitle": "Moon Stone",
+    "width": 30,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "morning-star",
+    "name": "Morning Star",
+    "aliases": [
+      "Morning Star"
+    ],
+    "sprite": "sprites/items/morning-star.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Morning_Star",
+    "wiki": "terraria",
+    "canonicalTitle": "Morning Star",
+    "width": 40,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "mothron-wings",
+    "name": "Mothron Wings",
+    "aliases": [
+      "Mothron Wings"
+    ],
+    "sprite": "sprites/items/mothron-wings.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wings",
+    "wiki": "terraria",
+    "canonicalTitle": "Wings",
+    "width": 38,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "muramasa",
+    "name": "Muramasa",
+    "aliases": [
+      "Muramasa"
+    ],
+    "sprite": "sprites/items/muramasa.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Muramasa",
+    "wiki": "terraria",
+    "canonicalTitle": "Muramasa",
+    "width": 50,
+    "height": 64,
+    "status": "verified"
+  },
+  {
+    "id": "musket-ball",
+    "name": "Musket Ball",
+    "aliases": [
+      "Musket Ball"
+    ],
+    "sprite": "sprites/items/musket-ball.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Musket_Ball",
+    "wiki": "terraria",
+    "canonicalTitle": "Musket Ball",
+    "width": 12,
+    "height": 12,
+    "status": "verified"
+  },
+  {
+    "id": "mutant-antibodies",
+    "name": "Mutant Antibodies",
+    "aliases": [
+      "Mutant Antibodies"
+    ],
+    "sprite": "sprites/items/mutant-antibodies.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Mutant_Antibodies",
+    "wiki": "fargos",
+    "canonicalTitle": "Mutant Antibodies",
+    "width": 32,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "mythril-enchantment",
+    "name": "Mythril Enchantment",
+    "aliases": [
+      "Mythril Enchantment"
+    ],
+    "sprite": "sprites/items/mythril-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Mythril_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Mythril Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "nail",
+    "name": "Nail",
+    "aliases": [
+      "Nail"
+    ],
+    "sprite": "sprites/items/nail.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Nail_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Nail Gun",
+    "width": 10,
+    "height": 20,
+    "status": "verified"
+  },
+  {
+    "id": "nail-gun",
+    "name": "Nail Gun",
+    "aliases": [
+      "Nail Gun"
+    ],
+    "sprite": "sprites/items/nail-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Nail_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Nail Gun",
+    "width": 44,
+    "height": 22,
+    "status": "verified"
+  },
+  {
+    "id": "nano-bullet",
+    "name": "Nano Bullet",
+    "aliases": [
+      "Nano Bullet"
+    ],
+    "sprite": "sprites/items/nano-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Nano_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Nano Bullet",
+    "width": 14,
+    "height": 14,
+    "status": "verified"
+  },
+  {
+    "id": "nano-core",
+    "name": "Nano Core",
+    "aliases": [
+      "Nano Core"
+    ],
+    "sprite": "sprites/items/nano-core.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nano_Core",
+    "wiki": "fargos",
+    "canonicalTitle": "Nano Core",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "naval-rustrifle",
+    "name": "Naval Rustrifle",
+    "aliases": [
+      "Naval Rustrifle"
+    ],
+    "sprite": "sprites/items/naval-rustrifle.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Naval_Rustrifle",
+    "wiki": "fargos",
+    "canonicalTitle": "Naval Rustrifle",
+    "width": 82,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "nebula-arcanum",
+    "name": "Nebula Arcanum",
+    "aliases": [
+      "Nebula Arcanum"
+    ],
+    "sprite": "sprites/items/nebula-arcanum.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Nebula_Arcanum",
+    "wiki": "terraria",
+    "canonicalTitle": "Nebula Arcanum",
+    "width": 34,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "nebula-blaze",
+    "name": "Nebula Blaze",
+    "aliases": [
+      "Nebula Blaze"
+    ],
+    "sprite": "sprites/items/nebula-blaze.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Nebula_Blaze",
+    "wiki": "terraria",
+    "canonicalTitle": "Nebula Blaze",
+    "width": 26,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "nebula-enchantment",
+    "name": "Nebula Enchantment",
+    "aliases": [
+      "Nebula Enchantment"
+    ],
+    "sprite": "sprites/items/nebula-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nebula_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Nebula Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "necro-armor",
+    "name": "Necro armor",
+    "aliases": [
+      "Necro armor"
+    ],
+    "sprite": "sprites/items/necro-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Necro_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Necro armor",
+    "width": 28,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "necro-enchantment",
+    "name": "Necro Enchantment",
+    "aliases": [
+      "Necro Enchantment"
+    ],
+    "sprite": "sprites/items/necro-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Necro_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Necro Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "necromantic-scroll",
+    "name": "Necromantic Scroll",
+    "aliases": [
+      "Necromantic Scroll"
+    ],
+    "sprite": "sprites/items/necromantic-scroll.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Necromantic_Scroll",
+    "wiki": "terraria",
+    "canonicalTitle": "Necromantic Scroll",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "nekhakha",
+    "name": "Nekhakha",
+    "aliases": [
+      "Nekhakha"
+    ],
+    "sprite": "sprites/items/nekhakha.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nekhakha",
+    "wiki": "fargos",
+    "canonicalTitle": "Nekhakha",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "nekomi-armor",
+    "name": "Nekomi armor",
+    "aliases": [
+      "Nekomi armor"
+    ],
+    "sprite": "sprites/items/nekomi-armor.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nekomi_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Nekomi armor",
+    "width": 36,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "nights-edge",
+    "name": "Night's Edge",
+    "aliases": [
+      "Night's Edge"
+    ],
+    "sprite": "sprites/items/nights-edge.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Night%27s_Edge",
+    "wiki": "terraria",
+    "canonicalTitle": "Night's Edge",
+    "width": 50,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "nuke-fishron",
+    "name": "Nuke Fishron",
+    "aliases": [
+      "Nuke Fishron"
+    ],
+    "sprite": "sprites/items/nuke-fishron.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nuke_Fishron",
+    "wiki": "fargos",
+    "canonicalTitle": "Nuke Fishron",
+    "width": 84,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "obsidian-armor",
+    "name": "Obsidian Armor",
+    "aliases": [
+      "Obsidian Armor"
+    ],
+    "sprite": null,
+    "wikiUrl": null,
+    "wiki": null,
+    "canonicalTitle": null,
+    "width": null,
+    "height": null,
+    "status": "flagged"
+  },
+  {
+    "id": "obsidian-enchantment",
+    "name": "Obsidian Enchantment",
+    "aliases": [
+      "Obsidian Enchantment"
+    ],
+    "sprite": "sprites/items/obsidian-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Obsidian_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Obsidian Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "ommatophore-staff",
+    "name": "Ommatophore Staff",
+    "aliases": [
+      "Ommatophore Staff"
+    ],
+    "sprite": "sprites/items/ommatophore-staff.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 34,
+    "height": 48,
+    "status": "sprite_only"
+  },
+  {
+    "id": "omniscience-staff",
+    "name": "Omniscience Staff",
+    "aliases": [
+      "Omniscience Staff"
+    ],
+    "sprite": "sprites/items/omniscience-staff.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Omniscience_Staff",
+    "wiki": "fargos",
+    "canonicalTitle": "Omniscience Staff",
+    "width": 60,
+    "height": 60,
+    "status": "verified"
+  },
+  {
+    "id": "organ-pile",
+    "name": "Organ Pile",
+    "aliases": [
+      "Organ Pile"
+    ],
+    "sprite": "sprites/items/organ-pile.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 40,
+    "height": 44,
+    "status": "sprite_only"
+  },
+  {
+    "id": "overgrown-key",
+    "name": "Overgrown Key",
+    "aliases": [
+      "Overgrown Key"
+    ],
+    "sprite": "sprites/items/overgrown-key.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Overgrown_Key",
+    "wiki": "fargos",
+    "canonicalTitle": "Overgrown Key",
+    "width": 36,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "paladins-hammer",
+    "name": "Paladin's Hammer",
+    "aliases": [
+      "Paladin's Hammer"
+    ],
+    "sprite": "sprites/items/paladins-hammer.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Paladin%27s_Hammer",
+    "wiki": "terraria",
+    "canonicalTitle": "Paladin's Hammer",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "papyrus-scarab",
+    "name": "Papyrus Scarab",
+    "aliases": [
+      "Papyrus Scarab"
+    ],
+    "sprite": "sprites/items/papyrus-scarab.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Papyrus_Scarab",
+    "wiki": "terraria",
+    "canonicalTitle": "Papyrus Scarab",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "party-bullet",
+    "name": "Party Bullet",
+    "aliases": [
+      "Party Bullet"
+    ],
+    "sprite": "sprites/items/party-bullet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Party_Bullet",
+    "wiki": "terraria",
+    "canonicalTitle": "Party Bullet",
+    "width": 8,
+    "height": 16,
+    "status": "verified"
+  },
+  {
+    "id": "pearlwood-enchantment",
+    "name": "Pearlwood Enchantment",
+    "aliases": [
+      "Pearlwood Enchantment"
+    ],
+    "sprite": "sprites/items/pearlwood-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Pearlwood_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Pearlwood Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "phantasm",
+    "name": "Phantasm",
+    "aliases": [
+      "Phantasm"
+    ],
+    "sprite": "sprites/items/phantasm.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Phantasm",
+    "wiki": "terraria",
+    "canonicalTitle": "Phantasm",
+    "width": 32,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "phoenix-blaster",
+    "name": "Phoenix Blaster",
+    "aliases": [
+      "Phoenix Blaster"
+    ],
+    "sprite": "sprites/items/phoenix-blaster.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Phoenix_Blaster",
+    "wiki": "terraria",
+    "canonicalTitle": "Phoenix Blaster",
+    "width": 42,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "pirate-staff",
+    "name": "Pirate Staff",
+    "aliases": [
+      "Pirate Staff"
+    ],
+    "sprite": "sprites/items/pirate-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Pirate_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Pirate Staff",
+    "width": 32,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "platinum-greaves",
+    "name": "Platinum Greaves",
+    "aliases": [
+      "Platinum Greaves"
+    ],
+    "sprite": "sprites/items/platinum-greaves.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Platinum_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Platinum armor",
+    "width": 22,
+    "height": 18,
+    "status": "verified"
+  },
+  {
+    "id": "platinum-helmet",
+    "name": "Platinum Helmet",
+    "aliases": [
+      "Platinum Helmet"
+    ],
+    "sprite": "sprites/items/platinum-helmet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Platinum_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Platinum armor",
+    "width": 28,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "possessed-hatchet",
+    "name": "Possessed Hatchet",
+    "aliases": [
+      "Possessed Hatchet"
+    ],
+    "sprite": "sprites/items/possessed-hatchet.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Possessed_Hatchet",
+    "wiki": "terraria",
+    "canonicalTitle": "Possessed Hatchet",
+    "width": 34,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "prime-staff",
+    "name": "Prime Staff",
+    "aliases": [
+      "Prime Staff"
+    ],
+    "sprite": "sprites/items/prime-staff.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Prime_Staff",
+    "wiki": "fargos",
+    "canonicalTitle": "Prime Staff",
+    "width": 48,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "pulse-bow",
+    "name": "Pulse Bow",
+    "aliases": [
+      "Pulse Bow"
+    ],
+    "sprite": "sprites/items/pulse-bow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Pulse_Bow",
+    "wiki": "terraria",
+    "canonicalTitle": "Pulse Bow",
+    "width": 28,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "pure-heart",
+    "name": "Pure Heart",
+    "aliases": [
+      "Pure Heart"
+    ],
+    "sprite": "sprites/items/pure-heart.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Pure_Heart",
+    "wiki": "fargos",
+    "canonicalTitle": "Pure Heart",
+    "width": 60,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "purple-clubberfish",
+    "name": "Purple Clubberfish",
+    "aliases": [
+      "Purple Clubberfish"
+    ],
+    "sprite": "sprites/items/purple-clubberfish.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Purple_Clubberfish",
+    "wiki": "terraria",
+    "canonicalTitle": "Purple Clubberfish",
+    "width": 50,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "pygmy-necklace",
+    "name": "Pygmy Necklace",
+    "aliases": [
+      "Pygmy Necklace"
+    ],
+    "sprite": "sprites/items/pygmy-necklace.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Pygmy_Necklace",
+    "wiki": "terraria",
+    "canonicalTitle": "Pygmy Necklace",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "pygmy-staff",
+    "name": "Pygmy Staff",
+    "aliases": [
+      "Pygmy Staff"
+    ],
+    "sprite": "sprites/items/pygmy-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Pygmy_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Pygmy Staff",
+    "width": 42,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "quad-barrel-shotgun",
+    "name": "Quad-Barrel Shotgun",
+    "aliases": [
+      "Quad-Barrel Shotgun"
+    ],
+    "sprite": "sprites/items/quad-barrel-shotgun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Quad-Barrel_Shotgun",
+    "wiki": "terraria",
+    "canonicalTitle": "Quad-Barrel Shotgun",
+    "width": 44,
+    "height": 18,
+    "status": "verified"
+  },
+  {
+    "id": "queen-spider-staff",
+    "name": "Queen Spider Staff",
+    "aliases": [
+      "Queen Spider Staff"
+    ],
+    "sprite": "sprites/items/queen-spider-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Queen_Spider_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Queen Spider Staff",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "rainbow-crystal-staff",
+    "name": "Rainbow Crystal Staff",
+    "aliases": [
+      "Rainbow Crystal Staff"
+    ],
+    "sprite": "sprites/items/rainbow-crystal-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Rainbow_Crystal_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Rainbow Crystal Staff",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "rainbow-gun",
+    "name": "Rainbow Gun",
+    "aliases": [
+      "Rainbow Gun"
+    ],
+    "sprite": "sprites/items/rainbow-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Rainbow_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Rainbow Gun",
+    "width": 56,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "ranger-emblem",
+    "name": "Ranger Emblem",
+    "aliases": [
+      "Ranger Emblem"
+    ],
+    "sprite": "sprites/items/ranger-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Ranger_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Ranger Emblem",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "raven-staff",
+    "name": "Raven Staff",
+    "aliases": [
+      "Raven Staff"
+    ],
+    "sprite": "sprites/items/raven-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Raven_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Raven Staff",
+    "width": 38,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "razor-container",
+    "name": "Razor Container",
+    "aliases": [
+      "Razor Container"
+    ],
+    "sprite": "sprites/items/razor-container.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Razor_Container",
+    "wiki": "fargos",
+    "canonicalTitle": "Razor Container",
+    "width": 28,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "razorleaf",
+    "name": "Razorleaf",
+    "aliases": [
+      "Razorleaf"
+    ],
+    "sprite": "sprites/items/razorleaf.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Razorleaf",
+    "wiki": "fargos",
+    "canonicalTitle": "Razorleaf",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "razorpine",
+    "name": "Razorpine",
+    "aliases": [
+      "Razorpine"
+    ],
+    "sprite": "sprites/items/razorpine.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Razorpine",
+    "wiki": "terraria",
+    "canonicalTitle": "Razorpine",
+    "width": 34,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "recon-scope",
+    "name": "Recon Scope",
+    "aliases": [
+      "Recon Scope"
+    ],
+    "sprite": "sprites/items/recon-scope.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Recon_Scope",
+    "wiki": "terraria",
+    "canonicalTitle": "Recon Scope",
+    "width": 30,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "red-riding-enchantment",
+    "name": "Red Riding Enchantment",
+    "aliases": [
+      "Red Riding Enchantment"
+    ],
+    "sprite": "sprites/items/red-riding-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Red_Riding_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Red Riding Enchantment",
+    "width": 36,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "resonance-scepter",
+    "name": "Resonance Scepter",
+    "aliases": [
+      "Resonance Scepter"
+    ],
+    "sprite": "sprites/items/resonance-scepter.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Resonance_Scepter",
+    "wiki": "terraria",
+    "canonicalTitle": "Resonance Scepter",
+    "width": 34,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "rocket-i",
+    "name": "Rocket I",
+    "aliases": [
+      "Rocket I"
+    ],
+    "sprite": "sprites/items/rocket-i.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Rockets",
+    "wiki": "terraria",
+    "canonicalTitle": "Rockets",
+    "width": 20,
+    "height": 14,
+    "status": "verified"
+  },
+  {
+    "id": "rocksong",
+    "name": "Rocksong",
+    "aliases": [
+      "Rocksong"
+    ],
+    "sprite": "sprites/items/rocksong.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 26,
+    "height": 30,
+    "status": "sprite_only"
+  },
+  {
+    "id": "rotting-heart",
+    "name": "Rotting Heart",
+    "aliases": [
+      "Rotting Heart"
+    ],
+    "sprite": "sprites/items/rotting-heart.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Rotting_Heart",
+    "wiki": "fargos",
+    "canonicalTitle": "Rotting Heart",
+    "width": 36,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "runeflame-staff",
+    "name": "Runeflame Staff",
+    "aliases": [
+      "Runeflame Staff"
+    ],
+    "sprite": "sprites/items/runeflame-staff.png",
+    "wikiUrl": null,
+    "wiki": "fargos",
+    "canonicalTitle": null,
+    "width": 44,
+    "height": 48,
+    "status": "sprite_only"
+  },
+  {
+    "id": "s-d-m-g",
+    "name": "S.D.M.G.",
+    "aliases": [
+      "S.D.M.G."
+    ],
+    "sprite": "sprites/items/s-d-m-g.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/S.D.M.G.",
+    "wiki": "terraria",
+    "canonicalTitle": "S.D.M.G.",
+    "width": 66,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "sandstorm-in-a-bottle",
+    "name": "Sandstorm in a Bottle",
+    "aliases": [
+      "Sandstorm in a Bottle"
+    ],
+    "sprite": "sprites/items/sandstorm-in-a-bottle.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Sandstorm_in_a_Bottle",
+    "wiki": "terraria",
+    "canonicalTitle": "Sandstorm in a Bottle",
+    "width": 20,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "scientific-railgun",
+    "name": "Scientific Railgun",
+    "aliases": [
+      "Scientific Railgun"
+    ],
+    "sprite": "sprites/items/scientific-railgun.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Scientific_Railgun",
+    "wiki": "fargos",
+    "canonicalTitle": "Scientific Railgun",
+    "width": 64,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "scourge-of-the-corruptor",
+    "name": "Scourge of the Corruptor",
+    "aliases": [
+      "Scourge of the Corruptor"
+    ],
+    "sprite": "sprites/items/scourge-of-the-corruptor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Scourge_of_the_Corruptor",
+    "wiki": "terraria",
+    "canonicalTitle": "Scourge of the Corruptor",
+    "width": 54,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "seed",
+    "name": "Seed",
+    "aliases": [
+      "Seed"
+    ],
+    "sprite": "sprites/items/seed.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Seed",
+    "wiki": "terraria",
+    "canonicalTitle": "Seed",
+    "width": 12,
+    "height": 10,
+    "status": "verified"
+  },
+  {
+    "id": "shadow-enchantment",
+    "name": "Shadow Enchantment",
+    "aliases": [
+      "Shadow Enchantment"
+    ],
+    "sprite": "sprites/items/shadow-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shadow_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Shadow Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "shark-tooth-necklace",
+    "name": "Shark Tooth Necklace",
+    "aliases": [
+      "Shark Tooth Necklace"
+    ],
+    "sprite": "sprites/items/shark-tooth-necklace.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Shark_Tooth_Necklace",
+    "wiki": "terraria",
+    "canonicalTitle": "Shark Tooth Necklace",
+    "width": 28,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "shield-of-cthulhu",
+    "name": "Shield of Cthulhu",
+    "aliases": [
+      "Shield of Cthulhu"
+    ],
+    "sprite": "sprites/items/shield-of-cthulhu.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Shield_of_Cthulhu",
+    "wiki": "terraria",
+    "canonicalTitle": "Shield of Cthulhu",
+    "width": 30,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "shinobi-infiltrator-enchantment",
+    "name": "Shinobi Infiltrator Enchantment",
+    "aliases": [
+      "Shinobi Infiltrator Enchantment"
+    ],
+    "sprite": "sprites/items/shinobi-infiltrator-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shinobi_Infiltrator_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Shinobi Infiltrator Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "shroomite-armor",
+    "name": "Shroomite armor",
+    "aliases": [
+      "Shroomite armor"
+    ],
+    "sprite": "sprites/items/shroomite-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Shroomite_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Shroomite armor",
+    "width": 90,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "shroomite-enchantment",
+    "name": "Shroomite Enchantment",
+    "aliases": [
+      "Shroomite Enchantment"
+    ],
+    "sprite": "sprites/items/shroomite-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shroomite_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Shroomite Enchantment",
+    "width": 36,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "slime-kings-slasher",
+    "name": "Slime King's Slasher",
+    "aliases": [
+      "Slime King's Slasher"
+    ],
+    "sprite": "sprites/items/slime-kings-slasher.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Slime_King%27s_Slasher",
+    "wiki": "fargos",
+    "canonicalTitle": "Slime King's Slasher",
+    "width": 44,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "slime-rain",
+    "name": "Slime Rain",
+    "aliases": [
+      "Slime Rain"
+    ],
+    "sprite": "sprites/items/slime-rain.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Slime_Rain",
+    "wiki": "terraria",
+    "canonicalTitle": "Slime Rain",
+    "width": 20,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "slime-slinging-slasher",
+    "name": "Slime Slinging Slasher",
+    "aliases": [
+      "Slime Slinging Slasher"
+    ],
+    "sprite": "sprites/items/slime-slinging-slasher.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Slime_Slinging_Slasher",
+    "wiki": "fargos",
+    "canonicalTitle": "Slime Slinging Slasher",
+    "width": 48,
+    "height": 60,
+    "status": "verified"
+  },
+  {
+    "id": "snapthorn",
+    "name": "Snapthorn",
+    "aliases": [
+      "Snapthorn"
+    ],
+    "sprite": "sprites/items/snapthorn.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Snapthorn",
+    "wiki": "terraria",
+    "canonicalTitle": "Snapthorn",
+    "width": 42,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "sniper-rifle",
+    "name": "Sniper Rifle",
+    "aliases": [
+      "Sniper Rifle"
+    ],
+    "sprite": "sprites/items/sniper-rifle.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Sniper_Rifle",
+    "wiki": "terraria",
+    "canonicalTitle": "Sniper Rifle",
+    "width": 62,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "snipers-soul",
+    "name": "Sniper's Soul",
+    "aliases": [
+      "Sniper's Soul"
+    ],
+    "sprite": "sprites/items/snipers-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Sniper%27s_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Sniper's Soul",
+    "width": 60,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "snow-enchantment",
+    "name": "Snow Enchantment",
+    "aliases": [
+      "Snow Enchantment"
+    ],
+    "sprite": "sprites/items/snow-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Snow_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Snow Enchantment",
+    "width": 36,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "soaring-insignia",
+    "name": "Soaring Insignia",
+    "aliases": [
+      "Soaring Insignia"
+    ],
+    "sprite": "sprites/items/soaring-insignia.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Soaring_Insignia",
+    "wiki": "terraria",
+    "canonicalTitle": "Soaring Insignia",
+    "width": 26,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "solar-enchantment",
+    "name": "Solar Enchantment",
+    "aliases": [
+      "Solar Enchantment"
+    ],
+    "sprite": "sprites/items/solar-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Solar_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Solar Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "solar-eruption",
+    "name": "Solar Eruption",
+    "aliases": [
+      "Solar Eruption"
+    ],
+    "sprite": "sprites/items/solar-eruption.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Solar_Eruption",
+    "wiki": "terraria",
+    "canonicalTitle": "Solar Eruption",
+    "width": 34,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "sorcerer-emblem",
+    "name": "Sorcerer Emblem",
+    "aliases": [
+      "Sorcerer Emblem"
+    ],
+    "sprite": "sprites/items/sorcerer-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Sorcerer_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Sorcerer Emblem",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "soul-of-dimensions",
+    "name": "Soul of Dimensions",
+    "aliases": [
+      "Soul of Dimensions"
+    ],
+    "sprite": "sprites/items/soul-of-dimensions.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Soul_of_Dimensions",
+    "wiki": "fargos",
+    "canonicalTitle": "Soul of Dimensions",
+    "width": 92,
+    "height": 84,
+    "status": "verified"
+  },
+  {
+    "id": "soul-of-eternity",
+    "name": "Soul of Eternity",
+    "aliases": [
+      "Soul of Eternity"
+    ],
+    "sprite": "sprites/items/soul-of-eternity.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Soul_of_Eternity",
+    "wiki": "fargos",
+    "canonicalTitle": "Soul of Eternity",
+    "width": 190,
+    "height": 200,
+    "status": "verified"
+  },
+  {
+    "id": "soul-of-terraria",
+    "name": "Soul of Terraria",
+    "aliases": [
+      "Soul of Terraria"
+    ],
+    "sprite": "sprites/items/soul-of-terraria.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Soul_of_Terraria",
+    "wiki": "fargos",
+    "canonicalTitle": "Soul of Terraria",
+    "width": 58,
+    "height": 84,
+    "status": "verified"
+  },
+  {
+    "id": "soul-of-the-master",
+    "name": "Soul of the Master",
+    "aliases": [
+      "Soul of the Master"
+    ],
+    "sprite": "sprites/items/soul-of-the-master.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Soul_of_the_Master",
+    "wiki": "fargos",
+    "canonicalTitle": "Soul of the Master",
+    "width": 60,
+    "height": 68,
+    "status": "verified"
+  },
+  {
+    "id": "soul-of-the-universe",
+    "name": "Soul of the Universe",
+    "aliases": [
+      "Soul of the Universe"
+    ],
+    "sprite": "sprites/items/soul-of-the-universe.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Soul_of_the_Universe",
+    "wiki": "fargos",
+    "canonicalTitle": "Soul of the Universe",
+    "width": 94,
+    "height": 96,
+    "status": "verified"
+  },
+  {
+    "id": "space-gun",
+    "name": "Space Gun",
+    "aliases": [
+      "Space Gun"
+    ],
+    "sprite": "sprites/items/space-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Space_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Space Gun",
+    "width": 36,
+    "height": 24,
+    "status": "verified"
+  },
+  {
+    "id": "sparkling-adoration",
+    "name": "Sparkling Adoration",
+    "aliases": [
+      "Sparkling Adoration"
+    ],
+    "sprite": "sprites/items/sparkling-adoration.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Sparkling_Adoration",
+    "wiki": "fargos",
+    "canonicalTitle": "Sparkling Adoration",
+    "width": 34,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "sparkling-love",
+    "name": "Sparkling Love",
+    "aliases": [
+      "Sparkling Love"
+    ],
+    "sprite": "sprites/items/sparkling-love.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Sparkling_Love",
+    "wiki": "fargos",
+    "canonicalTitle": "Sparkling Love",
+    "width": 182,
+    "height": 158,
+    "status": "verified"
+  },
+  {
+    "id": "sparkthrower",
+    "name": "Sparkthrower",
+    "aliases": [
+      "Sparkthrower"
+    ],
+    "sprite": "sprites/items/sparkthrower.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Sparkthrower",
+    "wiki": "fargos",
+    "canonicalTitle": "Sparkthrower",
+    "width": 50,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "spectre-armor",
+    "name": "Spectre armor",
+    "aliases": [
+      "Spectre armor"
+    ],
+    "sprite": "sprites/items/spectre-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Spectre_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Spectre armor",
+    "width": 66,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "spider-armor",
+    "name": "Spider armor",
+    "aliases": [
+      "Spider armor"
+    ],
+    "sprite": "sprites/items/spider-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Spider_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Spider armor",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "spider-enchantment",
+    "name": "Spider Enchantment",
+    "aliases": [
+      "Spider Enchantment"
+    ],
+    "sprite": "sprites/items/spider-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spider_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Spider Enchantment",
+    "width": 42,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "spinal-tap",
+    "name": "Spinal Tap",
+    "aliases": [
+      "Spinal Tap"
+    ],
+    "sprite": "sprites/items/spinal-tap.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Spinal_Tap",
+    "wiki": "terraria",
+    "canonicalTitle": "Spinal Tap",
+    "width": 38,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "spirit-longbow",
+    "name": "Spirit Longbow",
+    "aliases": [
+      "Spirit Longbow"
+    ],
+    "sprite": "sprites/items/spirit-longbow.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spirit_Longbow",
+    "wiki": "fargos",
+    "canonicalTitle": "Spirit Longbow",
+    "width": 40,
+    "height": 62,
+    "status": "verified"
+  },
+  {
+    "id": "spooky-armor",
+    "name": "Spooky armor",
+    "aliases": [
+      "Spooky armor"
+    ],
+    "sprite": "sprites/items/spooky-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Spooky_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Spooky armor",
+    "width": 30,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "squires-shield",
+    "name": "Squire's Shield",
+    "aliases": [
+      "Squire's Shield"
+    ],
+    "sprite": "sprites/items/squires-shield.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Squire%27s_Shield",
+    "wiki": "terraria",
+    "canonicalTitle": "Squire's Shield",
+    "width": 26,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "staff-of-the-frost-hydra",
+    "name": "Staff of the Frost Hydra",
+    "aliases": [
+      "Staff of the Frost Hydra"
+    ],
+    "sprite": "sprites/items/staff-of-the-frost-hydra.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Staff_of_the_Frost_Hydra",
+    "wiki": "terraria",
+    "canonicalTitle": "Staff of the Frost Hydra",
+    "width": 38,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "staff-of-unleashed-ocean",
+    "name": "Staff of Unleashed Ocean",
+    "aliases": [
+      "Staff of Unleashed Ocean"
+    ],
+    "sprite": "sprites/items/staff-of-unleashed-ocean.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Staff_of_Unleashed_Ocean",
+    "wiki": "fargos",
+    "canonicalTitle": "Staff of Unleashed Ocean",
+    "width": 56,
+    "height": 56,
+    "status": "verified"
+  },
+  {
+    "id": "star-cannon",
+    "name": "Star Cannon",
+    "aliases": [
+      "Star Cannon"
+    ],
+    "sprite": "sprites/items/star-cannon.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Star_Cannon",
+    "wiki": "terraria",
+    "canonicalTitle": "Star Cannon",
+    "width": 52,
+    "height": 18,
+    "status": "verified"
+  },
+  {
+    "id": "stardust-armor",
+    "name": "Stardust armor",
+    "aliases": [
+      "Stardust armor"
+    ],
+    "sprite": "sprites/items/stardust-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Stardust_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Stardust armor",
+    "width": 34,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "stardust-dragon-staff",
+    "name": "Stardust Dragon Staff",
+    "aliases": [
+      "Stardust Dragon Staff"
+    ],
+    "sprite": "sprites/items/stardust-dragon-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Stardust_Dragon_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Stardust Dragon Staff",
+    "width": 42,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "stargazers-spectacles",
+    "name": "Stargazer's Spectacles",
+    "aliases": [
+      "Stargazer's Spectacles"
+    ],
+    "sprite": "sprites/items/stargazers-spectacles.webp",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Stargazer%27s_Spectacles",
+    "wiki": "fargos",
+    "canonicalTitle": "Stargazer's Spectacles",
+    "width": 58,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "starlight",
+    "name": "Starlight",
+    "aliases": [
+      "Starlight"
+    ],
+    "sprite": "sprites/items/starlight.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Starlight",
+    "wiki": "terraria",
+    "canonicalTitle": "Starlight",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "stellar-tune",
+    "name": "Stellar Tune",
+    "aliases": [
+      "Stellar Tune"
+    ],
+    "sprite": "sprites/items/stellar-tune.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Stellar_Tune",
+    "wiki": "terraria",
+    "canonicalTitle": "Stellar Tune",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "styx-armor",
+    "name": "Styx armor",
+    "aliases": [
+      "Styx armor"
+    ],
+    "sprite": "sprites/items/styx-armor.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Styx_armor",
+    "wiki": "fargos",
+    "canonicalTitle": "Styx armor",
+    "width": 32,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "styx-gazer",
+    "name": "Styx Gazer",
+    "aliases": [
+      "Styx Gazer"
+    ],
+    "sprite": "sprites/items/styx-gazer.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Styx_Gazer",
+    "wiki": "fargos",
+    "canonicalTitle": "Styx Gazer",
+    "width": 120,
+    "height": 120,
+    "status": "verified"
+  },
+  {
+    "id": "summoner-emblem",
+    "name": "Summoner Emblem",
+    "aliases": [
+      "Summoner Emblem"
+    ],
+    "sprite": "sprites/items/summoner-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Summoner_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Summoner Emblem",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "super-star-shooter",
+    "name": "Super Star Shooter",
+    "aliases": [
+      "Super Star Shooter"
+    ],
+    "sprite": "sprites/items/super-star-shooter.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Super_Star_Shooter",
+    "wiki": "terraria",
+    "canonicalTitle": "Super Star Shooter",
+    "width": 56,
+    "height": 22,
+    "status": "verified"
+  },
+  {
+    "id": "supersonic-soul",
+    "name": "Supersonic Soul",
+    "aliases": [
+      "Supersonic Soul"
+    ],
+    "sprite": "sprites/items/supersonic-soul.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Supersonic_Soul",
+    "wiki": "fargos",
+    "canonicalTitle": "Supersonic Soul",
+    "width": 64,
+    "height": 60,
+    "status": "verified"
+  },
+  {
+    "id": "supreme-deathbringer-fairy",
+    "name": "Supreme Deathbringer Fairy",
+    "aliases": [
+      "Supreme Deathbringer Fairy"
+    ],
+    "sprite": "sprites/items/supreme-deathbringer-fairy.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Supreme_Deathbringer_Fairy",
+    "wiki": "fargos",
+    "canonicalTitle": "Supreme Deathbringer Fairy",
+    "width": 62,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "tactical-shotgun",
+    "name": "Tactical Shotgun",
+    "aliases": [
+      "Tactical Shotgun"
+    ],
+    "sprite": "sprites/items/tactical-shotgun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Tactical_Shotgun",
+    "wiki": "terraria",
+    "canonicalTitle": "Tactical Shotgun",
+    "width": 46,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "terra-blade",
+    "name": "Terra Blade",
+    "aliases": [
+      "Terra Blade"
+    ],
+    "sprite": "sprites/items/terra-blade.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Terra_Blade",
+    "wiki": "terraria",
+    "canonicalTitle": "Terra Blade",
+    "width": 46,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "terragrim",
+    "name": "Terragrim",
+    "aliases": [
+      "Terragrim"
+    ],
+    "sprite": "sprites/items/terragrim.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Terragrim",
+    "wiki": "terraria",
+    "canonicalTitle": "Terragrim",
+    "width": 32,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "terraprisma",
+    "name": "Terraprisma",
+    "aliases": [
+      "Terraprisma"
+    ],
+    "sprite": "sprites/items/terraprisma.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Terraprisma",
+    "wiki": "terraria",
+    "canonicalTitle": "Terraprisma",
+    "width": 52,
+    "height": 52,
+    "status": "verified"
+  },
+  {
+    "id": "terrarian",
+    "name": "Terrarian",
+    "aliases": [
+      "Terrarian"
+    ],
+    "sprite": "sprites/items/terrarian.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Terrarian",
+    "wiki": "terraria",
+    "canonicalTitle": "Terrarian",
+    "width": 30,
+    "height": 26,
+    "status": "verified"
+  },
+  {
+    "id": "the-barons-tusk",
+    "name": "The Baron's Tusk",
+    "aliases": [
+      "The Baron's Tusk"
+    ],
+    "sprite": "sprites/items/the-barons-tusk.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Baron%27s_Tusk",
+    "wiki": "fargos",
+    "canonicalTitle": "The Baron's Tusk",
+    "width": 58,
+    "height": 72,
+    "status": "verified"
+  },
+  {
+    "id": "the-bees-knees",
+    "name": "The Bee's Knees",
+    "aliases": [
+      "The Bee's Knees"
+    ],
+    "sprite": "sprites/items/the-bees-knees.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/The_Bee%27s_Knees",
+    "wiki": "terraria",
+    "canonicalTitle": "The Bee's Knees",
+    "width": 30,
+    "height": 56,
+    "status": "verified"
+  },
+  {
+    "id": "the-big-sting",
+    "name": "The Big Sting",
+    "aliases": [
+      "The Big Sting"
+    ],
+    "sprite": "sprites/items/the-big-sting.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Big_Sting",
+    "wiki": "fargos",
+    "canonicalTitle": "The Big Sting",
+    "width": 74,
+    "height": 34,
+    "status": "verified"
+  },
+  {
+    "id": "the-biggest-sting",
+    "name": "The Biggest Sting",
+    "aliases": [
+      "The Biggest Sting"
+    ],
+    "sprite": "sprites/items/the-biggest-sting.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Biggest_Sting",
+    "wiki": "fargos",
+    "canonicalTitle": "The Biggest Sting",
+    "width": 92,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "the-blastbiter",
+    "name": "The Blastbiter",
+    "aliases": [
+      "The Blastbiter"
+    ],
+    "sprite": "sprites/items/the-blastbiter.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Blastbiter",
+    "wiki": "fargos",
+    "canonicalTitle": "The Blastbiter",
+    "width": 42,
+    "height": 22,
+    "status": "verified"
+  },
+  {
+    "id": "the-blender",
+    "name": "The Blender",
+    "aliases": [
+      "The Blender"
+    ],
+    "sprite": "sprites/items/the-blender.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Blender",
+    "wiki": "fargos",
+    "canonicalTitle": "The Blender",
+    "width": 50,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "the-destroyer",
+    "name": "The Destroyer",
+    "aliases": [
+      "The Destroyer"
+    ],
+    "sprite": "sprites/items/the-destroyer.png",
+    "wikiUrl": null,
+    "wiki": "terraria",
+    "canonicalTitle": null,
+    "width": 414,
+    "height": 50,
+    "status": "sprite_only"
+  },
+  {
+    "id": "the-guardian",
+    "name": "The Guardian",
+    "aliases": [
+      "The Guardian"
+    ],
+    "sprite": "sprites/items/the-guardian.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Guardian",
+    "wiki": "fargos",
+    "canonicalTitle": "The Guardian",
+    "width": 52,
+    "height": 56,
+    "status": "verified"
+  },
+  {
+    "id": "the-landslide",
+    "name": "The Landslide",
+    "aliases": [
+      "The Landslide"
+    ],
+    "sprite": "sprites/items/the-landslide.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Landslide",
+    "wiki": "fargos",
+    "canonicalTitle": "The Landslide",
+    "width": 44,
+    "height": 54,
+    "status": "verified"
+  },
+  {
+    "id": "the-penetrator",
+    "name": "The Penetrator",
+    "aliases": [
+      "The Penetrator"
+    ],
+    "sprite": "sprites/items/the-penetrator.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Penetrator",
+    "wiki": "fargos",
+    "canonicalTitle": "The Penetrator",
+    "width": 82,
+    "height": 84,
+    "status": "verified"
+  },
+  {
+    "id": "the-regurgitator",
+    "name": "The Regurgitator",
+    "aliases": [
+      "The Regurgitator"
+    ],
+    "sprite": "sprites/items/the-regurgitator.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/The_Regurgitator",
+    "wiki": "fargos",
+    "canonicalTitle": "The Regurgitator",
+    "width": 76,
+    "height": 64,
+    "status": "verified"
+  },
+  {
+    "id": "tiki-enchantment",
+    "name": "Tiki Enchantment",
+    "aliases": [
+      "Tiki Enchantment"
+    ],
+    "sprite": "sprites/items/tiki-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tiki_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Tiki Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "tin-enchantment",
+    "name": "Tin Enchantment",
+    "aliases": [
+      "Tin Enchantment"
+    ],
+    "sprite": "sprites/items/tin-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tin_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Tin Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "tome-of-infinite-wisdom",
+    "name": "Tome of Infinite Wisdom",
+    "aliases": [
+      "Tome of Infinite Wisdom"
+    ],
+    "sprite": "sprites/items/tome-of-infinite-wisdom.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Tome_of_Infinite_Wisdom",
+    "wiki": "terraria",
+    "canonicalTitle": "Tome of Infinite Wisdom",
+    "width": 42,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "tsunami",
+    "name": "Tsunami",
+    "aliases": [
+      "Tsunami"
+    ],
+    "sprite": "sprites/items/tsunami.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Tsunami",
+    "wiki": "terraria",
+    "canonicalTitle": "Tsunami",
+    "width": 28,
+    "height": 58,
+    "status": "verified"
+  },
+  {
+    "id": "tungsten-enchantment",
+    "name": "Tungsten Enchantment",
+    "aliases": [
+      "Tungsten Enchantment"
+    ],
+    "sprite": "sprites/items/tungsten-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tungsten_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Tungsten Enchantment",
+    "width": 36,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "turtle-armor",
+    "name": "Turtle armor",
+    "aliases": [
+      "Turtle armor"
+    ],
+    "sprite": "sprites/items/turtle-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Turtle_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Turtle armor",
+    "width": 32,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "twinrangs",
+    "name": "Twinrangs",
+    "aliases": [
+      "Twinrangs"
+    ],
+    "sprite": "sprites/items/twinrangs.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Twinrangs",
+    "wiki": "fargos",
+    "canonicalTitle": "Twinrangs",
+    "width": 28,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "umbra-regalia",
+    "name": "Umbra Regalia",
+    "aliases": [
+      "Umbra Regalia"
+    ],
+    "sprite": "sprites/items/umbra-regalia.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Umbra_Regalia",
+    "wiki": "fargos",
+    "canonicalTitle": "Umbra Regalia",
+    "width": 64,
+    "height": 64,
+    "status": "verified"
+  },
+  {
+    "id": "unholy-arrow",
+    "name": "Unholy Arrow",
+    "aliases": [
+      "Unholy Arrow"
+    ],
+    "sprite": "sprites/items/unholy-arrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Unholy_Arrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Unholy Arrow",
+    "width": 14,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "unholy-trident",
+    "name": "Unholy Trident",
+    "aliases": [
+      "Unholy Trident"
+    ],
+    "sprite": "sprites/items/unholy-trident.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Unholy_Trident",
+    "wiki": "terraria",
+    "canonicalTitle": "Unholy Trident",
+    "width": 36,
+    "height": 36,
+    "status": "verified"
+  },
+  {
+    "id": "vampire-frog-staff",
+    "name": "Vampire Frog Staff",
+    "aliases": [
+      "Vampire Frog Staff"
+    ],
+    "sprite": "sprites/items/vampire-frog-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Vampire_Frog_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Vampire Frog Staff",
+    "width": 46,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "venom-arrow",
+    "name": "Venom Arrow",
+    "aliases": [
+      "Venom Arrow"
+    ],
+    "sprite": "sprites/items/venom-arrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Venom_Arrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Venom Arrow",
+    "width": 14,
+    "height": 38,
+    "status": "verified"
+  },
+  {
+    "id": "venom-staff",
+    "name": "Venom Staff",
+    "aliases": [
+      "Venom Staff"
+    ],
+    "sprite": "sprites/items/venom-staff.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Venom_Staff",
+    "wiki": "terraria",
+    "canonicalTitle": "Venom Staff",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "venus-magnum",
+    "name": "Venus Magnum",
+    "aliases": [
+      "Venus Magnum"
+    ],
+    "sprite": "sprites/items/venus-magnum.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Venus_Magnum",
+    "wiki": "terraria",
+    "canonicalTitle": "Venus Magnum",
+    "width": 52,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "verdant-doomsayer-mask",
+    "name": "Verdant Doomsayer Mask",
+    "aliases": [
+      "Verdant Doomsayer Mask"
+    ],
+    "sprite": "sprites/items/verdant-doomsayer-mask.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Verdant_Doomsayer_Mask",
+    "wiki": "fargos",
+    "canonicalTitle": "Verdant Doomsayer Mask",
+    "width": 40,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "voltaic-chain",
+    "name": "Voltaic Chain",
+    "aliases": [
+      "Voltaic Chain"
+    ],
+    "sprite": "sprites/items/voltaic-chain.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Voltaic_Chain",
+    "wiki": "fargos",
+    "canonicalTitle": "Voltaic Chain",
+    "width": 50,
+    "height": 50,
+    "status": "verified"
+  },
+  {
+    "id": "vortex-armor",
+    "name": "Vortex armor",
+    "aliases": [
+      "Vortex armor"
+    ],
+    "sprite": "sprites/items/vortex-armor.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Vortex_armor",
+    "wiki": "terraria",
+    "canonicalTitle": "Vortex armor",
+    "width": 30,
+    "height": 44,
+    "status": "verified"
+  },
+  {
+    "id": "vortex-beater",
+    "name": "Vortex Beater",
+    "aliases": [
+      "Vortex Beater"
+    ],
+    "sprite": "sprites/items/vortex-beater.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Vortex_Beater",
+    "wiki": "terraria",
+    "canonicalTitle": "Vortex Beater",
+    "width": 66,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "vortex-enchantment",
+    "name": "Vortex Enchantment",
+    "aliases": [
+      "Vortex Enchantment"
+    ],
+    "sprite": "sprites/items/vortex-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Vortex_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Vortex Enchantment",
+    "width": 40,
+    "height": 40,
+    "status": "verified"
+  },
+  {
+    "id": "vortex-ritual",
+    "name": "Vortex Ritual",
+    "aliases": [
+      "Vortex Ritual"
+    ],
+    "sprite": "sprites/items/vortex-ritual.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Vortex_Ritual",
+    "wiki": "fargos",
+    "canonicalTitle": "Vortex Ritual",
+    "width": 44,
+    "height": 42,
+    "status": "verified"
+  },
+  {
+    "id": "warrior-emblem",
+    "name": "Warrior Emblem",
+    "aliases": [
+      "Warrior Emblem"
+    ],
+    "sprite": "sprites/items/warrior-emblem.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Warrior_Emblem",
+    "wiki": "terraria",
+    "canonicalTitle": "Warrior Emblem",
+    "width": 28,
+    "height": 28,
+    "status": "verified"
+  },
+  {
+    "id": "wasp-gun",
+    "name": "Wasp Gun",
+    "aliases": [
+      "Wasp Gun"
+    ],
+    "sprite": "sprites/items/wasp-gun.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wasp_Gun",
+    "wiki": "terraria",
+    "canonicalTitle": "Wasp Gun",
+    "width": 52,
+    "height": 30,
+    "status": "verified"
+  },
+  {
+    "id": "weather-pain",
+    "name": "Weather Pain",
+    "aliases": [
+      "Weather Pain"
+    ],
+    "sprite": "sprites/items/weather-pain.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Weather_Pain",
+    "wiki": "terraria",
+    "canonicalTitle": "Weather Pain",
+    "width": 42,
+    "height": 48,
+    "status": "verified"
+  },
+  {
+    "id": "wizard-enchantment",
+    "name": "Wizard Enchantment",
+    "aliases": [
+      "Wizard Enchantment"
+    ],
+    "sprite": "sprites/items/wizard-enchantment.png",
+    "wikiUrl": "https://fargosmods.wiki.gg/wiki/Wizard_Enchantment",
+    "wiki": "fargos",
+    "canonicalTitle": "Wizard Enchantment",
+    "width": 46,
+    "height": 46,
+    "status": "verified"
+  },
+  {
+    "id": "wooden-arrow",
+    "name": "Wooden Arrow",
+    "aliases": [
+      "Wooden Arrow"
+    ],
+    "sprite": "sprites/items/wooden-arrow.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Wooden_Arrow",
+    "wiki": "terraria",
+    "canonicalTitle": "Wooden Arrow",
+    "width": 14,
+    "height": 32,
+    "status": "verified"
+  },
+  {
+    "id": "zenith",
+    "name": "Zenith",
+    "aliases": [
+      "Zenith"
+    ],
+    "sprite": "sprites/items/zenith.png",
+    "wikiUrl": "https://terraria.wiki.gg/wiki/Zenith",
+    "wiki": "terraria",
+    "canonicalTitle": "Zenith",
+    "width": 56,
+    "height": 56,
+    "status": "verified"
+  }
+]

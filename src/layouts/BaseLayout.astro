@@ -1,0 +1,105 @@
+---
+import '../styles/global.css';
+import { withBase } from '../utils/paths';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = "Fargo's Souls Mod 2.0 Eternity Mode class progression guide covering Melee, Ranged, Magic, and Summoner setups.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a1f1a' stroke='%236e442e' stroke-width='2'/%3E%3Ctext x='16' y='21' font-family='system-ui,sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%23e0a458'%3EFS%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="text-[var(--color-wiki-text)] antialiased">
+    <header class="sticky top-0 z-30 border-b border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-topbar)]/95 backdrop-blur-sm">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+        <a
+          href={withBase('/')}
+          class="flex min-w-0 items-center gap-2.5 text-[var(--color-wiki-text)] no-underline hover:text-white"
+        >
+          <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded border border-[var(--color-wiki-border)] bg-[#2a1f1a] text-xs font-bold tracking-tight text-[var(--color-boss-main)]">
+            FS
+          </span>
+          <span class="truncate text-sm font-semibold sm:text-[15px]">
+            Fargo's Souls 2.0
+            <span class="hidden font-normal text-[var(--color-wiki-text-muted)] sm:inline"> · Class Setups</span>
+          </span>
+        </a>
+        <nav aria-label="Primary navigation" class="flex shrink-0 items-center gap-3 text-xs sm:text-sm">
+          <a
+            href={withBase('#pre-boss')}
+            class="text-[var(--color-wiki-link)] no-underline transition-colors hover:text-[var(--color-wiki-link-hover)] hover:underline"
+          >
+            Pre-Boss
+          </a>
+          <a
+            href={withBase('#roadmap')}
+            class="text-[var(--color-wiki-text-secondary)] no-underline transition-colors hover:text-[var(--color-wiki-text)] hover:underline"
+          >
+            Roadmap
+          </a>
+          <a
+            href="https://fargosmods.wiki.gg/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden text-[var(--color-wiki-text-muted)] no-underline transition-colors hover:text-[var(--color-wiki-link)] hover:underline sm:inline"
+          >
+            wiki.gg ↗
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-3 py-5 sm:px-6 sm:py-8">
+      <slot />
+    </main>
+
+    <footer class="mt-10 border-t border-[var(--color-wiki-border-soft)] bg-[#110e0d]">
+      <div class="mx-auto flex max-w-6xl flex-col gap-1.5 px-4 py-5 text-xs text-[var(--color-wiki-text-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <p>
+          Progression prototype based on Brome's Fargo's Souls 2.0 extracts · Assets sourced from
+          <a
+            href="https://fargosmods.wiki.gg/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[var(--color-wiki-link)] hover:underline"
+          >
+            fargosmods.wiki.gg
+          </a>
+          and
+          <a
+            href="https://terraria.wiki.gg/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[var(--color-wiki-link)] hover:underline"
+          >
+            terraria.wiki.gg
+          </a>.
+        </p>
+        <p class="shrink-0">Phase 1 · Pre-Boss Golden Prototype</p>
+      </div>
+    </footer>
+  </body>
+</html>

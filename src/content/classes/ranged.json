@@ -1,0 +1,1844 @@
+{
+  "id": "ranged",
+  "class": "ranged",
+  "label": "Ranged",
+  "stages": [
+    {
+      "stageId": "pre-boss",
+      "stageTitle": "Pre-Boss",
+      "stageNotes": "Collect basic resources and use InstaHouse for NPCs. Find Squirrel Coat of Arms at the bottom of the living tree structure to summon Trojan Squirrel and free the Squirrel NPC to buy an Enchanted Tree. Explore underground for Life Crystals. After defeating King Slime, use Suspicious Looking Eye to summon Eye of Cthulhu.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Minishark",
+              "itemId": "minishark",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "01:16",
+              "confidence": "high"
+            },
+            {
+              "name": "Boomstick",
+              "itemId": "boomstick",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "01:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Blood Rain Bow",
+              "itemId": "blood-rain-bow",
+              "note": "Tested with Wooden Arrow and Unholy Arrow",
+              "timestamp": "01:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Sparkthrower",
+              "itemId": "sparkthrower",
+              "note": "Tested with Gel",
+              "timestamp": "01:49",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Fossil armor",
+              "itemId": "fossil-armor",
+              "note": "13 defense, +5% ranged damage, +8% ranged critical strike chance, 20% chance to not consume ammo, 20% chance to save ammo",
+              "timestamp": "01:12",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Copper Enchantment",
+              "itemId": "copper-enchantment",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Boreal Wood Enchantment",
+              "itemId": "boreal-wood-enchantment",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Hermes Boots",
+              "itemId": "hermes-boots",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Sandstorm in a Bottle",
+              "itemId": "sandstorm-in-a-bottle",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Minishark and Boomstick",
+              "timestamp": "01:16",
+              "confidence": "high"
+            },
+            {
+              "name": "Party Bullet",
+              "itemId": "party-bullet",
+              "note": "Shown with Minishark and Boomstick (with gear)",
+              "timestamp": "01:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Blood Rain Bow",
+              "timestamp": "01:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Unholy Arrow",
+              "itemId": "unholy-arrow",
+              "note": "Shown with Blood Rain Bow (with gear)",
+              "timestamp": "01:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Gel",
+              "itemId": "gel",
+              "note": "Shown with Sparkthrower",
+              "timestamp": "01:49",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-evil-boss",
+      "stageTitle": "Pre-Evil Boss",
+      "stageNotes": "Explore every part of the world including the Underworld. Get Tim's Concoction so enemies drop potions. Fight Cursed Coffin in the desert pyramid after defeating 2 Vagrant Souls found in Cursed Urn. Summon your evil boss by breaking 3 orbs or using a Bloody Spine.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Star Cannon",
+              "itemId": "star-cannon",
+              "note": "Tested with Fallen Star",
+              "timestamp": "02:51",
+              "confidence": "high"
+            },
+            {
+              "name": "Spirit Longbow",
+              "itemId": "spirit-longbow",
+              "note": "Tested with Wooden Arrow and Unholy Arrow",
+              "timestamp": "03:02",
+              "confidence": "high"
+            },
+            {
+              "name": "The Blastbiter",
+              "itemId": "the-blastbiter",
+              "note": "Dropped by Eater of Worlds",
+              "timestamp": "03:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Blood Rain Bow",
+              "itemId": "blood-rain-bow",
+              "note": "Tested with Wooden Arrow and Unholy Arrow",
+              "timestamp": "03:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Fossil armor",
+              "itemId": "fossil-armor",
+              "note": "13 defense, +5% ranged damage, +8% ranged critical strike chance, 20% chance to not consume ammo, 20% chance to save ammo",
+              "timestamp": "02:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "",
+              "timestamp": "03:36",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Copper Enchantment",
+              "itemId": "copper-enchantment",
+              "note": "",
+              "timestamp": "03:36",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Shadow Enchantment",
+              "itemId": "shadow-enchantment",
+              "note": "",
+              "timestamp": "03:36",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Lightning Boots",
+              "itemId": "lightning-boots",
+              "note": "",
+              "timestamp": "03:36",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "",
+              "timestamp": "03:36",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Fallen Star",
+              "itemId": "fallen-star",
+              "note": "Shown with Star Cannon",
+              "timestamp": "02:51",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Spirit Longbow and Blood Rain Bow",
+              "timestamp": "03:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Unholy Arrow",
+              "itemId": "unholy-arrow",
+              "note": "Shown with Spirit Longbow and Blood Rain Bow (with gear)",
+              "timestamp": "03:07",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-deviantt",
+      "stageTitle": "Pre-Deviantt",
+      "stageNotes": "Craft a pickaxe strong enough to mine Hellstone. Defeating Skeletron grants Dungeon access and Shadow Key for Underworld chests. Summon Deviantt using Deviantt's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Phoenix Blaster",
+              "itemId": "phoenix-blaster",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "04:12",
+              "confidence": "high"
+            },
+            {
+              "name": "The Bee's Knees",
+              "itemId": "the-bees-knees",
+              "note": "Tested with Wooden Arrow",
+              "timestamp": "04:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Quad-Barrel Shotgun",
+              "itemId": "quad-barrel-shotgun",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "04:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Star Cannon",
+              "itemId": "star-cannon",
+              "note": "Tested with Fallen Star",
+              "timestamp": "04:45",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Necro armor",
+              "itemId": "necro-armor",
+              "note": "19 defense, +15% ranged damage, +10% ranged critical strike chance",
+              "timestamp": "04:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "",
+              "timestamp": "04:57",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Shadow Enchantment",
+              "itemId": "shadow-enchantment",
+              "note": "",
+              "timestamp": "04:57",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Necro Enchantment",
+              "itemId": "necro-enchantment",
+              "note": "",
+              "timestamp": "04:57",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "itemId": "shield-of-cthulhu",
+              "note": "",
+              "timestamp": "04:57",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "",
+              "timestamp": "04:57",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Phoenix Blaster and Quad-Barrel Shotgun",
+              "timestamp": "04:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Party Bullet",
+              "itemId": "party-bullet",
+              "note": "Shown with Phoenix Blaster and Quad-Barrel Shotgun (with gear)",
+              "timestamp": "04:18",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with The Bee's Knees",
+              "timestamp": "04:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Fallen Star",
+              "itemId": "fallen-star",
+              "note": "Shown with Star Cannon",
+              "timestamp": "04:45",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-wall-of-flesh",
+      "stageTitle": "Pre-Wall of Flesh",
+      "stageNotes": "Defeating Deviantt unlocks Deviating Energy for mixed use accessories and equipment. Prepare your Underworld arena and throw a Guide Voodoo Doll in the lava to summon the Wall of Flesh.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Phoenix Blaster",
+              "itemId": "phoenix-blaster",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "05:29",
+              "confidence": "high"
+            },
+            {
+              "name": "The Bee's Knees",
+              "itemId": "the-bees-knees",
+              "note": "Tested with Wooden Arrow",
+              "timestamp": "05:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Quad-Barrel Shotgun",
+              "itemId": "quad-barrel-shotgun",
+              "note": "Tested with Musket Ball and Party Bullet",
+              "timestamp": "05:51",
+              "confidence": "high"
+            },
+            {
+              "name": "Star Cannon",
+              "itemId": "star-cannon",
+              "note": "Tested with Fallen Star",
+              "timestamp": "06:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Nekomi armor",
+              "itemId": "nekomi-armor",
+              "note": "17 defense, +7% damage, +7% critical strike chance, +2 max minions, +4% damage reduction, +10% movement speed, graze attacks to charge Nekomi Energy",
+              "timestamp": "05:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "",
+              "timestamp": "06:14",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Supreme Deathbringer Fairy",
+              "itemId": "supreme-deathbringer-fairy",
+              "note": "",
+              "timestamp": "06:14",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Obsidian Enchantment",
+              "itemId": "obsidian-enchantment",
+              "note": "",
+              "timestamp": "06:14",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Sparkling Adoration",
+              "itemId": "sparkling-adoration",
+              "note": "",
+              "timestamp": "06:14",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "",
+              "timestamp": "06:14",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Phoenix Blaster and Quad-Barrel Shotgun",
+              "timestamp": "05:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Party Bullet",
+              "itemId": "party-bullet",
+              "note": "Shown with Phoenix Blaster and Quad-Barrel Shotgun (with gear)",
+              "timestamp": "05:35",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with The Bee's Knees",
+              "timestamp": "05:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Fallen Star",
+              "itemId": "fallen-star",
+              "note": "Shown with Star Cannon",
+              "timestamp": "06:02",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mechanical",
+      "stageTitle": "Pre-Mechanical",
+      "stageNotes": "Smash altars to spawn Hardmode ores. Craft and place Omnistation in your arena for buffs. Huntress Enchantment + Tin Enchantment rewards landing shots and not getting hit. Banished Baron can be summoned in the Ocean using a Mechanical Lure underwater. Fight The Destroyer first for Soul of Might to craft Megashark.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Megashark",
+              "itemId": "megashark",
+              "note": "Tested with Musket Ball and Crystal Bullet",
+              "timestamp": "07:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Clockwork Assault Rifle",
+              "itemId": "clockwork-assault-rifle",
+              "note": "Tested with Musket Ball and Ichor Bullet",
+              "timestamp": "07:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Marrow",
+              "itemId": "marrow",
+              "note": "Tested with Wooden Arrow and Ichor Arrow",
+              "timestamp": "07:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Naval Rustrifle",
+              "itemId": "naval-rustrifle",
+              "note": "Tested with Musket Ball and Exploding Bullet",
+              "timestamp": "07:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Frost armor",
+              "itemId": "frost-armor",
+              "note": "43 defense, +26% ranged damage, +11% ranged critical strike chance, +8% movement speed, melee and ranged attacks cause frostburn",
+              "timestamp": "07:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Ranger Emblem",
+              "itemId": "ranger-emblem",
+              "note": "",
+              "timestamp": "07:57",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "upgrades the Enchantment in the accessory slot directly below this",
+              "timestamp": "07:57",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Huntress Enchantment",
+              "itemId": "huntress-enchantment",
+              "note": "synergy with Tin Enchantment",
+              "timestamp": "07:57",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "synergy with Huntress Enchantment",
+              "timestamp": "08:02",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Fairy Wings",
+              "itemId": "fairy-wings",
+              "note": "",
+              "timestamp": "08:02",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "",
+              "timestamp": "08:02",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Megashark, Clockwork Assault Rifle, and Naval Rustrifle",
+              "timestamp": "07:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Bullet",
+              "itemId": "crystal-bullet",
+              "note": "Shown with Megashark (with gear)",
+              "timestamp": "07:18",
+              "confidence": "high"
+            },
+            {
+              "name": "Ichor Bullet",
+              "itemId": "ichor-bullet",
+              "note": "Shown with Clockwork Assault Rifle (with gear)",
+              "timestamp": "07:30",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Marrow",
+              "timestamp": "07:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Ichor Arrow",
+              "itemId": "ichor-arrow",
+              "note": "Shown with Marrow (with gear)",
+              "timestamp": "07:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Exploding Bullet",
+              "itemId": "exploding-bullet",
+              "note": "Shown with Naval Rustrifle (with gear)",
+              "timestamp": "07:51",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-plantera",
+      "stageTitle": "Pre-Plantera",
+      "stageNotes": "Mine Chlorophyte Ore with Pickaxe Axe. Consume Life Fruit and shimmered Aegis Fruit for 500 HP and +4 defense. Summon Lifelight using Crystalline Effigy in the Hallow. Summon Plantera by breaking a bulb in the Underground Jungle or using Plantera's Fruit.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Lightslinger",
+              "itemId": "lightslinger",
+              "note": "Tested with Musket Ball and Ichor Bullet",
+              "timestamp": "08:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Super Star Shooter",
+              "itemId": "super-star-shooter",
+              "note": "Tested with Fallen Star",
+              "timestamp": "09:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Chlorophyte Shotbow",
+              "itemId": "chlorophyte-shotbow",
+              "note": "Tested with Wooden Arrow and Chlorophyte Arrow",
+              "timestamp": "09:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Pulse Bow",
+              "itemId": "pulse-bow",
+              "note": "Tested with Wooden Arrow and Ichor Arrow",
+              "timestamp": "09:22",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Frost armor",
+              "itemId": "frost-armor",
+              "note": "43 defense, +26% ranged damage, +11% ranged critical strike chance, +8% movement speed, melee and ranged attacks cause frostburn",
+              "timestamp": "08:45",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Ranger Emblem",
+              "itemId": "ranger-emblem",
+              "note": "",
+              "timestamp": "09:35",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "upgrades the Enchantment in the accessory slot directly below this",
+              "timestamp": "09:35",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "",
+              "timestamp": "09:35",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Stargazer's Spectacles",
+              "itemId": "stargazers-spectacles",
+              "note": "",
+              "timestamp": "09:39",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Aeolus Boots",
+              "itemId": "aeolus-boots",
+              "note": "",
+              "timestamp": "09:39",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Flame Wings",
+              "itemId": "flame-wings",
+              "note": "",
+              "timestamp": "09:39",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Lightslinger",
+              "timestamp": "08:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Ichor Bullet",
+              "itemId": "ichor-bullet",
+              "note": "Shown with Lightslinger (with gear)",
+              "timestamp": "08:55",
+              "confidence": "high"
+            },
+            {
+              "name": "Fallen Star",
+              "itemId": "fallen-star",
+              "note": "Shown with Super Star Shooter",
+              "timestamp": "09:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Chlorophyte Shotbow and Pulse Bow",
+              "timestamp": "09:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Chlorophyte Arrow",
+              "itemId": "chlorophyte-arrow",
+              "note": "Shown with Chlorophyte Shotbow (with gear)",
+              "timestamp": "09:17",
+              "confidence": "high"
+            },
+            {
+              "name": "Ichor Arrow",
+              "itemId": "ichor-arrow",
+              "note": "Shown with Pulse Bow (with gear)",
+              "timestamp": "09:28",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-golem",
+      "stageTitle": "Pre-Golem",
+      "stageNotes": "Use Temple Key from Plantera to open the Jungle Temple. New Dungeon enemies drop Ectoplasm and you can open Biome Chests. Fight the two seasonal events for more loot. Summon Golem using a Lihzahrd Power Cell on a Lihzahrd Altar.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Venus Magnum",
+              "itemId": "venus-magnum",
+              "note": "Tested with Musket Ball and High Velocity Bullet",
+              "timestamp": "10:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Sniper Rifle",
+              "itemId": "sniper-rifle",
+              "note": "Tested with Musket Ball",
+              "timestamp": "10:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Nail Gun",
+              "itemId": "nail-gun",
+              "note": "Tested with Nail",
+              "timestamp": "10:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Tactical Shotgun",
+              "itemId": "tactical-shotgun",
+              "note": "Tested with Musket Ball and High Velocity Bullet",
+              "timestamp": "10:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Shroomite armor",
+              "itemId": "shroomite-armor",
+              "note": "51 defense, +13% ranged damage, +25% ranged critical strike chance, 20% chance to not consume ammo, +12% movement speed, stealth when not moving",
+              "timestamp": "10:19",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "upgrades the Enchantment in the accessory slot directly below this",
+              "timestamp": "11:09",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Shroomite Enchantment",
+              "itemId": "shroomite-enchantment",
+              "note": "",
+              "timestamp": "11:09",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Stargazer's Spectacles",
+              "itemId": "stargazers-spectacles",
+              "note": "",
+              "timestamp": "11:09",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Pure Heart",
+              "itemId": "pure-heart",
+              "note": "",
+              "timestamp": "11:14",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Aeolus Boots",
+              "itemId": "aeolus-boots",
+              "note": "",
+              "timestamp": "11:14",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Mothron Wings",
+              "itemId": "mothron-wings",
+              "note": "",
+              "timestamp": "11:14",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Venus Magnum, Sniper Rifle, and Tactical Shotgun",
+              "timestamp": "10:24",
+              "confidence": "high"
+            },
+            {
+              "name": "High Velocity Bullet",
+              "itemId": "high-velocity-bullet",
+              "note": "Shown with Venus Magnum and Tactical Shotgun (with gear)",
+              "timestamp": "10:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Nail",
+              "itemId": "nail",
+              "note": "Shown with Nail Gun",
+              "timestamp": "10:46",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-lunatic-cultist",
+      "stageTitle": "Pre-Lunatic Cultist",
+      "stageNotes": "Fight Duke Fishron then Empress of Light for gear. Summon Lunatic Cultist by killing the Cultists at the Dungeon entrance or using a Zealot's Possession.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Eventide",
+              "itemId": "eventide",
+              "note": "Tested with Wooden Arrow",
+              "timestamp": "11:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Tsunami",
+              "itemId": "tsunami",
+              "note": "Tested with Wooden Arrow and Venom Arrow",
+              "timestamp": "11:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Fish Stick",
+              "itemId": "fish-stick",
+              "note": "Dropped by Duke Fishron",
+              "timestamp": "12:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Elf Melter",
+              "itemId": "elf-melter",
+              "note": "Tested with Gel",
+              "timestamp": "12:20",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Shroomite armor",
+              "itemId": "shroomite-armor",
+              "note": "51 defense, +13% ranged damage, +25% ranged critical strike chance, 20% chance to not consume ammo, +12% movement speed, stealth when not moving",
+              "timestamp": "11:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "upgrades the Enchantment in the accessory slot directly below this",
+              "timestamp": "12:32",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Red Riding Enchantment",
+              "itemId": "red-riding-enchantment",
+              "note": "",
+              "timestamp": "12:32",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "",
+              "timestamp": "12:32",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Stargazer's Spectacles",
+              "itemId": "stargazers-spectacles",
+              "note": "",
+              "timestamp": "12:37",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "itemId": "shinobi-infiltrator-enchantment",
+              "note": "",
+              "timestamp": "12:37",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "",
+              "timestamp": "12:37",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Eventide and Tsunami",
+              "timestamp": "11:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Venom Arrow",
+              "itemId": "venom-arrow",
+              "note": "Shown with Tsunami (with gear)",
+              "timestamp": "12:04",
+              "confidence": "high"
+            },
+            {
+              "name": "Gel",
+              "itemId": "gel",
+              "note": "Shown with Elf Melter",
+              "timestamp": "12:20",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-moon-lord",
+      "stageTitle": "Pre-Moon Lord",
+      "stageNotes": "Defeating Lunatic Cultist starts the Lunar Invasion and drops Mutant's Pact (grants an extra accessory slot reserved for enchants, souls or forces). Summon Moon Lord by defeating the 4 Lunar Pillars or using a Celestial Sigil.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Phantasm",
+              "itemId": "phantasm",
+              "note": "Tested with Wooden Arrow and Venom Arrow",
+              "timestamp": "13:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Vortex Beater",
+              "itemId": "vortex-beater",
+              "note": "Tested with Musket Ball and Nano Bullet",
+              "timestamp": "13:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Chain Gun",
+              "itemId": "chain-gun",
+              "note": "Tested with Musket Ball and Nano Bullet",
+              "timestamp": "13:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Fish Stick",
+              "itemId": "fish-stick",
+              "note": "Dropped by Duke Fishron",
+              "timestamp": "13:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Shroomite armor",
+              "itemId": "shroomite-armor",
+              "note": "51 defense, +13% ranged damage, +25% ranged critical strike chance, 20% chance to not consume ammo, +12% movement speed, stealth when not moving",
+              "timestamp": "13:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Recon Scope",
+              "itemId": "recon-scope",
+              "note": "",
+              "timestamp": "13:58",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "upgrades the Enchantment in the accessory slot directly below this",
+              "timestamp": "13:58",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Red Riding Enchantment",
+              "itemId": "red-riding-enchantment",
+              "note": "",
+              "timestamp": "13:58",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "",
+              "timestamp": "13:58",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Stargazer's Spectacles",
+              "itemId": "stargazers-spectacles",
+              "note": "",
+              "timestamp": "14:03",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "",
+              "timestamp": "14:03",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "itemId": "shinobi-infiltrator-enchantment",
+              "note": "",
+              "timestamp": "14:03",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Wooden Arrow",
+              "itemId": "wooden-arrow",
+              "note": "Shown with Phantasm",
+              "timestamp": "13:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Venom Arrow",
+              "itemId": "venom-arrow",
+              "note": "Shown with Phantasm (with gear)",
+              "timestamp": "13:18",
+              "confidence": "high"
+            },
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with Vortex Beater and Chain Gun",
+              "timestamp": "13:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Nano Bullet",
+              "itemId": "nano-bullet",
+              "note": "Shown with Vortex Beater and Chain Gun (with gear)",
+              "timestamp": "13:30",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-champion-of-cosmos",
+      "stageTitle": "Pre-Champion of Cosmos",
+      "stageNotes": "Craft Luminite Omniforge then Crucible of the Cosmos to craft Souls and Forces. Craft Sigil of Champions and use it in different biomes to fight the Champions for Force ingredients. Summon Champion of Cosmos using Sigil of Champions in Space.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "S.D.M.G.",
+              "itemId": "s-d-m-g",
+              "note": "Tested with Musket Ball and Luminite Bullet",
+              "timestamp": "15:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Hell Zone",
+              "itemId": "hell-zone",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "16:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Scientific Railgun",
+              "itemId": "scientific-railgun",
+              "note": "Tested with Copper Coin and Endless Platinum Coin Safe",
+              "timestamp": "16:12",
+              "confidence": "high"
+            },
+            {
+              "name": "The Big Sting",
+              "itemId": "the-big-sting",
+              "note": "Tested with Seed and Crystal Dart",
+              "timestamp": "16:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Vortex armor",
+              "itemId": "vortex-armor",
+              "note": "62 defense, +36% ranged damage, +27% ranged critical strike chance, 25% chance to not consume ammo, +10% movement speed, double tap DOWN to toggle stealth",
+              "timestamp": "15:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Sniper's Soul",
+              "itemId": "snipers-soul",
+              "note": "",
+              "timestamp": "16:36",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Vortex Enchantment",
+              "itemId": "vortex-enchantment",
+              "note": "",
+              "timestamp": "16:36",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Stargazer's Spectacles",
+              "itemId": "stargazers-spectacles",
+              "note": "",
+              "timestamp": "16:36",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Force of Earth",
+              "itemId": "force-of-earth",
+              "note": "",
+              "timestamp": "16:36",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "",
+              "timestamp": "16:41",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "",
+              "timestamp": "16:41",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "",
+              "timestamp": "16:41",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with S.D.M.G.",
+              "timestamp": "15:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Luminite Bullet",
+              "itemId": "luminite-bullet",
+              "note": "Shown with S.D.M.G. (with gear)",
+              "timestamp": "15:56",
+              "confidence": "high"
+            },
+            {
+              "name": "Copper Coin",
+              "itemId": "copper-coin",
+              "note": "Shown with Scientific Railgun",
+              "timestamp": "16:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Endless Platinum Coin Safe",
+              "itemId": "endless-platinum-coin-safe",
+              "note": "Shown with Scientific Railgun (with gear)",
+              "timestamp": "16:18",
+              "confidence": "high"
+            },
+            {
+              "name": "Seed",
+              "itemId": "seed",
+              "note": "Shown with The Big Sting",
+              "timestamp": "16:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Dart",
+              "itemId": "crystal-dart",
+              "note": "Shown with The Big Sting (with gear)",
+              "timestamp": "16:29",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-abominationn",
+      "stageTitle": "Pre-Abominationn",
+      "stageNotes": "Champion of Cosmos drops Starstep Crystal used to craft armor and a new Force. Summon Abominationn using Abominationn's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "S.D.M.G.",
+              "itemId": "s-d-m-g",
+              "note": "Tested with Musket Ball and Luminite Bullet",
+              "timestamp": "17:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Hell Zone",
+              "itemId": "hell-zone",
+              "note": "Crafted at Luminite Omniforge",
+              "timestamp": "17:18",
+              "confidence": "high"
+            },
+            {
+              "name": "Scientific Railgun",
+              "itemId": "scientific-railgun",
+              "note": "Tested with Copper Coin and Endless Platinum Coin Safe",
+              "timestamp": "17:28",
+              "confidence": "high"
+            },
+            {
+              "name": "The Big Sting",
+              "itemId": "the-big-sting",
+              "note": "Tested with Seed and Crystal Dart",
+              "timestamp": "17:40",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Cosmic armor",
+              "itemId": "cosmic-armor",
+              "note": "70 defense, +20% damage, +20% critical strike chance, +4 max minions, +1 max sentry, +4% damage reduction, +10% movement speed, 10% increased crit chance",
+              "timestamp": "17:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Sniper's Soul",
+              "itemId": "snipers-soul",
+              "note": "",
+              "timestamp": "17:52",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "",
+              "timestamp": "17:52",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Force of Nature",
+              "itemId": "force-of-nature",
+              "note": "",
+              "timestamp": "17:52",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Force of Cosmos",
+              "itemId": "force-of-cosmos",
+              "note": "",
+              "timestamp": "17:52",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "",
+              "timestamp": "17:57",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "",
+              "timestamp": "17:57",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "",
+              "timestamp": "17:57",
+              "confidence": "high",
+              "subGroup": "Mobility"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with S.D.M.G.",
+              "timestamp": "17:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Luminite Bullet",
+              "itemId": "luminite-bullet",
+              "note": "Shown with S.D.M.G. (with gear)",
+              "timestamp": "17:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Copper Coin",
+              "itemId": "copper-coin",
+              "note": "Shown with Scientific Railgun",
+              "timestamp": "17:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Endless Platinum Coin Safe",
+              "itemId": "endless-platinum-coin-safe",
+              "note": "Shown with Scientific Railgun (with gear)",
+              "timestamp": "17:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Seed",
+              "itemId": "seed",
+              "note": "Shown with The Big Sting",
+              "timestamp": "17:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Dart",
+              "itemId": "crystal-dart",
+              "note": "Shown with The Big Sting (with gear)",
+              "timestamp": "17:45",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mutant",
+      "stageTitle": "Pre-Mutant",
+      "stageNotes": "Abominationn drops Abominable Energy for new Souls and easier recipes. Craft Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria. Summon Mutant using Mutant's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Dragon's Demise",
+              "itemId": "dragons-demise",
+              "note": "Tested with Gel",
+              "timestamp": "19:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Nuke Fishron",
+              "itemId": "nuke-fishron",
+              "note": "Tested with Rocket I and Mini Nuke I",
+              "timestamp": "19:10",
+              "confidence": "high"
+            },
+            {
+              "name": "S.D.M.G.",
+              "itemId": "s-d-m-g",
+              "note": "Tested with Musket Ball and Luminite Bullet",
+              "timestamp": "19:22",
+              "confidence": "high"
+            },
+            {
+              "name": "The Big Sting",
+              "itemId": "the-big-sting",
+              "note": "Tested with Seed and Crystal Dart",
+              "timestamp": "19:32",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Styx armor",
+              "itemId": "styx-armor",
+              "note": "75 defense, +35% damage, +30% critical strike chance, +3 max minions, +1 max sentry, +4% damage reduction, +20% movement speed, attack enemies or graze attacks to charge Styx Energy",
+              "timestamp": "18:55",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of the Master",
+              "itemId": "soul-of-the-master",
+              "note": "",
+              "timestamp": "19:45",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "",
+              "timestamp": "19:45",
+              "confidence": "high",
+              "subGroup": "Class-specific"
+            },
+            {
+              "name": "Soul of the Universe",
+              "itemId": "soul-of-the-universe",
+              "note": "",
+              "timestamp": "19:45",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Anabasis Cell",
+              "itemId": "anabasis-cell",
+              "note": "",
+              "timestamp": "19:45",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Burning Desire",
+              "itemId": "burning-desire",
+              "note": "synergy with Anabasis Cell or Styx Armor",
+              "timestamp": "19:50",
+              "confidence": "high",
+              "subGroup": "Combat"
+            },
+            {
+              "name": "Soul of Dimensions",
+              "itemId": "soul-of-dimensions",
+              "note": "",
+              "timestamp": "19:50",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            },
+            {
+              "name": "Soul of Terraria",
+              "itemId": "soul-of-terraria",
+              "note": "",
+              "timestamp": "19:50",
+              "confidence": "high",
+              "subGroup": "Mixed Use"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Gel",
+              "itemId": "gel",
+              "note": "Shown with Dragon's Demise",
+              "timestamp": "19:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Rocket I",
+              "itemId": "rocket-i",
+              "note": "Shown with Nuke Fishron",
+              "timestamp": "19:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Mini Nuke I",
+              "itemId": "mini-nuke-i",
+              "note": "Shown with Nuke Fishron (with gear)",
+              "timestamp": "19:16",
+              "confidence": "high"
+            },
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with S.D.M.G.",
+              "timestamp": "19:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Luminite Bullet",
+              "itemId": "luminite-bullet",
+              "note": "Shown with S.D.M.G. (with gear)",
+              "timestamp": "19:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Seed",
+              "itemId": "seed",
+              "note": "Shown with The Big Sting",
+              "timestamp": "19:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Dart",
+              "itemId": "crystal-dart",
+              "note": "Shown with The Big Sting (with gear)",
+              "timestamp": "19:38",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "endgame",
+      "stageTitle": "Endgame",
+      "stageNotes": "Combine Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria with 30 Eternal Energy from Mutant to craft the Soul of Eternity.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "The Biggest Sting",
+              "itemId": "the-biggest-sting",
+              "note": "Tested with Seed and Crystal Dart",
+              "timestamp": "20:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Dragon's Demise",
+              "itemId": "dragons-demise",
+              "note": "Tested with Gel",
+              "timestamp": "20:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Nuke Fishron",
+              "itemId": "nuke-fishron",
+              "note": "Tested with Rocket I and Mini Nuke I",
+              "timestamp": "20:50",
+              "confidence": "high"
+            },
+            {
+              "name": "S.D.M.G.",
+              "itemId": "s-d-m-g",
+              "note": "Tested with Musket Ball and Luminite Bullet",
+              "timestamp": "21:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Eternal Armor",
+              "itemId": "eternal-armor",
+              "note": "170 defense, +170% damage, +70% critical strike chance, +10 max minions, +10 max sentries, 25% chance to not consume ammo, +20% weapon use speed, +200 max life, +30% damage reduction, +40% movement speed, Phantasmal Spheres shoot deathrays at nearby enemies",
+              "timestamp": "20:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of Eternity",
+              "itemId": "soul-of-eternity",
+              "note": "Final endgame accessory combining all Souls, Forces, and Enchantments",
+              "timestamp": "21:16",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Ammo",
+          "items": [
+            {
+              "name": "Seed",
+              "itemId": "seed",
+              "note": "Shown with The Biggest Sting",
+              "timestamp": "20:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Dart",
+              "itemId": "crystal-dart",
+              "note": "Shown with The Biggest Sting (with gear)",
+              "timestamp": "20:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Gel",
+              "itemId": "gel",
+              "note": "Shown with Dragon's Demise",
+              "timestamp": "20:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Rocket I",
+              "itemId": "rocket-i",
+              "note": "Shown with Nuke Fishron",
+              "timestamp": "20:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Mini Nuke I",
+              "itemId": "mini-nuke-i",
+              "note": "Shown with Nuke Fishron (with gear)",
+              "timestamp": "20:56",
+              "confidence": "high"
+            },
+            {
+              "name": "Musket Ball",
+              "itemId": "musket-ball",
+              "note": "Shown with S.D.M.G.",
+              "timestamp": "21:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Luminite Bullet",
+              "itemId": "luminite-bullet",
+              "note": "Shown with S.D.M.G. (with gear)",
+              "timestamp": "21:06",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

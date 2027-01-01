@@ -1,0 +1,71 @@
+import { defineCollection } from 'astro:content';
+import { glob, file } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const bossBadgeSchema = z.object({
+  name: z.string(),
+  slug: z.string(),
+  icons: z.array(z.string()),
+  wikiUrl: z.url(),
+});
+
+const itemEntrySchema = z.object({
+  name: z.string(),
+  itemId: z.string(),
+  note: z.string(),
+  subGroup: z.enum(['Class-specific', 'Combat', 'Mixed Use', 'Mobility']).optional(),
+  timestamp: z.string(),
+  confidence: z.string(),
+});
+
+const categorySchema = z.object({
+  name: z.enum(['Weapons', 'Armor', 'Accessories', 'Ammo']),
+  items: z.array(itemEntrySchema),
+});
+
+const classStageSchema = z.object({
+  stageId: z.string(),
+  stageTitle: z.string(),
+  stageNotes: z.string(),
+  categories: z.array(categorySchema),
+});
+
+const classes = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/classes' }),
+  schema: z.object({
+    id: z.enum(['melee', 'ranged', 'magic', 'summoner']),
+    class: z.enum(['melee', 'ranged', 'magic', 'summoner']),
+    label: z.enum(['Melee', 'Ranged', 'Magic', 'Summoner']),
+    stages: z.array(classStageSchema),
+  }),
+});
+
+const stages = defineCollection({
+  loader: file('src/content/stages.json'),
+  schema: z.object({
+    id: z.string(),
+    order: z.number().int().min(0),
+    title: z.string(),
+    blurb: z.string(),
+    sideBosses: z.array(bossBadgeSchema),
+    mainBoss: bossBadgeSchema.nullable(),
+  }),
+});
+
+const items = defineCollection({
+  loader: file('src/content/items-manifest.json'),
+  schema: z.object({
+    id: z.string(),
+    name: z.string(),
+    aliases: z.array(z.string()),
+    sprite: z.string().nullable(),
+    wikiUrl: z.url().nullable(),
+    wiki: z.enum(['fargos', 'terraria']).nullable(),
+    canonicalTitle: z.string().nullable(),
+    width: z.number().int().positive().nullable(),
+    height: z.number().int().positive().nullable(),
+    status: z.enum(['verified', 'sprite_only', 'page_only', 'flagged']),
+  }),
+});
+
+export const collections = { classes, stages, items };

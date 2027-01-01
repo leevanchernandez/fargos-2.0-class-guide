@@ -1,0 +1,543 @@
+{
+  "generatedAt": "2027-01-01T06:43:27.778Z",
+  "stageFilter": "all",
+  "summary": {
+    "totalUniqueItems": 281,
+    "verified": 271,
+    "spriteOnly": 7,
+    "pageOnly": 0,
+    "flagged": 3,
+    "spritesDownloaded": 278,
+    "spritesCached": 0,
+    "missingBossIcons": 0,
+    "unresolvedEntryCount": 16,
+    "dataAnomalyCount": 11
+  },
+  "missingBossIcons": [],
+  "unresolvedItems": [
+    {
+      "id": "bursting-bulb",
+      "name": "Bursting Bulb",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-deviantt",
+        "pre-wall-of-flesh"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "Dragon Snatcher",
+          "Solar Enchantment",
+          "Plantera (Eternity Mode)"
+        ],
+        "terraria": [
+          "Plantera",
+          "Underground Jungle",
+          "1.3.1"
+        ]
+      }
+    },
+    {
+      "id": "death-bloom",
+      "name": "Death Bloom",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-boss"
+      ],
+      "classes": [
+        "summoner"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "Bee Enchantment",
+          "1.1.0",
+          "1.1.1"
+        ],
+        "terraria": [
+          "Deathweed",
+          "1.4.0.3",
+          "Lucky Coin"
+        ]
+      }
+    },
+    {
+      "id": "eternal-armor",
+      "name": "Eternal armor",
+      "aliases": [
+        "Eternal armor",
+        "Eternal Armor"
+      ],
+      "reason": "case_mismatch",
+      "stages": [
+        "endgame"
+      ],
+      "classes": [
+        "melee",
+        "ranged",
+        "magic",
+        "summoner"
+      ],
+      "note": "Multiple casings found in raw JSONs; canonicalized to \"Eternal armor\"."
+    },
+    {
+      "id": "eternal-armor",
+      "name": "Eternal armor",
+      "reason": "non_standard_sprite",
+      "stages": [
+        "endgame"
+      ],
+      "classes": [
+        "melee",
+        "ranged",
+        "magic",
+        "summoner"
+      ],
+      "spriteFile": "File:Eternalarmorfull.gif",
+      "downloadedTo": "sprites/items/eternal-armor.gif"
+    },
+    {
+      "id": "gilded-sceptre",
+      "name": "Gilded Sceptre",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "hasSprite": false,
+      "suggestions": {
+        "fargos": [
+          "Gilded Scepter",
+          "Projectile list"
+        ],
+        "terraria": []
+      }
+    },
+    {
+      "id": "gilded-sceptre",
+      "name": "Gilded Sceptre",
+      "reason": "missing_sprite",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "wikiUrl": null
+    },
+    {
+      "id": "monks-armor",
+      "name": "Monk's armor",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-plantera",
+        "pre-golem"
+      ],
+      "classes": [
+        "melee"
+      ],
+      "hasSprite": false,
+      "suggestions": {
+        "fargos": [
+          "Monk Enchantment",
+          "Cosmic armor",
+          "Armor"
+        ],
+        "terraria": [
+          "Monk armor",
+          "Monk's Belt",
+          "Shinobi Infiltrator armor"
+        ]
+      }
+    },
+    {
+      "id": "monks-armor",
+      "name": "Monk's armor",
+      "reason": "missing_sprite",
+      "stages": [
+        "pre-plantera",
+        "pre-golem"
+      ],
+      "classes": [
+        "melee"
+      ],
+      "wikiUrl": null
+    },
+    {
+      "id": "obsidian-armor",
+      "name": "Obsidian Armor",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "summoner"
+      ],
+      "hasSprite": false,
+      "suggestions": {
+        "fargos": [
+          "Obsidian Enchantment",
+          "Cosmic armor",
+          "Armor"
+        ],
+        "terraria": [
+          "Obsidian armor",
+          "Obsidian",
+          "Obsidian Skull"
+        ]
+      }
+    },
+    {
+      "id": "obsidian-armor",
+      "name": "Obsidian Armor",
+      "reason": "missing_sprite",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "summoner"
+      ],
+      "wikiUrl": null
+    },
+    {
+      "id": "ommatophore-staff",
+      "name": "Ommatophore Staff",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "Escarghost",
+          "2.0.0.10 (Souls)",
+          "2.0 (Souls)"
+        ],
+        "terraria": []
+      }
+    },
+    {
+      "id": "organ-pile",
+      "name": "Organ Pile",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-evil-boss"
+      ],
+      "classes": [
+        "summoner"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "Escarghost",
+          "2.0.0.10 (Souls)",
+          "2.0 (Souls)"
+        ],
+        "terraria": [
+          "Death",
+          "World",
+          "World/Name"
+        ]
+      }
+    },
+    {
+      "id": "rocksong",
+      "name": "Rocksong",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-boss"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "2.0 (Souls)"
+        ],
+        "terraria": []
+      }
+    },
+    {
+      "id": "runeflame-staff",
+      "name": "Runeflame Staff",
+      "reason": "unresolved_wiki_page",
+      "stages": [
+        "pre-mechanical"
+      ],
+      "classes": [
+        "magic"
+      ],
+      "hasSprite": true,
+      "suggestions": {
+        "fargos": [
+          "2.0 (Souls)"
+        ],
+        "terraria": []
+      }
+    },
+    {
+      "id": "stargazers-spectacles",
+      "name": "Stargazer's Spectacles",
+      "reason": "non_standard_sprite",
+      "stages": [
+        "pre-plantera",
+        "pre-golem",
+        "pre-lunatic-cultist",
+        "pre-moon-lord",
+        "pre-champion-of-cosmos"
+      ],
+      "classes": [
+        "ranged"
+      ],
+      "spriteFile": "File:Stargazer's Spectacles.webp",
+      "downloadedTo": "sprites/items/stargazers-spectacles.webp"
+    },
+    {
+      "id": "the-destroyer",
+      "name": "The Destroyer",
+      "reason": "ambiguous_redirect",
+      "stages": [
+        "pre-mutant",
+        "endgame"
+      ],
+      "classes": [
+        "summoner"
+      ],
+      "redirectedTo": "The Destroyer (Eternity Mode)",
+      "suggestions": {
+        "fargos": [
+          "The Destroyer (Eternity Mode)",
+          "The Destroyer (weapon)",
+          "Destroyer Gun"
+        ],
+        "terraria": [
+          "The Destroyer",
+          "Destroyer Emblem",
+          "Deactivated Probe"
+        ]
+      },
+      "note": "Rejected redirect to Eternity Mode boss page; needs manual weapon page disambiguation."
+    }
+  ],
+  "dataAnomalies": [
+    {
+      "id": "pre-mutant-armor-mismatch",
+      "severity": "high",
+      "category": "cross_class_consistency",
+      "stageId": "pre-mutant",
+      "summary": "In Pre-Mutant, Melee still lists Cosmic armor (while its own Burning Desire accessory note references Styx Armor), Ranged and Magic upgrade to Styx armor, and Summoner keeps Stardust armor.",
+      "details": [
+        {
+          "class": "melee",
+          "armors": [
+            "Cosmic armor"
+          ]
+        },
+        {
+          "class": "ranged",
+          "armors": [
+            "Styx armor"
+          ]
+        },
+        {
+          "class": "magic",
+          "armors": [
+            "Styx armor"
+          ]
+        },
+        {
+          "class": "summoner",
+          "armors": [
+            "Stardust armor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monks-armor-title",
+      "severity": "medium",
+      "category": "naming",
+      "items": [
+        "Monk's armor"
+      ],
+      "summary": "Melee Pre-Plantera and Pre-Golem list \"Monk's armor\" (with possessive 's), which has no exact wiki page or sprite file; Terraria's canonical page is \"Monk armor\"."
+    },
+    {
+      "id": "eternal-armor-casing-and-sprite",
+      "severity": "medium",
+      "category": "naming_and_sprite",
+      "items": [
+        "Eternal armor",
+        "Eternal Armor"
+      ],
+      "summary": "Endgame armor appears as \"Eternal armor\" (melee, magic, summoner) and \"Eternal Armor\" (ranged). Fargo's wiki page has no static File:Eternal armor.png sprite (uses animated Eternalarmorfull.gif)."
+    },
+    {
+      "id": "obsidian-armor-casing",
+      "severity": "low",
+      "category": "naming",
+      "items": [
+        "Obsidian Armor"
+      ],
+      "summary": "Summoner Pre-Evil Boss uses \"Obsidian Armor\" (capital A), while Terraria wiki's canonical page title is \"Obsidian armor\"."
+    },
+    {
+      "id": "gilded-sceptre-spelling",
+      "severity": "medium",
+      "category": "spelling",
+      "items": [
+        "Gilded Sceptre"
+      ],
+      "summary": "Magic Pre-Evil Boss uses British spelling \"Gilded Sceptre\"; Fargo's wiki uses American spelling \"Gilded Scepter\"."
+    },
+    {
+      "id": "miss-drakovis-fishing-pole-note",
+      "severity": "medium",
+      "category": "note_accuracy",
+      "items": [
+        "Miss Drakovi's Fishing Pole"
+      ],
+      "stageIds": [
+        "pre-champion-of-cosmos",
+        "pre-abominationn"
+      ],
+      "summary": "Melee lists \"Miss Drakovi's Fishing Pole\" with note \"Crafted at Luminite Omniforge\"; its Fargo's wiki page is a stub Patreon item whose recipe template should be verified in-game against 2.0."
+    },
+    {
+      "id": "katana-crafting-note",
+      "severity": "high",
+      "category": "note_accuracy",
+      "items": [
+        "Katana"
+      ],
+      "stageIds": [
+        "pre-evil-boss"
+      ],
+      "summary": "Melee Pre-Evil Boss notes Katana as \"Crafted at Tinkerer's Workshop (Traveling Merchant)\". Katana is normally purchased from the Traveling Merchant (not crafted)."
+    },
+    {
+      "id": "accessory-subgroup-coverage",
+      "severity": "medium",
+      "category": "schema_completeness",
+      "summary": "Melee and Ranged label accessory sub-groups (72/73 each; only Endgame Soul of Eternity has no prefix), whereas Magic and Summoner have 0/73 sub-group prefixes. Ranged also omits descriptive text after the sub-group label on most accessories.",
+      "details": [
+        {
+          "class": "melee",
+          "total": 73,
+          "withSubGroup": 72,
+          "emptyNotesAfterSplit": 0
+        },
+        {
+          "class": "ranged",
+          "total": 73,
+          "withSubGroup": 72,
+          "emptyNotesAfterSplit": 64
+        },
+        {
+          "class": "magic",
+          "total": 73,
+          "withSubGroup": 0,
+          "emptyNotesAfterSplit": 0
+        },
+        {
+          "class": "summoner",
+          "total": 73,
+          "withSubGroup": 0,
+          "emptyNotesAfterSplit": 0
+        }
+      ]
+    },
+    {
+      "id": "magic-empty-weapon-notes",
+      "severity": "low",
+      "category": "schema_completeness",
+      "summary": "Magic leaves 52/52 weapon notes blank, while Melee/Ranged/Summoner include acquisition or ammo-testing notes."
+    },
+    {
+      "id": "stage-notes-boss-suffix-coverage",
+      "severity": "low",
+      "category": "schema_completeness",
+      "summary": "Only Melee raw stageNotes included explicit \"Side bosses:\" / \"Main boss:\" suffixes across all 12 combat stages (Summoner matched on Pre-Deviantt and Pre-Mechanical; Ranged and Magic omitted them). Canonical boss lists were extracted into src/content/stages.json."
+    },
+    {
+      "id": "shared-accessory-subgroup-diff",
+      "severity": "low",
+      "category": "cross_class_consistency",
+      "summary": "9 shared accessories receive different sub-group labels between Melee and Ranged (including Mutant Antibodies differing across stages within Ranged).",
+      "details": [
+        {
+          "itemId": "supreme-deathbringer-fairy",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Mixed Use"
+          ]
+        },
+        {
+          "itemId": "wizard-enchantment",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Class-specific"
+          ]
+        },
+        {
+          "itemId": "force-of-earth",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Mixed Use"
+          ]
+        },
+        {
+          "itemId": "cosmic-core",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Class-specific"
+          ]
+        },
+        {
+          "itemId": "force-of-cosmos",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Mixed Use"
+          ]
+        },
+        {
+          "itemId": "soul-of-the-universe",
+          "assignments": [
+            "melee:Class-specific",
+            "ranged:Mixed Use"
+          ]
+        },
+        {
+          "itemId": "anabasis-cell",
+          "assignments": [
+            "melee:Combat",
+            "ranged:Mixed Use"
+          ]
+        },
+        {
+          "itemId": "soul-of-the-master",
+          "assignments": [
+            "melee:Mixed Use",
+            "ranged:Class-specific"
+          ]
+        },
+        {
+          "itemId": "mutant-antibodies",
+          "assignments": [
+            "ranged:Combat",
+            "ranged:Mixed Use"
+          ]
+        }
+      ]
+    }
+  ]
+}

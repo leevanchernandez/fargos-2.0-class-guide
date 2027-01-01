@@ -1,0 +1,1273 @@
+{
+  "id": "summoner",
+  "class": "summoner",
+  "label": "Summoner",
+  "stages": [
+    {
+      "stageId": "pre-boss",
+      "stageTitle": "Pre-Boss",
+      "stageNotes": "Collect basic resources and use InstaHouse for NPCs. Explore living tree structure to find Squirrel Coat of Arms at the bottom to summon Trojan Squirrel and free the Squirrel NPC to buy Enchanted Tree. Find Life Crystals underground. After defeating King Slime, use Suspicious Looking Eye to summon Eye of Cthulhu.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Vampire Frog Staff",
+              "itemId": "vampire-frog-staff",
+              "note": "Dropped by Blood Moon",
+              "timestamp": "01:16",
+              "confidence": "high"
+            },
+            {
+              "name": "Flinx Staff",
+              "itemId": "flinx-staff",
+              "note": "Crafted with 6 Flinx Fur, 10 Gold Bar",
+              "timestamp": "01:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Death Bloom",
+              "itemId": "death-bloom",
+              "note": "Crafted with 1 Clay Pot, 3 Deathweed, 1 Fallen Star",
+              "timestamp": "01:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Snapthorn",
+              "itemId": "snapthorn",
+              "note": "Crafted with 15 Stinger, 3 Vine, 12 Jungle Spores",
+              "timestamp": "01:48",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Platinum Helmet",
+              "itemId": "platinum-helmet",
+              "note": "11 defense, +5% summoner damage, +1 max minion (combined set)",
+              "timestamp": "01:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Flinx Fur Coat",
+              "itemId": "flinx-fur-coat",
+              "note": "11 defense, +5% summoner damage, +1 max minion (combined set)",
+              "timestamp": "01:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Platinum Greaves",
+              "itemId": "platinum-greaves",
+              "note": "11 defense, +5% summoner damage, +1 max minion (combined set)",
+              "timestamp": "01:10",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tungsten Enchantment",
+              "itemId": "tungsten-enchantment",
+              "note": "+25% whip range",
+              "timestamp": "02:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Shark Tooth Necklace",
+              "itemId": "shark-tooth-necklace",
+              "note": "Increases armor penetration by 5",
+              "timestamp": "02:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Boreal Wood Enchantment",
+              "itemId": "boreal-wood-enchantment",
+              "note": "Attacks will periodically be accompanied by 3 snowballs",
+              "timestamp": "02:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Sandstorm in a Bottle",
+              "itemId": "sandstorm-in-a-bottle",
+              "note": "Allows the holder to do an improved double jump",
+              "timestamp": "02:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Hermes Boots",
+              "itemId": "hermes-boots",
+              "note": "The wearer can run super fast",
+              "timestamp": "02:00",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-evil-boss",
+      "stageTitle": "Pre-Evil Boss",
+      "stageNotes": "Explore every part of the world, including the Underworld. Get Tim's Concoction so enemies drop potions. Fight Cursed Coffin in the desert pyramid after defeating 2 Vagrant Souls found in Cursed Urn. Summon your evil boss (Brain of Cthulhu / Eater of Worlds) by breaking 3 orbs or using a Bloody Spine.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Organ Pile",
+              "itemId": "organ-pile",
+              "note": "Dropped by Escarghost",
+              "timestamp": "02:48",
+              "confidence": "high"
+            },
+            {
+              "name": "Mind Break",
+              "itemId": "mind-break",
+              "note": "Dropped by Brain of Cthulhu",
+              "timestamp": "02:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Ballista Rod",
+              "itemId": "ballista-rod",
+              "note": "Sold by Tavernkeep",
+              "timestamp": "03:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Nekhakha",
+              "itemId": "nekhakha",
+              "note": "Obtained from Treasure Bag (Cursed Coffin)",
+              "timestamp": "03:20",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Obsidian Armor",
+              "itemId": "obsidian-armor",
+              "note": "15 defense, +31% summoner damage, +15% summoner attack speed, +1 max minion, +30% whip range, +15% speed",
+              "timestamp": "02:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tungsten Enchantment",
+              "itemId": "tungsten-enchantment",
+              "note": "+25% whip range",
+              "timestamp": "03:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Shark Tooth Necklace",
+              "itemId": "shark-tooth-necklace",
+              "note": "Increases armor penetration by 5",
+              "timestamp": "03:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "03:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "itemId": "shield-of-cthulhu",
+              "note": "Allows the player to dash into the enemy, double tap a direction",
+              "timestamp": "03:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Lightning Boots",
+              "itemId": "lightning-boots",
+              "note": "Allows flight, super fast running, 8% increased movement speed",
+              "timestamp": "03:32",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-deviantt",
+      "stageTitle": "Pre-Deviantt",
+      "stageNotes": "Craft a pickaxe strong enough to mine Hellstone. Defeat Skeletron for Dungeon access and Shadow Key for Underworld chests. Make the Bewitching Wand to resummon minions automatically. Summon Deviantt using Deviantt's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Hornet Staff",
+              "itemId": "hornet-staff",
+              "note": "Crafted with 14 Bee Wax",
+              "timestamp": "04:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Imp Staff",
+              "itemId": "imp-staff",
+              "note": "Crafted with 17 Hellstone Bar",
+              "timestamp": "04:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Houndius Shootius",
+              "itemId": "houndius-shootius",
+              "note": "Obtained from Treasure Bag (Deerclops)",
+              "timestamp": "04:35",
+              "confidence": "high"
+            },
+            {
+              "name": "Spinal Tap",
+              "itemId": "spinal-tap",
+              "note": "Crafted with 90 Bone, 55 Cobweb",
+              "timestamp": "04:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Bee armor",
+              "itemId": "bee-armor",
+              "note": "13 defense, +23% summoner damage, +2 max minions",
+              "timestamp": "04:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Pygmy Necklace",
+              "itemId": "pygmy-necklace",
+              "note": "Increases your max number of minions by 1",
+              "timestamp": "04:57",
+              "confidence": "high"
+            },
+            {
+              "name": "Squire's Shield",
+              "itemId": "squires-shield",
+              "note": "Increase your max number of sentries by 1, increases summon damage by 10%",
+              "timestamp": "04:57",
+              "confidence": "high"
+            },
+            {
+              "name": "Rotting Heart",
+              "itemId": "rotting-heart",
+              "note": "Increased move speed and turnaround traction, tiny eaters emerge from nearby terrain while attacking",
+              "timestamp": "04:57",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "itemId": "shield-of-cthulhu",
+              "note": "Allows the player to dash into the enemy, double tap a direction",
+              "timestamp": "04:57",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "04:57",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-wall-of-flesh",
+      "stageTitle": "Pre-Wall of Flesh",
+      "stageNotes": "Defeating Deviantt unlocks Deviating Energy for mixed use accessories and equipment. Prepare Underworld arena and throw a Guide Voodoo Doll in lava to summon Wall of Flesh.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Children of Nature's Eulogy",
+              "itemId": "children-of-natures-eulogy",
+              "note": "Crafted with 10 Any Iron Bar, 10 Deviating Energy, 3 Leather, 5 Any Fairy",
+              "timestamp": "05:30",
+              "confidence": "high"
+            },
+            {
+              "name": "Hornet Staff",
+              "itemId": "hornet-staff",
+              "note": "Crafted with 14 Bee Wax",
+              "timestamp": "05:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Houndius Shootius",
+              "itemId": "houndius-shootius",
+              "note": "Obtained from Treasure Bag (Deerclops)",
+              "timestamp": "05:52",
+              "confidence": "high"
+            },
+            {
+              "name": "Spinal Tap",
+              "itemId": "spinal-tap",
+              "note": "Crafted with 90 Bone, 55 Cobweb",
+              "timestamp": "06:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Bee armor",
+              "itemId": "bee-armor",
+              "note": "13 defense, +23% summoner damage, +2 max minions",
+              "timestamp": "05:25",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Pygmy Necklace",
+              "itemId": "pygmy-necklace",
+              "note": "Increases your max number of minions by 1",
+              "timestamp": "06:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Squire's Shield",
+              "itemId": "squires-shield",
+              "note": "Increase your max number of sentries by 1, increases summon damage by 10%",
+              "timestamp": "06:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Sparkling Adoration",
+              "itemId": "sparkling-adoration",
+              "note": "Creates a graze ring around you, enemies and enemy projectiles",
+              "timestamp": "06:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Supreme Deathbringer Fairy",
+              "itemId": "supreme-deathbringer-fairy",
+              "note": "Increases dashing and falling speed, summons Skeletron arms to punch and slime enemies",
+              "timestamp": "06:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "06:14",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mechanical",
+      "stageTitle": "Pre-Mechanical",
+      "stageNotes": "Entering Hardmode unlocks new ores, Hallowed biome, and souls. Smash altars to bless world with all Hardmode ores. Craft and place Omnistation in arena for arena buffs. Summon Banished Baron in Ocean underwater with Mechanical Lure. Summon The Mechs with Mechanical Eye, Mechanical Skull, and Mechanical Worm.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Overgrown Key",
+              "itemId": "overgrown-key",
+              "note": "Dropped by Jungle Mimic",
+              "timestamp": "07:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Pirate Staff",
+              "itemId": "pirate-staff",
+              "note": "Dropped by Pirate Invasion / Flying Dutchman",
+              "timestamp": "07:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Queen Spider Staff",
+              "itemId": "queen-spider-staff",
+              "note": "Crafted with 24 Spider Fang",
+              "timestamp": "07:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Firecracker",
+              "itemId": "firecracker",
+              "note": "Obtained from Treasure Bag (Wall of Flesh)",
+              "timestamp": "07:33",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spider armor",
+              "itemId": "spider-armor",
+              "note": "20 defense, +28% summoner damage, +3 max minions",
+              "timestamp": "06:55",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Pygmy Necklace",
+              "itemId": "pygmy-necklace",
+              "note": "Increases your max number of minions by 1",
+              "timestamp": "07:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Summoner Emblem",
+              "itemId": "summoner-emblem",
+              "note": "15% increased summon damage",
+              "timestamp": "07:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "07:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Spider Enchantment",
+              "itemId": "spider-enchantment",
+              "note": "+8% crit chance, your summon damage can critically strike",
+              "timestamp": "07:49",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
+              "timestamp": "07:49",
+              "confidence": "high"
+            },
+            {
+              "name": "Fairy Wings",
+              "itemId": "fairy-wings",
+              "note": "2.2 s flight time, 35 mph max speed",
+              "timestamp": "07:49",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-plantera",
+      "stageTitle": "Pre-Plantera",
+      "stageNotes": "Mech Souls unlock new equipment and Chlorophyte Ore is minable with Pickaxe Axe. Consume Life Fruit and shimmered Aegis Fruit to improve HP to 500 and defense by 4. Summon Lifelight using Crystalline Effigy in the Hallow. Summon Plantera by breaking a bulb in Underground Jungle or using Plantera's Fruit.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Prime Staff",
+              "itemId": "prime-staff",
+              "note": "Dropped by Skeletron Prime",
+              "timestamp": "08:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Expixive Staff",
+              "itemId": "expixive-staff",
+              "note": "Obtained from Treasure Bag (Lifelight)",
+              "timestamp": "08:48",
+              "confidence": "high"
+            },
+            {
+              "name": "Ballista Cane",
+              "itemId": "ballista-cane",
+              "note": "Sold by Tavernkeep",
+              "timestamp": "09:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Voltaic Chain",
+              "itemId": "voltaic-chain",
+              "note": "Dropped by The Destroyer",
+              "timestamp": "09:10",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spider armor",
+              "itemId": "spider-armor",
+              "note": "20 defense, +28% summoner damage, +3 max minions",
+              "timestamp": "08:32",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Summoner Emblem",
+              "itemId": "summoner-emblem",
+              "note": "15% increased summon damage",
+              "timestamp": "09:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "09:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Spider Enchantment",
+              "itemId": "spider-enchantment",
+              "note": "+8% crit chance, your summon damage can critically strike, non-summon crits have a 20% chance of summoning spiderlings",
+              "timestamp": "09:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Pure Heart",
+              "itemId": "pure-heart",
+              "note": "+30% flight time, +10% move speed and max life, your cursor inflicts Sublimation on enemies",
+              "timestamp": "09:27",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
+              "timestamp": "09:27",
+              "confidence": "high"
+            },
+            {
+              "name": "Flame Wings",
+              "itemId": "flame-wings",
+              "note": "2.7 s flight time, 38 mph max speed",
+              "timestamp": "09:27",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-golem",
+      "stageTitle": "Pre-Golem",
+      "stageNotes": "Use Temple Key from Plantera to open Jungle Temple. New Dungeon enemies drop Ectoplasm and Biome Chests can be opened. Fight the two seasonal events for more loot. Summon Golem using a Lihzahrd Power Cell on a Lihzahrd Altar in the Jungle Temple.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Pygmy Staff",
+              "itemId": "pygmy-staff",
+              "note": "Obtained from Treasure Bag (Plantera)",
+              "timestamp": "10:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Desert Tiger Staff",
+              "itemId": "desert-tiger-staff",
+              "note": "Crafted with 1 Desert Key, 20 Ectoplasm",
+              "timestamp": "10:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Staff of the Frost Hydra",
+              "itemId": "staff-of-the-frost-hydra",
+              "note": "Crafted with 1 Frozen Key, 20 Ectoplasm",
+              "timestamp": "10:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Morning Star",
+              "itemId": "morning-star",
+              "note": "Dropped by Rusty Armored Bones / Blue Armored Bones",
+              "timestamp": "10:46",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spooky armor",
+              "itemId": "spooky-armor",
+              "note": "30 defense, +58% summoner damage, +4 max minions, +20% movement speed",
+              "timestamp": "10:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Summoner Emblem",
+              "itemId": "summoner-emblem",
+              "note": "15% increased summon damage",
+              "timestamp": "10:56",
+              "confidence": "high"
+            },
+            {
+              "name": "Spider Enchantment",
+              "itemId": "spider-enchantment",
+              "note": "+8% crit chance, your summon damage can critically strike, non-summon crits have a 20% chance of summoning spiderlings",
+              "timestamp": "10:56",
+              "confidence": "high"
+            },
+            {
+              "name": "Tiki Enchantment",
+              "itemId": "tiki-enchantment",
+              "note": "Summoner whips scale with your strongest class instead, +20% whip range",
+              "timestamp": "10:56",
+              "confidence": "high"
+            },
+            {
+              "name": "Lithospheric Lantern",
+              "itemId": "lithospheric-lantern",
+              "note": "Immunity to knockback and several debuffs, summons a lantern, counterattacked enemies drop feathers",
+              "timestamp": "11:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
+              "timestamp": "11:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Mothron Wings",
+              "itemId": "mothron-wings",
+              "note": "2.8 s flight time, 38 mph max speed",
+              "timestamp": "11:02",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-lunatic-cultist",
+      "stageTitle": "Pre-Lunatic Cultist",
+      "stageNotes": "Fight Duke Fishron then Empress of Light (and Betsy as a side boss) for needed gear. Summon Lunatic Cultist by killing Cultists at the Dungeon entrance or using a Zealot's Possession.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Terraprisma",
+              "itemId": "terraprisma",
+              "note": "Dropped by Empress of Light",
+              "timestamp": "11:36",
+              "confidence": "high"
+            },
+            {
+              "name": "Raven Staff",
+              "itemId": "raven-staff",
+              "note": "Dropped by Pumpking / Pumpkin Moon",
+              "timestamp": "11:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Ballista Staff",
+              "itemId": "ballista-staff",
+              "note": "Sold by Tavernkeep",
+              "timestamp": "11:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Kaleidoscope",
+              "itemId": "kaleidoscope",
+              "note": "Obtained from Treasure Bag (Empress of Light)",
+              "timestamp": "12:08",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spooky armor",
+              "itemId": "spooky-armor",
+              "note": "30 defense, +58% summoner damage, +4 max minions, +20% movement speed",
+              "timestamp": "11:30",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Papyrus Scarab",
+              "itemId": "papyrus-scarab",
+              "note": "+1 max number of minions, increases your summon damage by 15% and the knockback of your minions",
+              "timestamp": "12:19",
+              "confidence": "high"
+            },
+            {
+              "name": "Necromantic Scroll",
+              "itemId": "necromantic-scroll",
+              "note": "Increases your max number of minions by 1, increases summon damage by 10%",
+              "timestamp": "12:19",
+              "confidence": "high"
+            },
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "+25% damage, decreases life regeneration",
+              "timestamp": "12:19",
+              "confidence": "high"
+            },
+            {
+              "name": "Tiki Enchantment",
+              "itemId": "tiki-enchantment",
+              "note": "Summoner whips scale with your strongest class instead, +20% whip range",
+              "timestamp": "12:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "itemId": "shinobi-infiltrator-enchantment",
+              "note": "Allows ability to teleport dash, double tap a direction, dashing into any wall teleports you to the next opening",
+              "timestamp": "12:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
+              "timestamp": "12:24",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-moon-lord",
+      "stageTitle": "Pre-Moon Lord",
+      "stageNotes": "Defeating Lunatic Cultist starts the Lunar Invasion and drops Mutant's Pact (grants an extra accessory slot reserved for enchants, souls or forces). Moon Lord appears after defeating the 4 Lunar Pillars or using a Celestial Sigil.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Stardust Dragon Staff",
+              "itemId": "stardust-dragon-staff",
+              "note": "Crafted with 18 Stardust Fragment at Ancient Manipulator",
+              "timestamp": "13:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Terraprisma",
+              "itemId": "terraprisma",
+              "note": "Dropped by Empress of Light",
+              "timestamp": "13:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Ballista Staff",
+              "itemId": "ballista-staff",
+              "note": "Sold by Tavernkeep",
+              "timestamp": "13:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Kaleidoscope",
+              "itemId": "kaleidoscope",
+              "note": "Obtained from Treasure Bag (Empress of Light)",
+              "timestamp": "13:34",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spooky armor",
+              "itemId": "spooky-armor",
+              "note": "30 defense, +58% summoner damage, +4 max minions, +20% movement speed",
+              "timestamp": "12:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Papyrus Scarab",
+              "itemId": "papyrus-scarab",
+              "note": "+1 max number of minions, increases your summon damage by 15% and the knockback of your minions",
+              "timestamp": "13:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Necromantic Scroll",
+              "itemId": "necromantic-scroll",
+              "note": "Increases your max number of minions by 1, increases summon damage by 10%",
+              "timestamp": "13:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "+25% damage, decreases life regeneration, submerging in water refreshes flight time and gives you improved speed and increases max flight time, you count as wet while riding Cute Fishron",
+              "timestamp": "13:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Summoner Emblem",
+              "itemId": "summoner-emblem",
+              "note": "15% increased summon damage",
+              "timestamp": "13:45",
+              "confidence": "high"
+            },
+            {
+              "name": "Tiki Enchantment",
+              "itemId": "tiki-enchantment",
+              "note": "Summoner whips scale with your strongest class instead, +20% whip range, whip your minions or projectiles to empower them for 1.15x damage on their next hit",
+              "timestamp": "13:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Shinobi Infiltrator Enchantment",
+              "itemId": "shinobi-infiltrator-enchantment",
+              "note": "Allows the ability to teleport dash, double tap a direction, teleport dashing through an enemy deals damage, dashing into any wall teleports you to the next opening",
+              "timestamp": "13:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
+              "timestamp": "13:50",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-champion-of-cosmos",
+      "stageTitle": "Pre-Champion of Cosmos",
+      "stageNotes": "Use Luminite to craft Luminite Omniforge, then Crucible of the Cosmos to craft Souls and Forces. Craft Sigil of Champions and use it in different biomes to fight Champions (Nature, Earth, Life, Death, Spirit, Terra, Timber, Will) for enchantments to craft Forces. Summon Eridanus, Champion of Cosmos in Space.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Big Brain Buster",
+              "itemId": "big-brain-buster",
+              "note": "Crafted with 1 Mind Break, 1 Brainy Energizer, 10 Luminite Bar at Luminite Omniforge",
+              "timestamp": "15:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Terraprisma",
+              "itemId": "terraprisma",
+              "note": "Dropped by Empress of Light",
+              "timestamp": "15:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Rainbow Crystal Staff",
+              "itemId": "rainbow-crystal-staff",
+              "note": "Obtained from Treasure Bag (Moon Lord)",
+              "timestamp": "16:04",
+              "confidence": "high"
+            },
+            {
+              "name": "Devious Aestheticus",
+              "itemId": "devious-aestheticus",
+              "note": "Dropped by Moon Lord",
+              "timestamp": "16:16",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Stardust armor",
+              "itemId": "stardust-armor",
+              "note": "38 defense, +66% summoner damage, +5 max minions, +1 max sentry, A stardust guardian will protect you from nearby enemies",
+              "timestamp": "15:38",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Conjurist's Soul",
+              "itemId": "conjurists-soul",
+              "note": "+22% summon damage, +15% whip range, +3 max number of minions, +1 max number of sentries, increased minion knockback",
+              "timestamp": "16:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Terra",
+              "itemId": "force-of-terra",
+              "note": "Crits sometimes shock enemies with explosive chain lightning, successful parries instantly increase crit chance by 25%, you take 60% less damage over time from debuffs, +25% whip range",
+              "timestamp": "16:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Earth",
+              "itemId": "force-of-earth",
+              "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
+              "timestamp": "16:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Nature",
+              "itemId": "force-of-nature",
+              "note": "Being close to enemies releases a damaging spore cloud, you build up spores over time while far from enemies, you deal +20% damage while any enemies are affected by the spore cloud",
+              "timestamp": "16:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
+              "timestamp": "16:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
+              "timestamp": "16:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "Infinite flight, 74 mph max speed, increases gravity",
+              "timestamp": "16:32",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-abominationn",
+      "stageTitle": "Pre-Abominationn",
+      "stageNotes": "Champion of Cosmos drops Starstep Crystal used to craft an armor and a new Force. Summon Abominationn using Abominationn's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Big Brain Buster",
+              "itemId": "big-brain-buster",
+              "note": "Crafted with 1 Mind Break, 1 Brainy Energizer, 10 Luminite Bar at Luminite Omniforge",
+              "timestamp": "16:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Terraprisma",
+              "itemId": "terraprisma",
+              "note": "Dropped by Empress of Light",
+              "timestamp": "17:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Rainbow Crystal Staff",
+              "itemId": "rainbow-crystal-staff",
+              "note": "Obtained from Treasure Bag (Moon Lord)",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Devious Aestheticus",
+              "itemId": "devious-aestheticus",
+              "note": "Dropped by Moon Lord",
+              "timestamp": "17:32",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Stardust armor",
+              "itemId": "stardust-armor",
+              "note": "38 defense, +66% summoner damage, +5 max minions, +1 max sentry, A stardust guardian will protect you from nearby enemies",
+              "timestamp": "16:54",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Conjurist's Soul",
+              "itemId": "conjurists-soul",
+              "note": "+22% summon damage, +15% whip range, +3 max number of minions, +1 max number of sentries, increased minion knockback",
+              "timestamp": "17:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Cosmos",
+              "itemId": "force-of-cosmos",
+              "note": "Attacking generates up to 4 moons, stop attacking to launch them towards your cursor, increases move speed, acceleration, and provides light",
+              "timestamp": "17:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Earth",
+              "itemId": "force-of-earth",
+              "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
+              "timestamp": "17:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike, summon damage can also supercrit for 1/2 of your critical strike chance",
+              "timestamp": "17:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
+              "timestamp": "17:48",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
+              "timestamp": "17:48",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "Infinite flight, 74 mph max speed, increases gravity",
+              "timestamp": "17:48",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mutant",
+      "stageTitle": "Pre-Mutant",
+      "stageNotes": "Abominationn drops Abominable Energy used to create new Souls and unlock easier recipes. Craft Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria. Summon Mutant using Mutant's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Omniscience Staff",
+              "itemId": "omniscience-staff",
+              "note": "Crafted with 1 Optic Staff, 10 Abominable Energy, 15 Luminite Bar at Crucible of the Cosmos",
+              "timestamp": "18:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Staff of Unleashed Ocean",
+              "itemId": "staff-of-unleashed-ocean",
+              "note": "Dropped by Abominationn",
+              "timestamp": "18:52",
+              "confidence": "high"
+            },
+            {
+              "name": "Rainbow Crystal Staff",
+              "itemId": "rainbow-crystal-staff",
+              "note": "Obtained from Treasure Bag (Moon Lord)",
+              "timestamp": "19:04",
+              "confidence": "high"
+            },
+            {
+              "name": "The Destroyer",
+              "itemId": "the-destroyer",
+              "note": "Crafted with 1 Voltaic Chain, 1 Destruction Energizer, 10 Abominable Energy at Crucible of the Cosmos",
+              "timestamp": "19:14",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Stardust armor",
+              "itemId": "stardust-armor",
+              "note": "38 defense, +66% summoner damage, +5 max minions, +1 max sentry, A stardust guardian will protect you from nearby enemies",
+              "timestamp": "18:36",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of the Universe",
+              "itemId": "soul-of-the-universe",
+              "note": "+50% damage, +25% crit chance, +25% attack speed, +50% projectile velocity, +100% knockback, +3 minion slots, +1 sentry slot, all effects of its components",
+              "timestamp": "19:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Terraria",
+              "itemId": "soul-of-terraria",
+              "note": "Grants empowered and combined versions of all Force effects",
+              "timestamp": "19:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Burning Desire",
+              "itemId": "burning-desire",
+              "note": "Creates a graze ring around you, enemies and enemy projectiles, grazing also grants Styx Energy when Anabasis Cell or Styx Armor is equipped, bonus decreases over time and is fully lost on hit",
+              "timestamp": "19:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Anabasis Cell",
+              "itemId": "anabasis-cell",
+              "note": "Attack enemies to charge Styx Energy, taking damage consumes some Styx Energy, you can endure any attack and survive with 1 life, endurance recovers when you reach full life again",
+              "timestamp": "19:26",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike, summon damage can also supercrit for 1/2 of your critical strike chance",
+              "timestamp": "19:31",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Dimensions",
+              "itemId": "soul-of-dimensions",
+              "note": "Infinite flight, 74 mph max speed, +100 max life, +20% damage reduction, +25% life regeneration and reduces healing cooldown, allows Supersonic mobility",
+              "timestamp": "19:31",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of the Master",
+              "itemId": "soul-of-the-master",
+              "note": "Grants immunity to almost all debuffs, grants enhanced effects of all components",
+              "timestamp": "19:31",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "endgame",
+      "stageTitle": "Endgame",
+      "stageNotes": "With Eternal Energy from Mutant, combine Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria with 30 Eternal Energy to craft the Soul of Eternity.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Omniscience Staff",
+              "itemId": "omniscience-staff",
+              "note": "Crafted with 1 Optic Staff, 10 Abominable Energy, 15 Luminite Bar at Crucible of the Cosmos",
+              "timestamp": "20:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Staff of Unleashed Ocean",
+              "itemId": "staff-of-unleashed-ocean",
+              "note": "Dropped by Abominationn",
+              "timestamp": "20:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Rainbow Crystal Staff",
+              "itemId": "rainbow-crystal-staff",
+              "note": "Obtained from Treasure Bag (Moon Lord)",
+              "timestamp": "20:32",
+              "confidence": "high"
+            },
+            {
+              "name": "The Destroyer",
+              "itemId": "the-destroyer",
+              "note": "Crafted with 1 Voltaic Chain, 1 Destruction Energizer, 10 Abominable Energy at Crucible of the Cosmos",
+              "timestamp": "20:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Eternal armor",
+              "itemId": "eternal-armor",
+              "note": "170 defense, +170% damage, +40% summoner attack speed, +10 max minions, +10 max sentries, +200 max life, +30% damage reduction, +40% movement speed, Phantasmal Spheres shoot deathrays at nearby enemies",
+              "timestamp": "20:04",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of Eternity",
+              "itemId": "soul-of-eternity",
+              "note": "Final endgame accessory combining all Souls, Forces, and Enchantments",
+              "timestamp": "20:58",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

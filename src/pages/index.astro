@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StageSection, { type ClassStageData } from '../components/StageSection.astro';
+import type { ManifestItem } from '../components/ItemRow.astro';
+import enchantmentSnapshot from '../../sources/enchantment-availability.json';
+
+const allStages = (await getCollection('stages')).sort((a, b) => a.data.order - b.data.order);
+const allClasses = await getCollection('classes');
+const allItems = await getCollection('items');
+
+const manifestMap = new Map<string, ManifestItem>(
+  allItems.map((entry) => [entry.data.id, entry.data]),
+);
+
+const preBossStage = allStages.find((s) => s.data.id === 'pre-boss');
+if (!preBossStage) {
+  throw new Error('Missing canonical "pre-boss" stage in src/content/stages.json');
+}
+
+const preBossClasses: ClassStageData[] = allClasses.map((entry) => {
+  const stageData = entry.data.stages.find((s) => s.stageId === 'pre-boss');
+  if (!stageData) {
+    throw new Error(`Missing "pre-boss" data for class "${entry.data.id}"`);
+  }
+  return {
+    classId: entry.data.class,
+    label: entry.data.label,
+    stageNotes: stageData.stageNotes,
+    categories: stageData.categories,
+  };
+});
+
+const remainingStages = allStages.filter((s) => s.data.id !== 'pre-boss');
+---
+
+<BaseLayout
+  title="Fargo's Souls 2.0 Class Setups — Pre-Boss Prototype"
+  description="Interactive Pre-Boss class guide prototype for Fargo's Souls Mod 2.0 Eternity Mode (Melee, Ranged, Magic, and Summoner)."
+>
+  <div class="mb-6 border-b border-[var(--color-wiki-border-soft)] pb-4">
+    <h1 class="text-2xl font-bold tracking-tight text-[var(--color-wiki-text)] sm:text-3xl">
+      Fargo's Souls 2.0 Class Setups
+    </h1>
+    <p class="mt-1.5 max-w-3xl text-sm text-[var(--color-wiki-text-secondary)]">
+      Dark wiki.gg-style progression reference for Eternity Mode across{' '}
+      <span class="text-[var(--color-wiki-text)]">Melee</span>,{' '}
+      <span class="text-[var(--color-wiki-text)]">Ranged</span>,{' '}
+      <span class="text-[var(--color-wiki-text)]">Magic</span>, and{' '}
+      <span class="text-[var(--color-wiki-text)]">Summoner</span>.
+      Showing the golden <strong class="font-semibold text-[var(--color-wiki-text)]">Pre-Boss</strong> prototype for layout and mobile review.
+    </p>
+  </div>
+
+  <StageSection
+    stage={preBossStage.data}
+    classStages={preBossClasses}
+    manifestMap={manifestMap}
+  />
+
+  <aside
+    id="roadmap"
+    class="mt-10 rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-surface-alt)] p-4 sm:p-5"
+  >
+    <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+      <h2 class="text-base font-semibold text-[var(--color-wiki-text)]">
+        Upcoming in Phase 2
+      </h2>
+      <span class="text-xs text-[var(--color-wiki-text-muted)]">
+        {remainingStages.length} more stages normalized · {enchantmentSnapshot.totalCount} enchantments snapshotted
+      </span>
+    </div>
+    <p class="mt-1.5 text-xs leading-relaxed text-[var(--color-wiki-text-secondary)]">
+      Once this Pre-Boss prototype looks good on desktop and phone, Phase 2 will render the remaining 12 stages and consolidate the
+      <a
+        href={enchantmentSnapshot.sourceUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-[var(--color-wiki-link)] hover:underline"
+      >
+        Enchantment Availability
+      </a>
+      table ({enchantmentSnapshot.sections.map((s) => `${s.era}: ${s.entries.length}`).join(', ')}).
+    </p>
+    <ol class="mt-3 grid grid-cols-1 gap-1.5 text-xs text-[var(--color-wiki-text-secondary)] sm:grid-cols-2 lg:grid-cols-3">
+      {remainingStages.map((s) => (
+        <li class="flex items-center gap-2 rounded border border-[#32221a] bg-[#191513] px-2.5 py-1.5">
+          <span class="w-5 shrink-0 font-mono text-[11px] text-[var(--color-wiki-text-muted)]">
+            {String(s.data.order + 1).padStart(2, '0')}
+          </span>
+          <span class="truncate text-[var(--color-wiki-text)]">{s.data.title}</span>
+        </li>
+      ))}
+    </ol>
+  </aside>
+</BaseLayout>

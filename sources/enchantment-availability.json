@@ -1,0 +1,488 @@
+{
+  "sourceUrl": "https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availability",
+  "fetchedAt": "2027-01-01T06:41:30.083Z",
+  "revid": 29629,
+  "versionNote": "As of Fargo's Souls Mod version 1.6.4.1, there are 67 different Enchantments at nearly every stage of the game. This page will detail the earliest point where each Enchantment can be obtained (relative to the minimum boss needed to be defeated), for easy reference.",
+  "totalCount": 67,
+  "sections": [
+    {
+      "era": "Pre-Hardmode",
+      "entries": [
+        {
+          "name": "Ancient Cobalt Enchantment",
+          "slug": "ancient-cobalt-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Cobalt_Enchantment"
+        },
+        {
+          "name": "Ancient Shadow Enchantment",
+          "slug": "ancient-shadow-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Shadow_Enchantment"
+        },
+        {
+          "name": "Ash Wood Enchantment",
+          "slug": "ash-wood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ash_Wood_Enchantment"
+        },
+        {
+          "name": "Boreal Wood Enchantment",
+          "slug": "boreal-wood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Boreal_Wood_Enchantment"
+        },
+        {
+          "name": "Cactus Enchantment",
+          "slug": "cactus-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cactus_Enchantment"
+        },
+        {
+          "name": "Copper Enchantment",
+          "slug": "copper-enchantment",
+          "availability": "Always available",
+          "notes": "Must be Hardmode in Get fixed boi and Don't dig up worlds",
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Copper_Enchantment"
+        },
+        {
+          "name": "Ebonwood Enchantment",
+          "slug": "ebonwood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ebonwood_Enchantment"
+        },
+        {
+          "name": "Fossil Enchantment",
+          "slug": "fossil-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Fossil_Enchantment"
+        },
+        {
+          "name": "Gladiator Enchantment",
+          "slug": "gladiator-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gladiator_Enchantment"
+        },
+        {
+          "name": "Gold Enchantment",
+          "slug": "gold-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Gold_Enchantment"
+        },
+        {
+          "name": "Iron Enchantment",
+          "slug": "iron-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Iron_Enchantment"
+        },
+        {
+          "name": "Jungle Enchantment",
+          "slug": "jungle-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Jungle_Enchantment"
+        },
+        {
+          "name": "Lead Enchantment",
+          "slug": "lead-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Lead_Enchantment"
+        },
+        {
+          "name": "Palm Wood Enchantment",
+          "slug": "palm-wood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Palm_Wood_Enchantment"
+        },
+        {
+          "name": "Platinum Enchantment",
+          "slug": "platinum-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Platinum_Enchantment"
+        },
+        {
+          "name": "Pumpkin Enchantment",
+          "slug": "pumpkin-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Pumpkin_Enchantment"
+        },
+        {
+          "name": "Rain Enchantment",
+          "slug": "rain-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Rain_Enchantment"
+        },
+        {
+          "name": "Rich Mahogany Enchantment",
+          "slug": "rich-mahogany-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Rich_Mahogany_Enchantment"
+        },
+        {
+          "name": "Shadewood Enchantment",
+          "slug": "shadewood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shadewood_Enchantment"
+        },
+        {
+          "name": "Snow Enchantment",
+          "slug": "snow-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Snow_Enchantment"
+        },
+        {
+          "name": "Tin Enchantment",
+          "slug": "tin-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tin_Enchantment"
+        },
+        {
+          "name": "Wood Enchantment",
+          "slug": "wood-enchantment",
+          "availability": "Always available",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Wood_Enchantment"
+        },
+        {
+          "name": "Angler Enchantment",
+          "slug": "angler-enchantment",
+          "availability": "Goblin Army",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Angler_Enchantment"
+        },
+        {
+          "name": "Miner Enchantment",
+          "slug": "miner-enchantment",
+          "availability": "Goblin Army",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Miner_Enchantment"
+        },
+        {
+          "name": "Silver Enchantment",
+          "slug": "silver-enchantment",
+          "availability": "Goblin Army",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Silver_Enchantment"
+        },
+        {
+          "name": "Tungsten Enchantment",
+          "slug": "tungsten-enchantment",
+          "availability": "Goblin Army",
+          "notes": "Must be post-Plantera in Get fixed boi and Don't dig up worlds",
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tungsten_Enchantment"
+        },
+        {
+          "name": "Ninja Enchantment",
+          "slug": "ninja-enchantment",
+          "availability": "King Slime",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ninja_Enchantment"
+        },
+        {
+          "name": "Crimson Enchantment",
+          "slug": "crimson-enchantment",
+          "availability": "Eater of Worlds or Brain of Cthulhu",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Crimson_Enchantment"
+        },
+        {
+          "name": "Meteor Enchantment",
+          "slug": "meteor-enchantment",
+          "availability": "Eater of Worlds or Brain of Cthulhu",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Meteor_Enchantment"
+        },
+        {
+          "name": "Molten Enchantment",
+          "slug": "molten-enchantment",
+          "availability": "Eater of Worlds or Brain of Cthulhu",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Molten_Enchantment"
+        },
+        {
+          "name": "Obsidian Enchantment",
+          "slug": "obsidian-enchantment",
+          "availability": "Eater of Worlds or Brain of Cthulhu",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Obsidian_Enchantment"
+        },
+        {
+          "name": "Shadow Enchantment",
+          "slug": "shadow-enchantment",
+          "availability": "Eater of Worlds or Brain of Cthulhu",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shadow_Enchantment"
+        },
+        {
+          "name": "Bee Enchantment",
+          "slug": "bee-enchantment",
+          "availability": "Queen Bee",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Bee_Enchantment"
+        },
+        {
+          "name": "Necro Enchantment",
+          "slug": "necro-enchantment",
+          "availability": "Skeletron",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Necro_Enchantment"
+        }
+      ]
+    },
+    {
+      "era": "Hardmode",
+      "entries": [
+        {
+          "name": "Adamantite Enchantment",
+          "slug": "adamantite-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Adamantite_Enchantment"
+        },
+        {
+          "name": "Cobalt Enchantment",
+          "slug": "cobalt-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Cobalt_Enchantment"
+        },
+        {
+          "name": "Frost Enchantment",
+          "slug": "frost-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Frost_Enchantment"
+        },
+        {
+          "name": "Forbidden Enchantment",
+          "slug": "forbidden-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Forbidden_Enchantment"
+        },
+        {
+          "name": "Mythril Enchantment",
+          "slug": "mythril-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Mythril_Enchantment"
+        },
+        {
+          "name": "Orichalcum Enchantment",
+          "slug": "orichalcum-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": "Must have downed at least one Mechanical Boss in Get fixed boi and Don't dig up worlds",
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Orichalcum_Enchantment"
+        },
+        {
+          "name": "Palladium Enchantment",
+          "slug": "palladium-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Palladium_Enchantment"
+        },
+        {
+          "name": "Pearlwood Enchantment",
+          "slug": "pearlwood-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Pearlwood_Enchantment"
+        },
+        {
+          "name": "Spider Enchantment",
+          "slug": "spider-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spider_Enchantment"
+        },
+        {
+          "name": "Titanium Enchantment",
+          "slug": "titanium-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Titanium_Enchantment"
+        },
+        {
+          "name": "Wizard Enchantment",
+          "slug": "wizard-enchantment",
+          "availability": "Wall of Flesh",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Wizard_Enchantment"
+        },
+        {
+          "name": "Crystal Assassin Enchantment",
+          "slug": "crystal-assassin-enchantment",
+          "availability": "Queen Slime",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Crystal_Assassin_Enchantment"
+        },
+        {
+          "name": "Apprentice Enchantment",
+          "slug": "apprentice-enchantment",
+          "availability": "Any Mechanical Boss",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Apprentice_Enchantment"
+        },
+        {
+          "name": "Huntress Enchantment",
+          "slug": "huntress-enchantment",
+          "availability": "Any Mechanical Boss",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Huntress_Enchantment"
+        },
+        {
+          "name": "Monk Enchantment",
+          "slug": "monk-enchantment",
+          "availability": "Any Mechanical Boss",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Monk_Enchantment"
+        },
+        {
+          "name": "Squire Enchantment",
+          "slug": "squire-enchantment",
+          "availability": "Any Mechanical Boss",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Squire_Enchantment"
+        },
+        {
+          "name": "Ancient Hallowed Enchantment",
+          "slug": "ancient-hallowed-enchantment",
+          "availability": "The Twins",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Ancient_Hallowed_Enchantment"
+        },
+        {
+          "name": "Hallowed Enchantment",
+          "slug": "hallowed-enchantment",
+          "availability": "The Twins",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Hallowed_Enchantment"
+        },
+        {
+          "name": "Chlorophyte Enchantment",
+          "slug": "chlorophyte-enchantment",
+          "availability": "All Mechanical Bosses",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Chlorophyte_Enchantment"
+        },
+        {
+          "name": "Turtle Enchantment",
+          "slug": "turtle-enchantment",
+          "availability": "All Mechanical Bosses",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Turtle_Enchantment"
+        },
+        {
+          "name": "Shroomite Enchantment",
+          "slug": "shroomite-enchantment",
+          "availability": "Plantera",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shroomite_Enchantment"
+        },
+        {
+          "name": "Spectre Enchantment",
+          "slug": "spectre-enchantment",
+          "availability": "Plantera",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spectre_Enchantment"
+        },
+        {
+          "name": "Spooky Enchantment",
+          "slug": "spooky-enchantment",
+          "availability": "Plantera",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Spooky_Enchantment"
+        },
+        {
+          "name": "Tiki Enchantment",
+          "slug": "tiki-enchantment",
+          "availability": "Plantera",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Tiki_Enchantment"
+        },
+        {
+          "name": "Beetle Enchantment",
+          "slug": "beetle-enchantment",
+          "availability": "Golem",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Beetle_Enchantment"
+        },
+        {
+          "name": "Dark Artist Enchantment",
+          "slug": "dark-artist-enchantment",
+          "availability": "Golem",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Dark_Artist_Enchantment"
+        },
+        {
+          "name": "Shinobi Infiltrator Enchantment",
+          "slug": "shinobi-infiltrator-enchantment",
+          "availability": "Golem",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Shinobi_Infiltrator_Enchantment"
+        },
+        {
+          "name": "Valhalla Knight Enchantment",
+          "slug": "valhalla-knight-enchantment",
+          "availability": "Golem",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Valhalla_Knight_Enchantment"
+        },
+        {
+          "name": "Red Riding Enchantment",
+          "slug": "red-riding-enchantment",
+          "availability": "Betsy",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Red_Riding_Enchantment"
+        },
+        {
+          "name": "Nebula Enchantment",
+          "slug": "nebula-enchantment",
+          "availability": "Moon Lord",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Nebula_Enchantment"
+        },
+        {
+          "name": "Solar Enchantment",
+          "slug": "solar-enchantment",
+          "availability": "Moon Lord",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Solar_Enchantment"
+        },
+        {
+          "name": "Stardust Enchantment",
+          "slug": "stardust-enchantment",
+          "availability": "Moon Lord",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Stardust_Enchantment"
+        },
+        {
+          "name": "Vortex Enchantment",
+          "slug": "vortex-enchantment",
+          "availability": "Moon Lord",
+          "notes": null,
+          "wikiUrl": "https://fargosmods.wiki.gg/wiki/Vortex_Enchantment"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+---
+import { spriteUrl } from '../utils/paths';
+
+export interface ManifestItem {
+  id: string;
+  name: string;
+  aliases: string[];
+  sprite: string | null;
+  wikiUrl: string | null;
+  wiki: 'fargos' | 'terraria' | null;
+  canonicalTitle: string | null;
+  width: number | null;
+  height: number | null;
+  status: 'verified' | 'sprite_only' | 'page_only' | 'flagged';
+}
+
+interface Props {
+  name: string;
+  note?: string;
+  manifest?: ManifestItem;
+  loading?: 'eager' | 'lazy';
+}
+
+const { name, note = '', manifest, loading = 'eager' } = Astro.props;
+const wikiUrl = manifest?.wikiUrl ?? null;
+const spritePath = manifest?.sprite ?? null;
+const spriteWidth = manifest?.width ?? 32;
+const spriteHeight = manifest?.height ?? 32;
+---
+
+<li class="flex items-start gap-2.5 rounded px-1 py-1 transition-colors hover:bg-white/[0.03]">
+  <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded border border-[#3a281e]/70 bg-[#14100f]">
+    {spritePath ? (
+      <img
+        src={spriteUrl(spritePath)}
+        alt={name}
+        width={spriteWidth}
+        height={spriteHeight}
+        loading={loading}
+        decoding="async"
+        class="pixelated max-h-[32px] max-w-[32px] object-contain"
+      />
+    ) : (
+      <span
+        class="text-[11px] font-semibold uppercase text-[var(--color-wiki-text-muted)]"
+        aria-hidden="true"
+        title="Sprite pending wiki verification"
+      >
+        ?
+      </span>
+    )}
+  </div>
+  <div class="min-w-0 flex-1">
+    <div class="flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5 leading-snug">
+      {wikiUrl ? (
+        <a
+          href={wikiUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="break-words text-[13.5px] font-medium text-[var(--color-wiki-link)] no-underline hover:text-[var(--color-wiki-link-hover)] hover:underline"
+        >
+          {name}
+        </a>
+      ) : (
+        <span
+          class="break-words text-[13.5px] font-medium text-[var(--color-wiki-text)]"
+          title="Wiki page pending verification (see sources/flagged.json)"
+        >
+          {name}
+        </span>
+      )}
+      {!wikiUrl && (
+        <span
+          class="text-[10px] font-medium uppercase tracking-wide text-[var(--color-wiki-text-muted)]"
+          title="No verified wiki page yet"
+        >
+          (2.0?)
+        </span>
+      )}
+    </div>
+    {note && (
+      <p class="mt-0.5 break-words text-[11.5px] leading-[1.35] text-[var(--color-wiki-text-secondary)]">
+        {note}
+      </p>
+    )}
+  </div>
+</li>

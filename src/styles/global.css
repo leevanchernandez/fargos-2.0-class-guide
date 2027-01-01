@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wiki-bg: #141110;
+  --color-wiki-topbar: #1a1514;
+  --color-wiki-surface: #1c1816;
+  --color-wiki-surface-alt: #181412;
+  --color-wiki-header: #241e1b;
+  --color-wiki-border: #6e442e;
+  --color-wiki-border-soft: #472e21;
+  --color-wiki-text: #ebe6e1;
+  --color-wiki-text-secondary: #b5aba3;
+  --color-wiki-text-muted: #8f847c;
+  --color-wiki-link: #77aef7;
+  --color-wiki-link-hover: #a1c9ff;
+  --color-boss-main: #e0a458;
+  --color-boss-side: #b6896d;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-wiki-bg);
+    color: var(--color-wiki-text);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 12% 0%, rgba(110, 68, 46, 0.14), transparent 36%),
+      radial-gradient(circle at 88% 4%, rgba(124, 52, 34, 0.1), transparent 32%),
+      var(--color-wiki-bg);
+    overflow-x: clip;
+  }
+
+  a {
+    text-underline-offset: 2px;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.wiki-stage-frame {
+  border: 1px solid var(--color-wiki-border);
+  background-color: var(--color-wiki-surface);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 226, 204, 0.04);
+}

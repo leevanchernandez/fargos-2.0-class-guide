@@ -1,0 +1,1259 @@
+{
+  "id": "magic",
+  "class": "magic",
+  "label": "Magic",
+  "stages": [
+    {
+      "stageId": "pre-boss",
+      "stageTitle": "Pre-Boss",
+      "stageNotes": "Collect basic resources and use InstaHouse for NPCs. Find Squirrel Coat of Arms at the bottom of the living tree structure to summon Trojan Squirrel and free the Squirrel NPC to buy Enchanted Tree. Find Life Crystals, Mana Crystals, and shimmered Arcane Crystal. After defeating King Slime, use Suspicious Looking Eye to summon Eye of Cthulhu.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Diamond Staff",
+              "itemId": "diamond-staff",
+              "note": "",
+              "timestamp": "01:28",
+              "confidence": "high"
+            },
+            {
+              "name": "Razorleaf",
+              "itemId": "razorleaf",
+              "note": "",
+              "timestamp": "01:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Boreal Staff",
+              "itemId": "boreal-staff",
+              "note": "",
+              "timestamp": "01:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Rocksong",
+              "itemId": "rocksong",
+              "note": "",
+              "timestamp": "02:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Jungle armor",
+              "itemId": "jungle-armor",
+              "note": "17 defense, +6% mage damage, +12% mage critical strike chance, +80 max mana, -16% mana cost",
+              "timestamp": "01:25",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Band of Starpower",
+              "itemId": "band-of-starpower",
+              "note": "Increases maximum mana by 20",
+              "timestamp": "02:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
+              "timestamp": "02:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Copper Enchantment",
+              "itemId": "copper-enchantment",
+              "note": "Crits can shock enemies with chain lightning, wet enemies can be shocked without a crit",
+              "timestamp": "02:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Hermes Boots",
+              "itemId": "hermes-boots",
+              "note": "The wearer can run super fast",
+              "timestamp": "02:13",
+              "confidence": "high"
+            },
+            {
+              "name": "Sandstorm in a Bottle",
+              "itemId": "sandstorm-in-a-bottle",
+              "note": "Allows the holder to do an improved double jump",
+              "timestamp": "02:13",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-evil-boss",
+      "stageTitle": "Pre-Evil Boss",
+      "stageNotes": "Explore every part of the world including the Underworld. Get Tim's Concoction to make enemies drop potions. Fight Cursed Coffin in the desert pyramid after defeating 2 Vagrant Souls found in Cursed Urn. Summon evil boss by breaking 3 orbs or using Bloody Spine.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Gilded Sceptre",
+              "itemId": "gilded-sceptre",
+              "note": "",
+              "timestamp": "03:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Space Gun",
+              "itemId": "space-gun",
+              "note": "",
+              "timestamp": "03:12",
+              "confidence": "high"
+            },
+            {
+              "name": "Demon Scythe",
+              "itemId": "demon-scythe",
+              "note": "",
+              "timestamp": "03:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Ommatophore Staff",
+              "itemId": "ommatophore-staff",
+              "note": "",
+              "timestamp": "03:34",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Meteor armor",
+              "itemId": "meteor-armor",
+              "note": "16 defense, +27% mage damage, Space Gun costs 0 mana",
+              "timestamp": "02:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "+5% crit chance, once every 2 seconds, crits increase this bonus by 5%, up to 25%",
+              "timestamp": "03:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Copper Enchantment",
+              "itemId": "copper-enchantment",
+              "note": "Crits can shock enemies with chain lightning, wet enemies can be shocked without a crit",
+              "timestamp": "03:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Meteor Enchantment",
+              "itemId": "meteor-enchantment",
+              "note": "Hitting an enemy occasionally drops a gigantic meteor on them",
+              "timestamp": "03:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "itemId": "shield-of-cthulhu",
+              "note": "Allows the player to dash into the enemy, double tap a direction",
+              "timestamp": "03:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "03:46",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-deviantt",
+      "stageTitle": "Pre-Deviantt",
+      "stageNotes": "Craft a pickaxe strong enough to mine Hellstone. Defeat Skeletron for Dungeon access and Shadow Key to open Underworld chests. Deviantt can be summoned using Deviantt's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Bursting Bulb",
+              "itemId": "bursting-bulb",
+              "note": "",
+              "timestamp": "04:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Aqua Scepter",
+              "itemId": "aqua-scepter",
+              "note": "",
+              "timestamp": "04:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Bee Gun",
+              "itemId": "bee-gun",
+              "note": "",
+              "timestamp": "04:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Weather Pain",
+              "itemId": "weather-pain",
+              "note": "",
+              "timestamp": "04:54",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Meteor armor",
+              "itemId": "meteor-armor",
+              "note": "16 defense, +27% mage damage, Space Gun costs 0 mana",
+              "timestamp": "04:17",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "+5% crit chance, once every 2 seconds, crits increase this bonus by 5%, up to 25%",
+              "timestamp": "05:07",
+              "confidence": "high"
+            },
+            {
+              "name": "Shadow Enchantment",
+              "itemId": "shadow-enchantment",
+              "note": "Two Shadow Orbs will orbit around you",
+              "timestamp": "05:07",
+              "confidence": "high"
+            },
+            {
+              "name": "Rotting Heart",
+              "itemId": "rotting-heart",
+              "note": "Increased move speed and turnaround traction, tiny eaters emerge from nearby terrain while attacking",
+              "timestamp": "05:07",
+              "confidence": "high"
+            },
+            {
+              "name": "Shield of Cthulhu",
+              "itemId": "shield-of-cthulhu",
+              "note": "Allows the player to dash into the enemy, double tap a direction",
+              "timestamp": "05:07",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "05:07",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-wall-of-flesh",
+      "stageTitle": "Pre-Wall of Flesh",
+      "stageNotes": "Defeating Deviantt unlocks Deviating Energy for mixed use accessories and equipment. Prepare Underworld arena and throw a Guide Voodoo Doll in lava to summon Wall of Flesh.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Bursting Bulb",
+              "itemId": "bursting-bulb",
+              "note": "",
+              "timestamp": "05:38",
+              "confidence": "high"
+            },
+            {
+              "name": "Aqua Scepter",
+              "itemId": "aqua-scepter",
+              "note": "",
+              "timestamp": "05:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Bee Gun",
+              "itemId": "bee-gun",
+              "note": "",
+              "timestamp": "06:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Weather Pain",
+              "itemId": "weather-pain",
+              "note": "",
+              "timestamp": "06:12",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Meteor armor",
+              "itemId": "meteor-armor",
+              "note": "16 defense, +27% mage damage, Space Gun costs 0 mana",
+              "timestamp": "05:35",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "+5% crit chance, once every 2 seconds, crits increase this bonus by 5%, up to 25%",
+              "timestamp": "06:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Obsidian Enchantment",
+              "itemId": "obsidian-enchantment",
+              "note": "Lava and fire debuffs deal no damage, your attacks deal explosions after touching lava",
+              "timestamp": "06:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Sparkling Adoration",
+              "itemId": "sparkling-adoration",
+              "note": "Creates a graze ring around you, enemies and enemy projectiles",
+              "timestamp": "06:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Rotting Heart",
+              "itemId": "rotting-heart",
+              "note": "Increased move speed and turnaround traction, tiny eaters emerge from nearby terrain while attacking",
+              "timestamp": "06:24",
+              "confidence": "high"
+            },
+            {
+              "name": "Bundle of Horseshoe Balloons",
+              "itemId": "bundle-of-horseshoe-balloons",
+              "note": "Allows the holder to quadruple jump, increases jump height and negates fall damage",
+              "timestamp": "06:24",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mechanical",
+      "stageTitle": "Pre-Mechanical",
+      "stageNotes": "Smash altars to bless world with Hardmode ores. Craft and place Omnistation in arena for buffs. Banished Baron can be summoned in the Ocean using Mechanical Lure underwater. Summon mechs using Mechanical Eye, Mechanical Skull, and Mechanical Worm.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Resonance Scepter",
+              "itemId": "resonance-scepter",
+              "note": "",
+              "timestamp": "07:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Golden Shower",
+              "itemId": "golden-shower",
+              "note": "",
+              "timestamp": "07:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Flesh Hand",
+              "itemId": "flesh-hand",
+              "note": "",
+              "timestamp": "07:30",
+              "confidence": "high"
+            },
+            {
+              "name": "Runeflame Staff",
+              "itemId": "runeflame-staff",
+              "note": "",
+              "timestamp": "07:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Adamantite armor",
+              "itemId": "adamantite-armor",
+              "note": "32 defense, +20% mage damage, +19% mage critical strike chance, +80 max mana, -19% mana cost, +5% movement speed",
+              "timestamp": "07:05",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Sorcerer Emblem",
+              "itemId": "sorcerer-emblem",
+              "note": "15% increased magic damage",
+              "timestamp": "07:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "itemId": "mythril-enchantment",
+              "note": "Increases attack speed after not attacking for a while, bonus ends after attacking and rebuilds over 5 seconds",
+              "timestamp": "07:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "+5% critical strike chance, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
+              "timestamp": "07:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Pearlwood Enchantment",
+              "itemId": "pearlwood-enchantment",
+              "note": "While empowered, your crits reroll favorably, your attacks occasionally spawn mana pickups on hit",
+              "timestamp": "07:59",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
+              "timestamp": "07:59",
+              "confidence": "high"
+            },
+            {
+              "name": "Fairy Wings",
+              "itemId": "fairy-wings",
+              "note": "2.2 s flight time, 35 mph max speed",
+              "timestamp": "07:59",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-plantera",
+      "stageTitle": "Pre-Plantera",
+      "stageNotes": "Mine Chlorophyte Ore with Pickaxe Axe. Consume Life Fruit and shimmered Aegis Fruit for 500 HP and +4 defense. Lifelight can be summoned using Crystalline Effigy in the Hallow. Summon Plantera by breaking a bulb in Underground Jungle or using Plantera's Fruit.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Unholy Trident",
+              "itemId": "unholy-trident",
+              "note": "",
+              "timestamp": "08:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystalline Congregation",
+              "itemId": "crystalline-congregation",
+              "note": "",
+              "timestamp": "08:58",
+              "confidence": "high"
+            },
+            {
+              "name": "Venom Staff",
+              "itemId": "venom-staff",
+              "note": "",
+              "timestamp": "09:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Tome of Infinite Wisdom",
+              "itemId": "tome-of-infinite-wisdom",
+              "note": "",
+              "timestamp": "09:20",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Adamantite armor",
+              "itemId": "adamantite-armor",
+              "note": "32 defense, +20% mage damage, +19% mage critical strike chance, +80 max mana, -19% mana cost, +5% movement speed",
+              "timestamp": "08:43",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Celestial Emblem",
+              "itemId": "celestial-emblem",
+              "note": "Increases pickup range for mana stars, 15% increased magic damage",
+              "timestamp": "09:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "09:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "itemId": "mythril-enchantment",
+              "note": "Increases attack speed after not attacking for a while, bonus ends after attacking and rebuilds over 5 seconds",
+              "timestamp": "09:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Pearlwood Enchantment",
+              "itemId": "pearlwood-enchantment",
+              "note": "While empowered, your crits reroll favorably, your attacks occasionally spawn mana pickups on hit",
+              "timestamp": "09:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Crystal Assassin Enchantment",
+              "itemId": "crystal-assassin-enchantment",
+              "note": "Allows ability to dash, dash cancels vertical movement and can be angled diagonally",
+              "timestamp": "09:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Flame Wings",
+              "itemId": "flame-wings",
+              "note": "2.7 s flight time, 38 mph max speed",
+              "timestamp": "09:37",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-golem",
+      "stageTitle": "Pre-Golem",
+      "stageNotes": "Use Temple Key from Plantera to open Jungle Temple. Collect Ectoplasm and open Biome Chests in the Dungeon. Fight the two seasonal events for more loot. Golem can be summoned using Lihzahrd Power Cell on Lihzahrd Altar.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Wasp Gun",
+              "itemId": "wasp-gun",
+              "note": "",
+              "timestamp": "10:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Leaf Blower",
+              "itemId": "leaf-blower",
+              "note": "",
+              "timestamp": "10:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Rainbow Gun",
+              "itemId": "rainbow-gun",
+              "note": "",
+              "timestamp": "10:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Inferno Fork",
+              "itemId": "inferno-fork",
+              "note": "",
+              "timestamp": "10:54",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spectre armor",
+              "itemId": "spectre-armor",
+              "note": "42 defense, +25% mage damage, +17% mage critical strike chance, +60 max mana, -13% mana cost, +8% movement speed, Magic damage done will hurt extra nearby enemies",
+              "timestamp": "10:17",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Lithospheric Lantern",
+              "itemId": "lithospheric-lantern",
+              "note": "Summons a lantern, counterattacked enemies drop feathers",
+              "timestamp": "11:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "11:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "itemId": "mythril-enchantment",
+              "note": "Increases attack speed after not attacking for a while, bonus ends after attacking and rebuilds over 5 seconds",
+              "timestamp": "11:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Pure Heart",
+              "itemId": "pure-heart",
+              "note": "+30% flight time, +10% move speed and max life, your cursor inflicts Sublimation on enemies",
+              "timestamp": "11:11",
+              "confidence": "high"
+            },
+            {
+              "name": "Master Ninja Gear",
+              "itemId": "master-ninja-gear",
+              "note": "Allows the ability to climb walls and dash, gives a chance to dodge attacks",
+              "timestamp": "11:11",
+              "confidence": "high"
+            },
+            {
+              "name": "Mothron Wings",
+              "itemId": "mothron-wings",
+              "note": "2.8 s flight time, 38 mph max speed",
+              "timestamp": "11:11",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-lunatic-cultist",
+      "stageTitle": "Pre-Lunatic Cultist",
+      "stageNotes": "Fight Duke Fishron then Empress of Light to get gear. Lunatic Cultist can be summoned by killing the Cultists at the Dungeon entrance or by using Zealot's Possession.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Razorpine",
+              "itemId": "razorpine",
+              "note": "",
+              "timestamp": "11:44",
+              "confidence": "high"
+            },
+            {
+              "name": "Blizzard Staff",
+              "itemId": "blizzard-staff",
+              "note": "",
+              "timestamp": "11:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Betsy's Wrath",
+              "itemId": "betsys-wrath",
+              "note": "",
+              "timestamp": "12:06",
+              "confidence": "high"
+            },
+            {
+              "name": "Stellar Tune",
+              "itemId": "stellar-tune",
+              "note": "",
+              "timestamp": "12:16",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Spectre armor",
+              "itemId": "spectre-armor",
+              "note": "42 defense, +25% mage damage, +17% mage critical strike chance, +60 max mana, -13% mana cost, +8% movement speed, Magic damage done will hurt extra nearby enemies",
+              "timestamp": "11:39",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "+25% damage, decreases life regeneration",
+              "timestamp": "12:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "12:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Mythril Enchantment",
+              "itemId": "mythril-enchantment",
+              "note": "Increases attack speed after not attacking for a while, bonus ends after attacking and rebuilds over 5 seconds",
+              "timestamp": "12:29",
+              "confidence": "high"
+            },
+            {
+              "name": "Pure Heart",
+              "itemId": "pure-heart",
+              "note": "+30% flight time, +10% move speed and max life, your cursor inflicts Sublimation on enemies",
+              "timestamp": "12:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Master Ninja Gear",
+              "itemId": "master-ninja-gear",
+              "note": "Allows the ability to climb walls and dash, gives a chance to dodge attacks",
+              "timestamp": "12:34",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
+              "timestamp": "12:34",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-moon-lord",
+      "stageTitle": "Pre-Moon Lord",
+      "stageNotes": "Defeating Lunatic Cultist begins the Lunar Invasion and drops Mutant's Pact, granting an extra accessory slot reserved for enchants, souls, or forces. Moon Lord appears after defeating the 4 Lunar Pillars or by using Celestial Sigil.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "Nebula Blaze",
+              "itemId": "nebula-blaze",
+              "note": "",
+              "timestamp": "13:10",
+              "confidence": "high"
+            },
+            {
+              "name": "Nebula Arcanum",
+              "itemId": "nebula-arcanum",
+              "note": "",
+              "timestamp": "13:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Razorpine",
+              "itemId": "razorpine",
+              "note": "",
+              "timestamp": "13:32",
+              "confidence": "high"
+            },
+            {
+              "name": "Stellar Tune",
+              "itemId": "stellar-tune",
+              "note": "",
+              "timestamp": "13:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Gaia armor",
+              "itemId": "gaia-armor",
+              "note": "50 defense, +18% critical strike chance, +50 max mana, -10% mana cost, +2 max minions, +30% damage, +20 armor penetration, +10% max life, +4% damage reduction, +15% movement speed, 15% increased crit chance",
+              "timestamp": "13:05",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Mutant Antibodies",
+              "itemId": "mutant-antibodies",
+              "note": "+25% damage, decreases life regeneration, submerging in water refreshes flight time and gives you improved speed and increases max flight time",
+              "timestamp": "13:55",
+              "confidence": "high"
+            },
+            {
+              "name": "Destroyer Emblem",
+              "itemId": "destroyer-emblem",
+              "note": "10% increased damage, 8% increased critical strike chance",
+              "timestamp": "13:55",
+              "confidence": "high"
+            },
+            {
+              "name": "Wizard Enchantment",
+              "itemId": "wizard-enchantment",
+              "note": "Upgrades the Enchantment in the accessory slot directly below this, upgraded effects are stated in the description",
+              "timestamp": "13:55",
+              "confidence": "high"
+            },
+            {
+              "name": "Tin Enchantment",
+              "itemId": "tin-enchantment",
+              "note": "Increases critical strike chance by 5%, once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%, getting hit resets this bonus back to 5%",
+              "timestamp": "13:55",
+              "confidence": "high"
+            },
+            {
+              "name": "Verdant Doomsayer Mask",
+              "itemId": "verdant-doomsayer-mask",
+              "note": "Immunity to knockback and several debuffs, Solar, Vortex, Nebula and Stardust Resonance affects all classes",
+              "timestamp": "14:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Master Ninja Gear",
+              "itemId": "master-ninja-gear",
+              "note": "Allows the ability to climb walls and dash, gives a chance to dodge attacks",
+              "timestamp": "14:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Fishron Wings",
+              "itemId": "fishron-wings",
+              "note": "3 s flight time, 41 mph max speed, 2x acceleration, allows quick travel in water",
+              "timestamp": "14:00",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-champion-of-cosmos",
+      "stageTitle": "Pre-Champion of Cosmos",
+      "stageNotes": "Use Luminite to craft Luminite Omniforge then Crucible of the Cosmos to craft Souls and Forces. Craft Sigil of Champions and use it in different biomes to fight Champions (Nature, Earth, Death, Spirit, Terra, Timber, Will). Summon Champion of Cosmos using Sigil of Champions in Space.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "The Regurgitator",
+              "itemId": "the-regurgitator",
+              "note": "",
+              "timestamp": "15:52",
+              "confidence": "high"
+            },
+            {
+              "name": "Lunar Flare",
+              "itemId": "lunar-flare",
+              "note": "",
+              "timestamp": "16:02",
+              "confidence": "high"
+            },
+            {
+              "name": "Vortex Ritual",
+              "itemId": "vortex-ritual",
+              "note": "",
+              "timestamp": "16:14",
+              "confidence": "high"
+            },
+            {
+              "name": "Last Prism",
+              "itemId": "last-prism",
+              "note": "",
+              "timestamp": "16:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Gaia armor",
+              "itemId": "gaia-armor",
+              "note": "50 defense, +18% critical strike chance, +50 max mana, -10% mana cost, +2 max minions, +30% damage, +20 armor penetration, +10% max life, +4% damage reduction, +15% movement speed, 15% increased crit chance",
+              "timestamp": "15:47",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Arch Wizard's Soul",
+              "itemId": "arch-wizards-soul",
+              "note": "+22% magic damage, +10% magic crit chance, -20% mana cost, +100 max mana, restores mana when damaged",
+              "timestamp": "16:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Nebula Enchantment",
+              "itemId": "nebula-enchantment",
+              "note": "Occasionally replaces a projectile with a nebula shot that spawns a nebula booster, buff booster stacking capped at 2 and does not spawn mana boosters, 3 second cooldown",
+              "timestamp": "16:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Terra",
+              "itemId": "force-of-terra",
+              "note": "Crits sometimes shock enemies with explosive chain lightning, successful parries instantly increase crit chance by 25%, you take 60% less damage over time from debuffs",
+              "timestamp": "16:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Earth",
+              "itemId": "force-of-earth",
+              "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
+              "timestamp": "16:37",
+              "confidence": "high"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
+              "timestamp": "16:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
+              "timestamp": "16:42",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "Infinite flight, 74 mph max speed, increases gravity",
+              "timestamp": "16:42",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-abominationn",
+      "stageTitle": "Pre-Abominationn",
+      "stageNotes": "Champion of Cosmos drops Starstep Crystal used to craft armor and a new Force. Abominationn can be summoned using Abominationn's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "The Regurgitator",
+              "itemId": "the-regurgitator",
+              "note": "",
+              "timestamp": "17:08",
+              "confidence": "high"
+            },
+            {
+              "name": "Lunar Flare",
+              "itemId": "lunar-flare",
+              "note": "",
+              "timestamp": "17:20",
+              "confidence": "high"
+            },
+            {
+              "name": "Vortex Ritual",
+              "itemId": "vortex-ritual",
+              "note": "",
+              "timestamp": "17:30",
+              "confidence": "high"
+            },
+            {
+              "name": "Last Prism",
+              "itemId": "last-prism",
+              "note": "",
+              "timestamp": "17:42",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Cosmic armor",
+              "itemId": "cosmic-armor",
+              "note": "70 defense, +20% damage, +20% critical strike chance, +30 max mana, +4 max minions, +1 max sentry, +4% damage reduction, +10% movement speed, 10% increased crit chance",
+              "timestamp": "17:04",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Arch Wizard's Soul",
+              "itemId": "arch-wizards-soul",
+              "note": "+22% magic damage, +10% magic crit chance, -20% mana cost, +100 max mana, restores mana when damaged",
+              "timestamp": "17:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike",
+              "timestamp": "17:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Cosmos",
+              "itemId": "force-of-cosmos",
+              "note": "Attacking generates up to 4 moons, stop attacking to launch them towards your cursor, increases move speed, acceleration, and provides light",
+              "timestamp": "17:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Mark of the Master",
+              "itemId": "mark-of-the-master",
+              "note": "+8% damage and crit chance, +5% damage reduction, grants most standard potion buffs, reduces your hurtbox size for projectiles",
+              "timestamp": "17:54",
+              "confidence": "high"
+            },
+            {
+              "name": "Force of Earth",
+              "itemId": "force-of-earth",
+              "note": "Not attacking builds up charge, your damaging debuffs deal 100% more damage, increases jump height and speed, hold down to fall faster",
+              "timestamp": "17:59",
+              "confidence": "high"
+            },
+            {
+              "name": "Supersonic Soul",
+              "itemId": "supersonic-soul",
+              "note": "Allows Supersonic running, dashing, hovering, and extra mobility on ice, allows you to quintuple jump if no wings are equipped, grants water and lava walking and wall climbing",
+              "timestamp": "17:59",
+              "confidence": "high"
+            },
+            {
+              "name": "Flight Mastery Soul",
+              "itemId": "flight-mastery-soul",
+              "note": "Infinite flight, 74 mph max speed, increases gravity",
+              "timestamp": "17:59",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "pre-mutant",
+      "stageTitle": "Pre-Mutant",
+      "stageNotes": "Abominationn drops Abominable Energy used to create new Souls and unlock easier recipes. Craft Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria. Mutant can be summoned using Mutant's Curse.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "The Landslide",
+              "itemId": "the-landslide",
+              "note": "",
+              "timestamp": "19:00",
+              "confidence": "high"
+            },
+            {
+              "name": "Lunar Flare",
+              "itemId": "lunar-flare",
+              "note": "",
+              "timestamp": "19:11",
+              "confidence": "high"
+            },
+            {
+              "name": "Vortex Ritual",
+              "itemId": "vortex-ritual",
+              "note": "",
+              "timestamp": "19:22",
+              "confidence": "high"
+            },
+            {
+              "name": "Diffractor Blaster",
+              "itemId": "diffractor-blaster",
+              "note": "",
+              "timestamp": "19:33",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Styx armor",
+              "itemId": "styx-armor",
+              "note": "75 defense, +35% damage, +30% critical strike chance, +3 max minions, +1 max sentry, +4% damage reduction, +20% movement speed, Attack enemies or graze attacks to charge Styx Energy",
+              "timestamp": "18:56",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of the Master",
+              "itemId": "soul-of-the-master",
+              "note": "Grants immunity to almost all debuffs, grants enhanced effects of all components",
+              "timestamp": "19:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of the Universe",
+              "itemId": "soul-of-the-universe",
+              "note": "+50% damage, +25% critical strike chance for your current weapon class, +25% attack speed, +50% projectile velocity, +100% knockback, all effects of its components",
+              "timestamp": "19:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Anabasis Cell",
+              "itemId": "anabasis-cell",
+              "note": "Attack enemies to charge Styx Energy, taking damage consumes some Styx Energy, you can endure any attack and survive with 1 life, endurance recovers when you reach full life again",
+              "timestamp": "19:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Cosmic Core",
+              "itemId": "cosmic-core",
+              "note": "Grants immunity to Flames of the Universe, your critical strikes can critically strike",
+              "timestamp": "19:46",
+              "confidence": "high"
+            },
+            {
+              "name": "Burning Desire",
+              "itemId": "burning-desire",
+              "note": "Creates a graze ring around you, enemies and enemy projectiles, grazing also grants Styx Energy when Anabasis Cell or Styx Armor is equipped",
+              "timestamp": "19:51",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Terraria",
+              "itemId": "soul-of-terraria",
+              "note": "Grants empowered and combined versions of all Force effects",
+              "timestamp": "19:51",
+              "confidence": "high"
+            },
+            {
+              "name": "Soul of Dimensions",
+              "itemId": "soul-of-dimensions",
+              "note": "Infinite flight, 74 mph max speed, +100 max life, +20% damage reduction, +25% life regeneration and reduces healing cooldown, allows Supersonic mobility",
+              "timestamp": "19:51",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageId": "endgame",
+      "stageTitle": "Endgame",
+      "stageNotes": "Combine Soul of the Universe, Soul of Dimensions, Soul of the Master, and Soul of Terraria with 30 Eternal Energy from Mutant to craft the Soul of Eternity.",
+      "categories": [
+        {
+          "name": "Weapons",
+          "items": [
+            {
+              "name": "The Guardian",
+              "itemId": "the-guardian",
+              "note": "",
+              "timestamp": "20:28",
+              "confidence": "high"
+            },
+            {
+              "name": "The Landslide",
+              "itemId": "the-landslide",
+              "note": "",
+              "timestamp": "20:40",
+              "confidence": "high"
+            },
+            {
+              "name": "Diffractor Blaster",
+              "itemId": "diffractor-blaster",
+              "note": "",
+              "timestamp": "20:50",
+              "confidence": "high"
+            },
+            {
+              "name": "Lunar Flare",
+              "itemId": "lunar-flare",
+              "note": "",
+              "timestamp": "21:02",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Armor",
+          "items": [
+            {
+              "name": "Eternal armor",
+              "itemId": "eternal-armor",
+              "note": "170 defense, +170% damage, +70% critical strike chance, +200 max mana, -25% mana cost, +10 max minions, +20% weapon use speed, +200 max life, +30% damage reduction, +40% movement speed, Phantasmal Spheres shoot deathrays at nearby enemies",
+              "timestamp": "20:24",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "items": [
+            {
+              "name": "Soul of Eternity",
+              "itemId": "soul-of-eternity",
+              "note": "Final endgame accessory combining all Souls and Forces",
+              "timestamp": "21:16",
+              "confidence": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
