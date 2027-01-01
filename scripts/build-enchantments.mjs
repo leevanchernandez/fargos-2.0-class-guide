@@ -34,13 +34,16 @@ function itemSlug(name) {
 }
 
 async function main() {
-  const [availabilityRaw, stagesRaw, manifestRaw] = await Promise.all([
+  const [availabilityRaw, descriptionsRaw, stagesRaw, manifestRaw] = await Promise.all([
     readFile(path.join(ROOT, 'sources/enchantment-availability.json'), 'utf8'),
+    readFile(path.join(ROOT, 'sources/enchantment-descriptions.json'), 'utf8'),
     readFile(path.join(ROOT, 'src/content/stages.json'), 'utf8'),
     readFile(path.join(ROOT, 'src/content/items-manifest.json'), 'utf8'),
   ]);
 
   const availabilityData = JSON.parse(availabilityRaw);
+  const descriptionsData = JSON.parse(descriptionsRaw);
+  const descriptionEntries = descriptionsData.entries ?? {};
   const stagesData = JSON.parse(stagesRaw);
   const manifestData = JSON.parse(manifestRaw);
 
@@ -60,6 +63,7 @@ async function main() {
 
   const unmapped = [];
   const missingSprites = [];
+  const missingDescriptions = [];
   const built = [];
 
   for (const section of availabilityData.sections) {
@@ -84,6 +88,13 @@ async function main() {
         continue;
       }
 
+      const descEntry = descriptionEntries[id];
+      const description = descEntry?.description?.trim() ?? '';
+      if (!description) {
+        missingDescriptions.push(`${entry.name} (id: ${id})`);
+        continue;
+      }
+
       built.push({
         id,
         name: entry.name,
@@ -93,6 +104,8 @@ async function main() {
         stageTitle: stage.title,
         stageOrder: stage.order,
         notes: entry.notes ?? null,
+        activeSkill: descEntry.activeSkill ?? null,
+        description,
         wikiUrl: entry.wikiUrl,
         sprite: manifestItem.sprite,
         width: manifestItem.width ?? null,
@@ -109,6 +122,12 @@ async function main() {
   if (missingSprites.length > 0) {
     throw new Error(
       `Enchantments missing sprites in src/content/items-manifest.json (${missingSprites.length}):\n  - ${missingSprites.join('\n  - ')}`,
+    );
+  }
+
+  if (missingDescriptions.length > 0) {
+    throw new Error(
+      `Enchantments missing descriptions in sources/enchantment-descriptions.json (${missingDescriptions.length}):\n  - ${missingDescriptions.join('\n  - ')}`,
     );
   }
 

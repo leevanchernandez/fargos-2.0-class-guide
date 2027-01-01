@@ -1,0 +1,766 @@
+{
+  "source": "https://fargosmods.wiki.gg/api.php (item infobox tooltips)",
+  "fetchedAt": "2027-01-01T13:21:24.786Z",
+  "totalCount": 67,
+  "entries": {
+    "adamantite-enchantment": {
+      "name": "Adamantite Enchantment",
+      "activeSkill": null,
+      "description": "Projectile-firing weapons fire 20% faster with an inaccurate spread (half effect on homing weapons).",
+      "wikiRevId": 27742,
+      "tooltipLines": [
+        "Your weapon fires 20% faster, but fires with an innacurate spread",
+        "Halved effectiveness on homing weapons",
+        "Only works on weapons that directly fire projectiles"
+      ]
+    },
+    "ancient-cobalt-enchantment": {
+      "name": "Ancient Cobalt Enchantment",
+      "activeSkill": null,
+      "description": "Boosts jumps with an explosion for much higher jump height and speed; hold Down to fall faster.",
+      "wikiRevId": 29648,
+      "tooltipLines": [
+        "Boosts your jump with an explosion, greatly increasing jump height and speed",
+        "Hold down to fall faster"
+      ]
+    },
+    "ancient-hallowed-enchantment": {
+      "name": "Ancient Hallowed Enchantment",
+      "activeSkill": null,
+      "description": "Summons a magical sword to fight for you and reflect nearby enemy projectiles back at foes (15s deflect cooldown).",
+      "wikiRevId": 28075,
+      "tooltipLines": [
+        "Summons a magical sword to fight for you",
+        "The sword will deflect enemy projectiles that get close to you and send them back at foes",
+        "Deflects have a 15 second cooldown"
+      ]
+    },
+    "ancient-shadow-enchantment": {
+      "name": "Ancient Shadow Enchantment",
+      "activeSkill": "Shadow Blast",
+      "description": "Active Skill — Shadow Blast (12s CD): Fires two arcing shadow blasts toward your cursor; hit enemies take 40% more damage from damaging debuffs for 8s.",
+      "wikiRevId": 29122,
+      "tooltipLines": [
+        "Grants Active Skill: Shadow Blast",
+        "Fire a pair of shadow blasts that arc towards your cursor",
+        "Blasted enemies take 40% more damage from damaging debuffs for 8 seconds",
+        "12 second cooldown"
+      ]
+    },
+    "angler-enchantment": {
+      "name": "Angler Enchantment",
+      "activeSkill": null,
+      "description": "Greatly increases catch speed, grants +10 fishing power, and makes fishing bobbers glow.",
+      "wikiRevId": 27768,
+      "tooltipLines": [
+        "You catch fish much faster",
+        "Increases fishing power by 10 and your bobbers glow"
+      ]
+    },
+    "apprentice-enchantment": {
+      "name": "Apprentice Enchantment",
+      "activeSkill": null,
+      "description": "Attacks fire an accompanying magical fireball that gains unique bonus effects based on the Forces of your other equipped enchantments.",
+      "wikiRevId": 28080,
+      "tooltipLines": [
+        "Attacks are accompanied by a magical fireball",
+        "The fireball gains unique effects depending on the force that each equipped enchantment crafts into"
+      ]
+    },
+    "ash-wood-enchantment": {
+      "name": "Ash Wood Enchantment",
+      "activeSkill": null,
+      "description": "Immune to fire debuffs with 3s lava immunity and reduced lava damage; touching lava grants Lava Wet, and attacks while debuffed occasionally fire fireballs.",
+      "wikiRevId": 29627,
+      "tooltipLines": [
+        "Fire debuffs deal no damage, touching lava grants the lava wet buff",
+        "While afflicted with a debuff, attacks are occasionally accompanied by fireballs",
+        "Provides 3 seconds of immunity to lava and reduces damage from touching lava"
+      ]
+    },
+    "bee-enchantment": {
+      "name": "Bee Enchantment",
+      "activeSkill": null,
+      "description": "Grants flight, slow fall, and stronger friendly bees; flying plants flowers that mature into Honey buffs and bee swarms when touched by you or enemies.",
+      "wikiRevId": 27776,
+      "tooltipLines": [
+        "Allows flight and slow fall",
+        "While flying, your wings plant flowers that form petals overtime",
+        "Touching fully formed flowers covers you in honey and creates a swarm of bees",
+        "Enemies touching the flowers also trigger the bee swarm",
+        "Increases the strength of friendly bees"
+      ]
+    },
+    "beetle-enchantment": {
+      "name": "Beetle Enchantment",
+      "activeSkill": null,
+      "description": "Hitting enemies spawns up to 6 beetles that attack nearby foes and grant 2.5% damage reduction each (3 beetles are lost when taking damage).",
+      "wikiRevId": 27778,
+      "tooltipLines": [
+        "Hitting Enemies generates up to 6 beetles",
+        "Beetles grant 2.5% damage reduction each and attack nearby enemies",
+        "3 beetles die when taking damage"
+      ]
+    },
+    "boreal-wood-enchantment": {
+      "name": "Boreal Wood Enchantment",
+      "activeSkill": null,
+      "description": "Attacks periodically fire an accompanying volley of 3 snowballs.",
+      "wikiRevId": 27857,
+      "tooltipLines": [
+        "Attacks will periodically be accompanied by 3 snowballs"
+      ]
+    },
+    "cactus-enchantment": {
+      "name": "Cactus Enchantment",
+      "activeSkill": null,
+      "description": "Sprays cactus needles in all directions while attacking; enemies hit by needles burst into more needles on death.",
+      "wikiRevId": 27779,
+      "tooltipLines": [
+        "While attacking you release a spray of needles in every direction",
+        "Enemies hit by needles will spray more needles on death"
+      ]
+    },
+    "chlorophyte-enchantment": {
+      "name": "Chlorophyte Enchantment",
+      "activeSkill": null,
+      "description": "Grants a basic dash, reduces cooldown on all dashes, makes every dash inflict long-lasting spores scaling with dash speed, and boosts herb collection.",
+      "wikiRevId": 28087,
+      "tooltipLines": [
+        "Grants a mediocre dash, overridden by other equipped dashes",
+        "Double tap a direction",
+        "Reduced delay after dashing for all dashes",
+        "All dashes inflict nearby enemies with spores for a long duration",
+        "Spore damage scales with dash speed",
+        "Increases alchemy plant collection"
+      ]
+    },
+    "cobalt-enchantment": {
+      "name": "Cobalt Enchantment",
+      "activeSkill": null,
+      "description": "Boosts jumps and double jumps with explosions for much higher height and speed; hold Down to fall faster.",
+      "wikiRevId": 28427,
+      "tooltipLines": [
+        "Boosts your jump with an explosion, greatly increasing jump height and speed",
+        "Your double jumps are stronger and cause explosions",
+        "Hold down to fall faster"
+      ]
+    },
+    "copper-enchantment": {
+      "name": "Copper Enchantment",
+      "activeSkill": null,
+      "description": "Crits (or hits on Wet enemies) unleash chain lightning arcing between 5 enemies (5s cooldown, reduced faster by crits or Wet hits).",
+      "wikiRevId": 28089,
+      "tooltipLines": [
+        "Critical strikes can shock enemies with chain lightning that arcs between 5 enemies",
+        "Wet enemies can be shocked without a critical strike",
+        "5 second cooldown, decreasing faster on critical strikes or hits on wet enemies"
+      ]
+    },
+    "crimson-enchantment": {
+      "name": "Crimson Enchantment",
+      "activeSkill": null,
+      "description": "Grants lifesteal on attacks and +25% movement speed whenever you do not have Potion Sickness.",
+      "wikiRevId": 28090,
+      "tooltipLines": [
+        "Your attacks have lifesteal while you don't have potion sickness",
+        "25% increased movement speed while you don't have potion sickness"
+      ]
+    },
+    "crystal-assassin-enchantment": {
+      "name": "Crystal Assassin Enchantment",
+      "activeSkill": null,
+      "description": "Grants a diagonal dash that cancels vertical momentum; jumping while dashing into the ground gives a speed boost and First Strike (next attack guarantees a crit).",
+      "wikiRevId": 28091,
+      "tooltipLines": [
+        "Allows the ability to dash",
+        "Dash cancels vertical movement and can be angled diagonally",
+        "Jump while dashing into ground to get a speed boost and gain the First Strike buff",
+        "First Strike causes your next attack to guarantee a critical strike"
+      ]
+    },
+    "dark-artist-enchantment": {
+      "name": "Dark Artist Enchantment",
+      "activeSkill": null,
+      "description": "Attacks fire a weakly homing fireball that gains unique bonus effects based on the Forces of your other equipped enchantments.",
+      "wikiRevId": 28092,
+      "tooltipLines": [
+        "Attacks are accompanied by a weakly homing fireball",
+        "The fireball gains unique effects depending on the force that each equipped enchantment crafts into"
+      ]
+    },
+    "ebonwood-enchantment": {
+      "name": "Ebonwood Enchantment",
+      "activeSkill": null,
+      "description": "Siphons corruption from nearby enemies, granting up to 10% damage reduction and +3 flat damage.",
+      "wikiRevId": 27860,
+      "tooltipLines": [
+        "Siphons corruption from nearby enemies",
+        "Corruption grants you up to 10% damage reduction and 3 flat extra damage"
+      ]
+    },
+    "forbidden-enchantment": {
+      "name": "Forbidden Enchantment",
+      "activeSkill": "Forbidden Storm",
+      "description": "Active Skill — Forbidden Storm (18s CD): Summons a storm at your cursor that charges as you shoot projectiles through it, then unleashes on enemies (recast early; touching it refreshes flight time).",
+      "wikiRevId": 28094,
+      "tooltipLines": [
+        "Grants Active Skill: Forbidden Storm",
+        "Call an ancient storm to the cursor location",
+        "Projectiles shot through the storm empower it",
+        "When at full power, the storm in unleashed on the nearest enemy",
+        "Recast this skill to unleash the storm early",
+        "Touch the storm yourself to refresh your flight time",
+        "18 second cooldown"
+      ]
+    },
+    "fossil-enchantment": {
+      "name": "Fossil Enchantment",
+      "activeSkill": null,
+      "description": "Taking enough damage drops collectible bones that heal 10 HP each; revives you on death with 40 HP and spawns several bones.",
+      "wikiRevId": 28096,
+      "tooltipLines": [
+        "Upon taking enough damage, bones will drop as collectibles",
+        "Collecting bones heals 10 life each",
+        "Upon reaching zero life, you will revive with 40 life and spawn several bones"
+      ]
+    },
+    "frost-enchantment": {
+      "name": "Frost Enchantment",
+      "activeSkill": null,
+      "description": "Releases a homing damaging mist that inflicts Frostbite when near enemies; mist size and damage charge up while far away (faster while not attacking).",
+      "wikiRevId": 28099,
+      "tooltipLines": [
+        "Being close to enemies releases a mist that deals damage and inflicts Frostbite",
+        "Mist size and damage is built up over time while far from enemies, faster while not attacking",
+        "The mist aggressively follows the closest enemy"
+      ]
+    },
+    "gladiator-enchantment": {
+      "name": "Gladiator Enchantment",
+      "activeSkill": "Gladiator Banner",
+      "description": "Active Skill — Gladiator Banner (15s CD): Places a banner granting knockback immunity and +8% DR nearby; hitting enemies rains 3 spears (stronger near the banner).",
+      "wikiRevId": 28103,
+      "tooltipLines": [
+        "Grants Active Skill: Gladiator Banner",
+        "Place an empowering banner on the ground",
+        "Being close to the banner grants knockback immunity and +8% damage reduction",
+        "Banner can only be resummoned once every 15 seconds",
+        "3 spears will rain down on struck enemies",
+        "Spear rain is stronger while close to the Gladiator Banner"
+      ]
+    },
+    "gold-enchantment": {
+      "name": "Gold Enchantment",
+      "activeSkill": null,
+      "description": "Attacks inflict Midas, increases coin pickup range, and slain enemies have a 25% chance to burst into damaging coins scaling with their coin value.",
+      "wikiRevId": 28105,
+      "tooltipLines": [
+        "Your attacks inflict Midas, increases coin grab range",
+        "Slain enemies have a 25% chance to explode into damaging coins",
+        "Coin amount scales with enemy coin value"
+      ]
+    },
+    "hallowed-enchantment": {
+      "name": "Hallowed Enchantment",
+      "activeSkill": null,
+      "description": "+10% healing effectiveness; healing potions emit a projectile-repelling shockwave and can overheal up to 100 HP above max life (decays over time).",
+      "wikiRevId": 28107,
+      "tooltipLines": [
+        "Increases the effectiveness of healing sources by 10%",
+        "Using a healing potion creates a shockwave that repels nearby enemy projectiles",
+        "Your healing potions can overheal up to 100 above max life",
+        "Overhealed health degrades over time"
+      ]
+    },
+    "huntress-enchantment": {
+      "name": "Huntress Enchantment",
+      "activeSkill": null,
+      "description": "Weapon projectiles gain +3 flat damage, plus +3 per hit up to 10 stacks (-5 stacks on miss; excludes homing and minion shots).",
+      "wikiRevId": 28111,
+      "tooltipLines": [
+        "Projectiles shot by weapons deal 3 flat extra damage",
+        "Landing a shot grants stacks, granting an additional 3 flat damage per stack, up to 10 stacks",
+        "Missing a shot subtracts 5 stacks",
+        "Homing and minion shots do not benefit from stacks"
+      ]
+    },
+    "iron-enchantment": {
+      "name": "Iron Enchantment",
+      "activeSkill": null,
+      "description": "Improves reforge odds and item grab range (works from inventory/vanity); when equipped, grab range pulls hearts/mana/boosters and pickups grant +14% DR for 5s.",
+      "wikiRevId": 28112,
+      "tooltipLines": [
+        "Increases odds for great reforges (works from inventory or vanity slots)",
+        "Increases item grab range (works from inventory or vanity slots)",
+        "When equipped, item grab range also affects pickup items such as Hearts, Mana Stars and Nebula Boosters",
+        "Picking up an item or pickup increases damage reduction by 14% for 5 seconds"
+      ]
+    },
+    "jungle-enchantment": {
+      "name": "Jungle Enchantment",
+      "activeSkill": null,
+      "description": "Grants a weak dash, makes all dashes inflict long-lasting poison scaling with dash speed, and increases alchemy herb collection.",
+      "wikiRevId": 28113,
+      "tooltipLines": [
+        "Grants a weak dash, overridden by other equipped dashes",
+        "Double tap a direction",
+        "All dashes poison nearby enemies for a long duration",
+        "Poison damage scales with dash speed",
+        "Increases alchemy plant collection"
+      ]
+    },
+    "lead-enchantment": {
+      "name": "Lead Enchantment",
+      "activeSkill": null,
+      "description": "Reduces damage-over-time taken by 40%, and attacks inflict Lead Poisoning, which deals DoT and spreads to nearby enemies.",
+      "wikiRevId": 28095,
+      "tooltipLines": [
+        "You take 40% less from damage from over time effects",
+        "Attacks inflict enemies with Lead Poisoning",
+        "Lead Poisoning deals damage over time and spreads to nearby enemies"
+      ]
+    },
+    "meteor-enchantment": {
+      "name": "Meteor Enchantment",
+      "activeSkill": null,
+      "description": "Attacks occasionally drop a giant meteor on hit enemies (cooldown recharges faster while moving); also boosts speed, acceleration, and emits light.",
+      "wikiRevId": 28115,
+      "tooltipLines": [
+        "Hitting an enemy occasionally drops a gigantic meteor on them",
+        "Cooldown decreases faster the more you move around",
+        "Increases movement speed, acceleration, and provides light"
+      ]
+    },
+    "miner-enchantment": {
+      "name": "Miner Enchantment",
+      "activeSkill": null,
+      "description": "+30% mining speed, immunity to mining explosives, and emits light while highlighting nearby treasure.",
+      "wikiRevId": 28116,
+      "tooltipLines": [
+        "30% increased mining speed",
+        "Grants immunity to mining explosives",
+        "You emit light and expose nearby treasure"
+      ]
+    },
+    "molten-enchantment": {
+      "name": "Molten Enchantment",
+      "activeSkill": null,
+      "description": "Radiates heat in combat to burn nearby enemies over time, granting +15% damage while any enemy is being burned.",
+      "wikiRevId": 29573,
+      "tooltipLines": [
+        "You radiate heat while in combat",
+        "Nearby enemies are burnt, taking damage over time",
+        "15% increased damage while any enemy is burnt by this"
+      ]
+    },
+    "monk-enchantment": {
+      "name": "Monk Enchantment",
+      "activeSkill": null,
+      "description": "Grants a dash (longer cooldown than normal) that damages enemies and grants brief invulnerability when dashing through them.",
+      "wikiRevId": 28118,
+      "tooltipLines": [
+        "Allows the ability to dash",
+        "Double tap a direction",
+        "Dash through an enemy to receive brief invulnerability and deal damage",
+        "Dash cooldown is longer than normal dashes"
+      ]
+    },
+    "mythril-enchantment": {
+      "name": "Mythril Enchantment",
+      "activeSkill": null,
+      "description": "Charges up a temporary burst of attack speed while not attacking (lasts 3s once you attack, then recharges over 5s).",
+      "wikiRevId": 28429,
+      "tooltipLines": [
+        "Temporarily increases attack speed after not attacking for a while",
+        "Bonus ends after attacking for 3 seconds and rebuilds over 5 seconds"
+      ]
+    },
+    "nebula-enchantment": {
+      "name": "Nebula Enchantment",
+      "activeSkill": null,
+      "description": "Every 3s, replaces a projectile with a nebula shot that drops a Nebula Booster on hit (capped at 2 stacks; no mana boosters).",
+      "wikiRevId": 28119,
+      "tooltipLines": [
+        "Occasionally replaces a projectile with a nebula shot that spawns a nebula booster",
+        "Buff booster stacking capped at 2 and does not spawn mana boosters",
+        "3 second cooldown"
+      ]
+    },
+    "necro-enchantment": {
+      "name": "Necro Enchantment",
+      "activeSkill": null,
+      "description": "Slain enemies (and bosses every 10% HP lost) drop bone piles; touching one spawns a friendly Dungeon Guardian dealing 25% of the enemy's max HP (2.5% for bosses, up to 10,000).",
+      "wikiRevId": 28122,
+      "tooltipLines": [
+        "Slain enemies drop a pile of bones",
+        "Touch a bone pile to spawn a friendly Dungeon Guardian",
+        "Dungeon Guardian deals 25% of the slain enemies' max life, up to 10000 damage",
+        "Bosses will drop a bone pile every 10% of their life lost, dealing 2.5% of their max life"
+      ]
+    },
+    "ninja-enchantment": {
+      "name": "Ninja Enchantment",
+      "activeSkill": null,
+      "description": "Generates up to 3 shurikens over time (faster when moving slowly) and launches them all at high speed when you attack.",
+      "wikiRevId": 28123,
+      "tooltipLines": [
+        "Generate up to 3 shurikens over time, moving slowly increases generation speed",
+        "Attacking throws all shuriken at high speed"
+      ]
+    },
+    "obsidian-enchantment": {
+      "name": "Obsidian Enchantment",
+      "activeSkill": null,
+      "description": "Grants immunity to lava and fire debuffs plus normal lava swimming (granting Lava Wet); attacks spawn fire explosions while debuffed or Lava Wet.",
+      "wikiRevId": 28124,
+      "tooltipLines": [
+        "Lava and fire debuffs deal no damage",
+        "You have normal movement and can swim in lava, granting the lava wet buff",
+        "While afflicted with a debuff or lava wet, your attacks spawn fire explosions"
+      ]
+    },
+    "orichalcum-enchantment": {
+      "name": "Orichalcum Enchantment",
+      "activeSkill": null,
+      "description": "Your damaging debuffs deal +75% damage, and attacks briefly inflict Orichalcum Poison.",
+      "wikiRevId": 28430,
+      "tooltipLines": [
+        "Your damaging debuffs deal 75% more damage",
+        "Your attacks inflict Orichalcum Poison for a short duration"
+      ]
+    },
+    "palladium-enchantment": {
+      "name": "Palladium Enchantment",
+      "activeSkill": null,
+      "description": "Every 6s, your next hit heals 6 HP; every 80 HP healed or regenerated from any source spawns a damaging orb of life energy.",
+      "wikiRevId": 28428,
+      "tooltipLines": [
+        "Every 6 seconds, your next hit heals you for 6 life",
+        "Generates an orb of damaging life energy every 80 life healed or regenerated from any source"
+      ]
+    },
+    "palm-wood-enchantment": {
+      "name": "Palm Wood Enchantment",
+      "activeSkill": "Palm Tree Sentry",
+      "description": "Active Skill — Palm Tree Sentry: Places a palm tree sentry at your cursor that throws fruit at nearby enemies.",
+      "wikiRevId": 28127,
+      "tooltipLines": [
+        "Grants Active Skill: Palm Tree Sentry",
+        "Place a palm tree sentry that throws fruit at enemies"
+      ]
+    },
+    "pearlwood-enchantment": {
+      "name": "Pearlwood Enchantment",
+      "activeSkill": null,
+      "description": "Collecting any pickup fires a star at a nearby enemy and empowers you for 5s so crits reroll favorably; attacks occasionally drop mana stars on hit.",
+      "wikiRevId": 28128,
+      "tooltipLines": [
+        "Retrieving any pickup fires a star at a nearby enemy and empowers you for 5 seconds",
+        "While empowered, your critical strikes reroll favorably",
+        "Your attacks occasionally spawn mana pickups on hit"
+      ]
+    },
+    "platinum-enchantment": {
+      "name": "Platinum Enchantment",
+      "activeSkill": null,
+      "description": "Increases luck by 20% and gives non-boss enemies a 50% chance (scaling with luck) to drop loot twice.",
+      "wikiRevId": 28129,
+      "tooltipLines": [
+        "50% chance for non-boss enemies you kill to drop loot twice",
+        "This chance is affected by your luck",
+        "Increases luck by 20%"
+      ]
+    },
+    "pumpkin-enchantment": {
+      "name": "Pumpkin Enchantment",
+      "activeSkill": null,
+      "description": "Grows pumpkins behind you while moving; fully grown pumpkins heal 18 HP and release damaging embers when touched (enemies take damage destroying them).",
+      "wikiRevId": 28132,
+      "tooltipLines": [
+        "You will grow pumpkins while moving",
+        "When fully grown, they will heal 18 life and spawn damaging embers",
+        "Enemies that touch them will destroy them and take damage"
+      ]
+    },
+    "rain-enchantment": {
+      "name": "Rain Enchantment",
+      "activeSkill": null,
+      "description": "Spawns an umbrella (breaks after blocking 200 damage) that reflects overhead projectiles and grants strong featherfall; floats in water, grants Wet immunity, inflicts Wet, and blocks Eternity lightning (works from inventory/vanity).",
+      "wikiRevId": 28134,
+      "tooltipLines": [
+        "Spawns an umbrella that reflects projectiles from above and grants a strong featherfall effect",
+        "It will break after blocking 200 damage",
+        "Grants immunity to Wet and all attacks inflict Wet",
+        "Grants immunity to lightning strikes in Eternity Mode (works from inventory or vanity slots)",
+        "Grants the ability to float in water"
+      ]
+    },
+    "red-riding-enchantment": {
+      "name": "Red Riding Enchantment",
+      "activeSkill": null,
+      "description": "Weapon projectiles gain +5 flat damage, plus +5 per hit up to 10 stacks (-3 on miss; excludes homing/minions); at 10 stacks, rains an arrow storm (defaults to Venom Arrows).",
+      "wikiRevId": 28331,
+      "tooltipLines": [
+        "Projectiles shot by weapons deal 5 flat extra damage",
+        "Landing a shot grants a stack, granting an additional 5 flat damage per stack up to 10 stacks",
+        "Reaching 10 stacks creates an arrow storm to be rained from the sky onto foes",
+        "Arrow type defaults to Venom if no arrows are present",
+        "Missing a shot subtracts 3 stacks",
+        "Homing and minion shots do not benefit from stacks"
+      ]
+    },
+    "rich-mahogany-enchantment": {
+      "name": "Rich Mahogany Enchantment",
+      "activeSkill": null,
+      "description": "Hooks pull 1.5x faster and fire/retract 2x faster; grappling briefly grants knockback immunity and 10% DR for one hit, and launching into enemies deals high contact damage.",
+      "wikiRevId": 28138,
+      "tooltipLines": [
+        "All grappling hooks pull 1.5x as fast and shoot and retract 2x as fast",
+        "After grappling you briefly gain 10% damage reduction for one hit and immunity to knockback",
+        "Launching into an enemy with a grapple deals high damage and knockback on contact"
+      ]
+    },
+    "shadewood-enchantment": {
+      "name": "Shadewood Enchantment",
+      "activeSkill": null,
+      "description": "Siphons blood power from nearby enemies; hitting an enemy at full charge punctures them for a splatter of piercing blood.",
+      "wikiRevId": 27859,
+      "tooltipLines": [
+        "Siphons blood power from nearby enemies",
+        "Hitting enemies with full blood power punctures them to cause a splatter of piercing blood"
+      ]
+    },
+    "shadow-enchantment": {
+      "name": "Shadow Enchantment",
+      "activeSkill": null,
+      "description": "Two Shadow Orbs orbit you; attacking an orb causes it to unleash a burst of homing shadow energy.",
+      "wikiRevId": 28139,
+      "tooltipLines": [
+        "Two Shadow Orbs will orbit around you",
+        "Attacking a Shadow Orb will cause it to release a burst of homing shadow energy"
+      ]
+    },
+    "shinobi-infiltrator-enchantment": {
+      "name": "Shinobi Infiltrator Enchantment",
+      "activeSkill": null,
+      "description": "Grants a teleport dash (longer cooldown) that grants brief invulnerability, damages enemies dashed through, and teleports through walls to the next opening.",
+      "wikiRevId": 28140,
+      "tooltipLines": [
+        "Allows the ability to teleport dash",
+        "Double tap a direction",
+        "Teleport dashing through an enemy deals damage",
+        "Teleport dashing grants brief invulnerability, but dash cooldown is longer than normal dashes",
+        "Dashing into any wall teleports you to the next opening"
+      ]
+    },
+    "shroomite-enchantment": {
+      "name": "Shroomite Enchantment",
+      "activeSkill": null,
+      "description": "Piercing projectiles spawn a mushroom cloud on first hit; eating mushrooms heals 50 HP and grants +12% damage and crit chance for 20s.",
+      "wikiRevId": 28142,
+      "tooltipLines": [
+        "Piercing projectiles spawn a cloud of mushrooms on their first hit",
+        "Eating mushrooms will heal 50 life and grant Mushroom Power for 20 seconds",
+        "Mushroom Power grants +12% damage and critical strike chance"
+      ]
+    },
+    "silver-enchantment": {
+      "name": "Silver Enchantment",
+      "activeSkill": "Guard Parry",
+      "description": "Active Skill — Guard Parry: Hold to guard (+20 defense) or time right before a hit to parry and nullify damage (cooldown scales with blocked damage); perfect parries briefly give +100% damage, and reduces shield guard cooldown.",
+      "wikiRevId": 28143,
+      "tooltipLines": [
+        "Grants Active Skill: Guard Parry",
+        "Hold to guard, increasing defense by 20",
+        "Guard shortly before being hit to parry, nullifying damage taken",
+        "Cooldown is increased the more damage is negated",
+        "Perfectly timing a parry briefly increases your damage by 100%",
+        "Reduces shield guard cooldown"
+      ]
+    },
+    "snow-enchantment": {
+      "name": "Snow Enchantment",
+      "activeSkill": null,
+      "description": "Releases a damaging mist that inflicts Frostburn when near enemies; mist size and damage charge up while far away (faster while not attacking).",
+      "wikiRevId": 28147,
+      "tooltipLines": [
+        "Being close to enemies releases a mist that deals damage and inflicts Frostburn",
+        "Mist size and damage is built up over time while far from enemies, faster while not attacking"
+      ]
+    },
+    "solar-enchantment": {
+      "name": "Solar Enchantment",
+      "activeSkill": null,
+      "description": "Builds solar charge while attacking for up to 20% damage reduction; stopping attacks at full charge unleashes a large burst inflicting Solar Flare.",
+      "wikiRevId": 28149,
+      "tooltipLines": [
+        "Build up solar charge while attacking",
+        "Gain damage reduction the more charge is stored, up to 20%",
+        "Stop attacking when fully charged to release a large solar burst",
+        "Solar bursts inflict the Solar Flare debuff"
+      ]
+    },
+    "spectre-enchantment": {
+      "name": "Spectre Enchantment",
+      "activeSkill": null,
+      "description": "Taking damage drops collectible spirits (heal 10 HP and attack enemies); on death, revives with 100 HP + spirits as an invulnerable, fast, infinite-flight ghost for 5s (cannot attack).",
+      "wikiRevId": 28154,
+      "tooltipLines": [
+        "Upon taking enough damage, spirits will drop as collectibles",
+        "Collecting spirits heals 10 life each and sends them to attack the nearest enemy",
+        "Upon reach zero life, you will revive as a ghost with 100 life and spawn several spirits",
+        "As a ghost you are immune, faster, have infinite flight time and can't attack, lasting for 5 seconds"
+      ]
+    },
+    "spider-enchantment": {
+      "name": "Spider Enchantment",
+      "activeSkill": null,
+      "description": "+8% crit chance; summon crits (and 20% of non-summon crits) spawn spiderlings that ignore 10 defense and inflict Acid Venom on crit.",
+      "wikiRevId": 28155,
+      "tooltipLines": [
+        "8% increased critical strike chance",
+        "Your summon damage can critically strike, summoning spiderlings instead of dealing extra damage",
+        "Non-summon crits have a 20% chance of summoning spiderlings",
+        "Spiderlings ignore 10 points of enemy defense and their crits also inflict Acid Venom"
+      ]
+    },
+    "spooky-enchantment": {
+      "name": "Spooky Enchantment",
+      "activeSkill": "Deathhunt Scythe",
+      "description": "Active Skill — Deathhunt Scythe (12s CD): Spins a large lifestealing scythe that inflicts Marked for Death (1.15x damage for 6s) and triggers hit summons to fire scythes at enemies.",
+      "wikiRevId": 28156,
+      "tooltipLines": [
+        "Grants Active Skill: Deathhunt Scythe",
+        "Spin a large lifestealing scythe around yourself",
+        "Hitting an enemy inflicts Marked for Death for 6 seconds, causing them to take 1.15x damage",
+        "Hitting your summons causes them to fire a scythe at the closest enemy",
+        "12 second cooldown"
+      ]
+    },
+    "squire-enchantment": {
+      "name": "Squire Enchantment",
+      "activeSkill": null,
+      "description": "Boosts mount speed, acceleration, and jump height by 1.25x, grants double jump and fall damage immunity while mounted, and lets you use hooks without dismounting.",
+      "wikiRevId": 28157,
+      "tooltipLines": [
+        "Increases mount acceleration, speed, and jump height by 1.25x",
+        "While mounted, grants a double jump and fall damage immunity",
+        "Allows the usage of hooks without dismounting"
+      ]
+    },
+    "stardust-enchantment": {
+      "name": "Stardust Enchantment",
+      "activeSkill": "Stardust Stasis",
+      "description": "Active Skill — Stardust Stasis (90s CD): Freezes time for 6s while you and your minions can still attack; also summons a Stardust Guardian to protect you.",
+      "wikiRevId": 28158,
+      "tooltipLines": [
+        "Grants Active Skill: Stardust Stasis",
+        "Freezes time for 6 seconds",
+        "While time is frozen, you and your minions are able to attack",
+        "90 second cooldown",
+        "A stardust guardian will protect you from nearby enemies"
+      ]
+    },
+    "tiki-enchantment": {
+      "name": "Tiki Enchantment",
+      "activeSkill": null,
+      "description": "Whips scale with your strongest class and gain +20% range; whipping your minions or projectiles empowers their next hit for 1.15x damage.",
+      "wikiRevId": 28159,
+      "tooltipLines": [
+        "Summoner whips scale with your strongest class instead",
+        "Increases whip range by 20%",
+        "Whip your minions or projectiles to empower them for 1.15x damage on their next hit"
+      ]
+    },
+    "tin-enchantment": {
+      "name": "Tin Enchantment",
+      "activeSkill": null,
+      "description": "+5% crit chance; landing a crit adds another +5% every 2s up to +25%, resetting back to +5% when hit.",
+      "wikiRevId": 28160,
+      "tooltipLines": [
+        "Increases critical strike chance by 5%",
+        "Once every 2 seconds, critical strikes increase this bonus by 5%, up to 25%",
+        "Getting hit resets this bonus back to 5%"
+      ]
+    },
+    "titanium-enchantment": {
+      "name": "Titanium Enchantment",
+      "activeSkill": null,
+      "description": "Attacking builds up to 20 titanium shards; at max shards, taking a hit grants brief debuff resistance and 10–30% DR (higher at close range), with a 15s cooldown.",
+      "wikiRevId": 28431,
+      "tooltipLines": [
+        "Attacking generates a defensive barrier of up to 20 titanium shards",
+        "When you reach the maximum amount, you gain resistance to most debuffs on hit and reduce damage taken by 10-30%",
+        "Damage reduction increases the closer to the enemy you are when hit",
+        "Resistance effects remain for a few seconds after initial hit",
+        "This has a cooldown of 15 seconds, during which you cannot gain shards"
+      ]
+    },
+    "tungsten-enchantment": {
+      "name": "Tungsten Enchantment",
+      "activeSkill": null,
+      "description": "+50% melee weapon size and +25% whip range; other weapons trigger a shockwave dealing 75% of the hit's damage (2.5s cooldown).",
+      "wikiRevId": 28162,
+      "tooltipLines": [
+        "Increases melee weapon size by 50% and whip range by 25%",
+        "Other weapons cause a shockwave that deals 75% of the hit's damage, on a 2.5 second cooldown"
+      ]
+    },
+    "turtle-enchantment": {
+      "name": "Turtle Enchantment",
+      "activeSkill": null,
+      "description": "Knockback immunity; standing still enters a shell for 66% DR, debuff immunity on hit, and 500% projectile/contact reflection. Taking (or blocking/dodging) enough damage grants Shell Smash (+20% attack speed, high speed/acceleration).",
+      "wikiRevId": 28163,
+      "tooltipLines": [
+        "Grants immunity to knockback",
+        "Taking enough damage grants the Shell Smash buff",
+        "Damage that is blocked, defended, dodged or absorbed also counts towards Shell Smash",
+        "Shell Smash increases attack speed by 20% and greatly increases movement speed and acceleration",
+        "When standing still you will enter a shell, reducing all damage taken by 66% and preventing debuffs on hit",
+        "While shelled, projectiles and contact damage are reflected for 500% damage"
+      ]
+    },
+    "valhalla-knight-enchantment": {
+      "name": "Valhalla Knight Enchantment",
+      "activeSkill": null,
+      "description": "Boosts mount speed, acceleration, and jump height by 1.5x, adds horizontal/vertical dashes, double jump, and fall damage immunity while mounted, and allows hooks without dismounting.",
+      "wikiRevId": 28164,
+      "tooltipLines": [
+        "Increases mount acceleration, speed, and jump height by 1.5x",
+        "While mounted grants a horizontal and vertical dash, double jump, and fall damage immunity",
+        "Allows the usage of hooks without dismounting"
+      ]
+    },
+    "vortex-enchantment": {
+      "name": "Vortex Enchantment",
+      "activeSkill": null,
+      "description": "Attacks against very distant enemies fire a piercing laser (10s cooldown).",
+      "wikiRevId": 28165,
+      "tooltipLines": [
+        "Your attacks against very distant enemies fire a piercing laser",
+        "10 second cooldown"
+      ]
+    },
+    "wizard-enchantment": {
+      "name": "Wizard Enchantment",
+      "activeSkill": null,
+      "description": "Upgrades the Enchantment equipped in the accessory slot directly below it to its enhanced Force-tier effect.",
+      "wikiRevId": 29271,
+      "tooltipLines": [
+        "Upgrades the Enchantment in the accessory slot directly below this",
+        "Upgraded effects are stated in the description"
+      ]
+    },
+    "wood-enchantment": {
+      "name": "Wood Enchantment",
+      "activeSkill": null,
+      "description": "Doubles Bestiary and banner completion speed, and grants a shop discount scaling with Bestiary completion (works from inventory or vanity).",
+      "wikiRevId": 28167,
+      "tooltipLines": [
+        "Bestiary and banner entries complete twice as fast",
+        "You gain a shop discount based on bestiary completion (works from inventory or vanity slots)"
+      ]
+    }
+  }
+}

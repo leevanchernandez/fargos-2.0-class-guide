@@ -93,6 +93,8 @@ const enchantments = defineCollection({
     stageTitle: z.string(),
     stageOrder: z.number().int().min(0).max(12),
     notes: z.string().nullable(),
+    activeSkill: z.string().nullable(),
+    description: z.string().min(1),
     wikiUrl: z.url(),
     sprite: z.string(),
     width: z.number().int().positive().nullable(),

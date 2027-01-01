@@ -9,6 +9,8 @@ export interface EnchantmentTierBadge {
   era: 'Pre-Hardmode' | 'Hardmode';
   availability: string;
   notes: string | null;
+  activeSkill: string | null;
+  description: string;
   href: string;
 }
 
@@ -22,6 +24,8 @@ export interface EnchantmentCollectionEntry {
     era: 'Pre-Hardmode' | 'Hardmode';
     availability: string;
     notes: string | null;
+    activeSkill: string | null;
+    description: string;
   };
 }
 
@@ -31,7 +35,18 @@ export function buildEnchantmentBadgeMap(
   const map = new Map<string, EnchantmentTierBadge>();
 
   for (const entry of entries) {
-    const { id, name, stageId, stageTitle, stageOrder, era, availability, notes } = entry.data;
+    const {
+      id,
+      name,
+      stageId,
+      stageTitle,
+      stageOrder,
+      era,
+      availability,
+      notes,
+      activeSkill,
+      description,
+    } = entry.data;
     const badge: EnchantmentTierBadge = {
       id,
       name,
@@ -41,6 +56,8 @@ export function buildEnchantmentBadgeMap(
       era,
       availability,
       notes,
+      activeSkill,
+      description,
       href: withBase(`/enchantments/#${id}`),
     };
 

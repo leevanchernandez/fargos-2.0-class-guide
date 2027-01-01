@@ -38,6 +38,7 @@ const spritePath = manifest?.sprite ?? null;
 const spriteWidth = manifest?.width ?? 32;
 const spriteHeight = manifest?.height ?? 32;
 const formattedNote = formatItemNote(note);
+const displayNote = formattedNote || enchantmentBadge?.description || '';
 ---
 
 <li class="flex items-start gap-2.5 rounded px-1 py-1 transition-colors hover:bg-white/[0.03]">
@@ -69,6 +70,7 @@ const formattedNote = formatItemNote(note);
           href={wikiUrl}
           target="_blank"
           rel="noopener noreferrer"
+          title={enchantmentBadge?.description}
           class="break-words text-[13.5px] font-medium text-[var(--color-wiki-link)] no-underline hover:text-[var(--color-wiki-link-hover)] hover:underline"
         >
           {name}
@@ -89,16 +91,16 @@ const formattedNote = formatItemNote(note);
       {enchantmentBadge && (
         <a
           href={enchantmentBadge.href}
-          title={`Earliest available: ${enchantmentBadge.stageTitle} (${enchantmentBadge.availability})`}
+          title={`${enchantmentBadge.description} — Earliest available: ${enchantmentBadge.stageTitle} (${enchantmentBadge.availability})`}
           class="inline-flex max-w-full items-center rounded border border-[var(--color-boss-main)]/40 bg-[#2a1f16] px-1.5 py-0.5 text-[10px] font-medium leading-tight text-[#e5be82] no-underline transition-colors hover:border-[var(--color-boss-main)]/80 hover:bg-[#36261a] hover:text-[#f5d5a3]"
         >
           <span class="truncate">{enchantmentBadge.stageTitle}</span>
         </a>
       )}
     </div>
-    {formattedNote && (
+    {displayNote && (
       <p class="mt-0.5 break-words text-[11.5px] leading-[1.35] text-[var(--color-wiki-text-secondary)]">
-        {formattedNote}
+        {displayNote}
       </p>
     )}
   </div>

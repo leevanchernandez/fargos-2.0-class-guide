@@ -36,7 +36,7 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
 
 <BaseLayout
   title="Enchantment Availability — Fargo's Souls 2.0"
-  description="Earliest progression stage and unlock gates for all 67 Enchantments in Fargo's Souls Mod 2.0."
+  description="Earliest progression stage, unlock gates, and short effect descriptions for all 67 Enchantments in Fargo's Souls Mod 2.0."
   activeNav="enchantments"
 >
   <header class="mb-6 border-b border-[var(--color-wiki-border-soft)] pb-4">
@@ -51,8 +51,8 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
           </span>
         </div>
         <p class="mt-1.5 max-w-3xl text-sm text-[var(--color-wiki-text-secondary)]">
-          Earliest canonical progression stage and minimum boss or event gate for every Enchantment in Fargo's Souls Mod.
-          Source:{' '}
+          Earliest canonical progression stage, minimum boss or event gate, and a short effect summary for every Enchantment in Fargo's Souls Mod 2.0.
+          Sources:{' '}
           <a
             href={sourceUrl}
             target="_blank"
@@ -60,7 +60,8 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
             class="text-[var(--color-wiki-link)] hover:text-[var(--color-wiki-link-hover)] hover:underline"
           >
             Guide:Enchantment Availability (fargosmods.wiki.gg)
-          </a>
+          </a>{' '}
+          and individual enchantment tooltips.
         </p>
       </div>
       <a
@@ -80,12 +81,12 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
     <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="relative flex-1">
         <label for="enchantment-search" class="sr-only">
-          Search enchantments by name, unlock gate, stage, or notes
+          Search enchantments by name, effect, unlock gate, or stage
         </label>
         <input
           id="enchantment-search"
           type="search"
-          placeholder="Search enchantment, unlock gate, stage, or notes..."
+          placeholder="Search enchantment, effect, unlock gate, or stage..."
           autocomplete="off"
           class="w-full rounded-md border border-[var(--color-wiki-border-soft)] bg-[var(--color-wiki-bg)] py-2 pl-3 pr-16 text-sm text-[var(--color-wiki-text)] placeholder:text-[var(--color-wiki-text-muted)] focus:border-[var(--color-wiki-border)] focus:outline-none"
         />
@@ -187,6 +188,8 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
               entry.availability,
               entry.stageTitle,
               entry.era,
+              entry.activeSkill ? `active skill ${entry.activeSkill}` : '',
+              entry.description,
               entry.notes ?? '',
             ]
               .join(' ')
@@ -225,11 +228,23 @@ const sourceUrl = 'https://fargosmods.wiki.gg/wiki/Guide:Enchantment_Availabilit
                       <span class="inline-flex items-center rounded border border-[#4a3222] bg-[#231a15] px-2 py-0.5 text-[11px] font-medium text-[var(--color-boss-side)]">
                         {entry.availability}
                       </span>
+                      {entry.activeSkill && (
+                        <span
+                          title={`Active Skill: ${entry.activeSkill}`}
+                          class="inline-flex items-center rounded border border-[#354c78] bg-[#182133] px-2 py-0.5 text-[11px] font-medium text-[#8db8f7]"
+                        >
+                          Active Skill
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>
+                <p class="border-t border-[#2d2019] pt-2 text-xs leading-relaxed text-[var(--color-wiki-text-secondary)]">
+                  {entry.description}
+                </p>
                 {entry.notes && (
-                  <p class="border-t border-[#2d2019] pt-2 text-xs leading-relaxed text-[var(--color-wiki-text-secondary)]">
+                  <p class="mt-auto rounded border border-[#4a3222]/80 bg-[#211813] px-2 py-1 text-[11px] leading-snug text-[#d9b282]">
+                    <span class="font-semibold text-[var(--color-boss-main)]">Seed note:</span>{' '}
                     {entry.notes}
                   </p>
                 )}
